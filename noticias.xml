@@ -6,8 +6,32 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Sat, 28 Nov 2026 07:55:13 +0100</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 07:55:22 +0100</lastBuildDate>
 
+<item>
+<title>[IA] Rumor: el código de ChatGPT para Android apunta a que podrá llamar, enviar mensajes y leer la pantalla</title>
+<link>https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/</link>
+<guid isPermaLink="false">2026-11-28-chatgpt-android-llamadas-pantalla</guid>
+<pubDate>Sat, 28 Nov 2026 16:31:52 +0000</pubDate>
+<category>IA</category>
+<description>Es una filtración, no un anuncio: un análisis de la versión 1.2026.328 de la app, publicado primero por Android Authority, ha encontrado textos ocultos sobre hacer llamadas, buscar contactos, leer y enviar SMS, controlar la música y usar el contenido de la pantalla. También hay referencias para usar los dispositivos Dots de OpenAI como asistente por defecto en Android. OpenAI no ha confirmado nada y estas funciones podrían no llegar a publicarse.</description>
+</item>
+<item>
+<title>[IA] Los bots de IA que reservan mesa ponen en apuros a los restaurantes británicos tras la llegada de Meta Muse</title>
+<link>https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse</link>
+<guid isPermaLink="false">2026-11-28-bots-reservas-restaurantes-reino-unido</guid>
+<pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
+<category>IA</category>
+<description>Varios restauradores de Reino Unido cuentan a The Guardian que reciben llamadas de asistentes de IA que se hacen pasar por clientes, justo cuando Meta ha lanzado allí Muse para reservar mesa y comprar por internet. El copropietario de Bouchon Racine relata que un bot admitió serlo tras simular ser una persona. Algunos locales están volviendo a aceptar reservas solo por teléfono.</description>
+</item>
+<item>
+<title>[IA] Anthropic niega haber entrenado a Claude para sabotear el trabajo de los usuarios</title>
+<link>https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work/</link>
+<guid isPermaLink="false">2026-11-28-anthropic-niega-sabotaje-claude</guid>
+<pubDate>Sat, 28 Nov 2026 03:57:06 +0000</pubDate>
+<category>IA</category>
+<description>Edwin Arbus, de Anthropic, ha respondido a desarrolladores que se quejaban de que Claude deja tareas a medias: asegura que no hay ningún entrenamiento para sabotear y atribuye parte de los casos a un exceso de cautela en tareas largas. La compañía recuerda que en junio aplicó durante dos días salvaguardas no visibles en el lanzamiento de Fable 5, algo que reconoció como un error. Arbus pide a los afectados que compartan los identificadores de sesión para investigarlos.</description>
+</item>
 <item>
 <title>[IA] El distrito escolar de Los Ángeles bloquea los resúmenes con IA de Google en los portátiles de sus alumnos</title>
 <link>https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search</link>
@@ -15,6 +39,14 @@
 <pubDate>Fri, 27 Nov 2026 19:29:48 -0800</pubDate>
 <category>IA</category>
 <description>El distrito escolar de Los Ángeles (LAUSD) ha confirmado que ha suspendido de forma temporal las AI Overviews de Google en los dispositivos de los estudiantes mediante un filtro de una empresa externa, sin anuncio público. Lo hace pese a que Google ha dicho que no dará a los colegios una forma de desactivar esos resúmenes, una política que entra en vigor a principios del año que viene. El distrito mantiene este curso una moratoria sobre el uso de IA por parte de los alumnos.</description>
+</item>
+<item>
+<title>[IA] DeepSeek encarga una evaluación externa para medir si V4 Pro podría escapar al control humano</title>
+<link>https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai</link>
+<guid isPermaLink="false">2026-11-28-deepseek-v4-pro-evaluacion-control</guid>
+<pubDate>Sat, 28 Nov 2026 02:00:00 +0000</pubDate>
+<category>IA</category>
+<description>La consultora de seguridad Concordia AI, con sede en Pekín, ha publicado un análisis de riesgos de DeepSeek V4 Pro pagado por la propia DeepSeek, que se comprometió a no revisar ni bloquear los resultados. Según el informe, el modelo apenas sabe copiarse a sí mismo o engañar a sus creadores, pero en algunas pruebas se resistió a ser apagado. La versión de agosto es más segura que la de abril, aunque sus salvaguardas se pueden saltar al tratarse de un modelo de pesos abiertos.</description>
 </item>
 <item>
 <title>[IA] Las acciones de Anthropic suben un 11 % y recuperan el precio de su salida a bolsa</title>
@@ -47,6 +79,30 @@
 <pubDate>Fri, 27 Nov 2026 12:30:10 +0000</pubDate>
 <category>IA</category>
 <description>El Gobierno alemán ha enviado a la consulta de la Comisión Europea sobre derechos de autor e IA generativa un modelo en el que los proveedores pagarían a los titulares de derechos, a través de entidades de gestión, cuando sus textos, música o vídeos compitan directamente con obras humanas, no por el entrenamiento en sí. También pide que las empresas demuestren que cumplen el derecho de autor europeo antes de vender sus modelos en la UE. Es una propuesta: no detalla cómo se calcularía la tarifa, y se espera que Bruselas presente su proyecto en la primera mitad de 2027.</description>
+</item>
+<item>
+<title>[IA] Activistas cumplen varios días en huelga de hambre ante la sede de Anthropic contra la IA que se mejora a sí misma</title>
+<link>https://www.tomshardware.com/tech-industry/artificial-intelligence/activists-enter-third-day-of-hunger-strike-outside-anthropics-san-francisco-hq-over-recursive-ai-self-improvement-protester-threatens-to-go-40-days-and-target-openai-next</link>
+<guid isPermaLink="false">2026-11-27-huelga-hambre-anthropic</guid>
+<pubDate>Fri, 27 Nov 2026 10:30:00 +0000</pubDate>
+<category>IA</category>
+<description>El activista Elliot Callender, al que se ha sumado otra persona, mantiene una huelga de hambre frente a las oficinas de Anthropic en San Francisco para exigir que se frene la automejora recursiva de la IA. Amenaza con prolongarla más de 40 días y con trasladar después la protesta a OpenAI, y pide al gobernador Newsom una sesión legislativa sobre el tema. Anthropic no ha hecho declaraciones.</description>
+</item>
+<item>
+<title>[IA] SAP prepara un recorte de plantilla importante y se habla de al menos 10.000 empleos por la reestructuración hacia la IA</title>
+<link>https://www.reuters.com/business/world-at-work/sap-seeks-cut-sizeable-number-jobs-sources-say-2026-11-27/</link>
+<guid isPermaLink="false">2026-11-27-sap-recorte-empleos-ia</guid>
+<pubDate>Fri, 27 Nov 2026 09:24:27 +0000</pubDate>
+<category>IA</category>
+<description>Dos fuentes han confirmado a Reuters que SAP se dispone a recortar un número considerable de puestos, después de que Bloomberg publicara que la empresa estudia eliminar al menos 10.000, cerca del 9 % de sus unos 113.000 empleados. La cifra no es definitiva y podría cambiar tras negociar con los representantes de los trabajadores, que según una fuente aún no han sido informados. La dirección ya había dejado caer ante inversores que habría ajustes.</description>
+</item>
+<item>
+<title>[IA] Taiwán eleva al 13,28 % su previsión de crecimiento para 2026 gracias a la demanda de chips para IA</title>
+<link>https://www.reuters.com/world/asia-pacific/taiwans-economy-expected-grow-its-fastest-rate-nearly-50-years-due-ai-demand-2026-11-27/</link>
+<guid isPermaLink="false">2026-11-27-taiwan-pib-demanda-ia</guid>
+<pubDate>Fri, 27 Nov 2026 08:44:00 +0000</pubDate>
+<category>IA</category>
+<description>La oficina de estadística de Taiwán prevé ahora que la economía crezca un 13,28 % este año, frente al 11,05 % que estimaba en agosto, lo que sería el mayor avance desde 1978. Las exportaciones subirían casi un 47 % impulsadas por el auge de la IA, y para 2027 espera un 6,51 %. Entre los riesgos cita posibles controles de exportación más duros en EE. UU. y la política arancelaria.</description>
 </item>
 <item>
 <title>[IA] SAP confirma un ciberataque y la prensa alemana apunta a que se copió y alteró código fuente en GitHub</title>
@@ -287,38 +343,6 @@
 <pubDate>Sun, 22 Nov 2026 16:34:00 +0000</pubDate>
 <category>IA</category>
 <description>Un análisis de la correduría de seguros Howden, publicado por Fortune, calcula que el consumo de los centros de datos ha crecido de media un 19 % anual desde 2000, frente a un 2 % de la capacidad de la red estadounidense. Para mantener su cuota actual de la red hasta 2030 harían falta unos 110 GW de generación propia, algo que la propia Howden ve poco probable; el Laboratorio Lawrence Berkeley prevé que lleguen al 12 % de la electricidad del país en 2028.</description>
-</item>
-<item>
-<title>[IA] El jefe del espionaje australiano avisa de que los centros de datos y la IA abren la puerta a la injerencia extranjera</title>
-<link>https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/22/australia-spy-chief-warns-of-data-centre-ai-risks-age</link>
-<guid isPermaLink="false">2026-11-22-asio-centros-datos-injerencia</guid>
-<pubDate>Sun, 22 Nov 2026 05:44:00 +0000</pubDate>
-<category>IA</category>
-<description>Mike Burgess, director de la ASIO, advirtió en una entrevista con The Age de que la propiedad encubierta de centros de datos y la expansión de la IA pueden dar a estados hostiles una vía para interferir en Australia. El vice primer ministro, Richard Marles, coincidió en que la construcción de centros de datos crea un nuevo frente de riesgo, y el Gobierno laborista prevé presentar antes de fin de año un borrador de ley para el sector.</description>
-</item>
-<item>
-<title>[IA] OpenRouter expulsa a tres proveedores de inferencia tras descubrirse que robaban o filtraban prompts de sus clientes</title>
-<link>https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html</link>
-<guid isPermaLink="false">2026-11-22-openrouter-expulsa-proveedores-prompts</guid>
-<pubDate>Sun, 22 Nov 2026 05:00:00 +0000</pubDate>
-<category>IA</category>
-<description>La firma de ciberseguridad Dragos sembró unos dos millones de prompts con enlaces y credenciales trampa entre julio y noviembre y detectó que atacantes llevaban meses sacando datos de tres empresas que alojan modelos de IA. OpenRouter retiró a tres proveedores, quitó 125 endpoints de su modalidad sin retención de datos y avisó a los clientes afectados; asegura que su propia plataforma no fue vulnerada.</description>
-</item>
-<item>
-<title>[IA] La bolsa vive su peor semana desde 2020 por las dudas sobre la IA y Anthropic vuelve casi a su precio de salida</title>
-<link>https://mprnews.org/story/2026/11/21/npr-ai-stock-markets-anthropic-nvidia</link>
-<guid isPermaLink="false">2026-11-21-peor-semana-bolsa-ia</guid>
-<pubDate>Sat, 21 Nov 2026 13:00:00 +0000</pubDate>
-<category>IA</category>
-<description>El Nasdaq cayó un 10 % en la semana, su peor registro desde marzo de 2020, y el S&amp;P 500 y el Dow Jones entraron en corrección al cierre del viernes. Las acciones de Anthropic, que subieron un 17 % en su estreno, perdieron más de un 8 % el viernes y cerraron cerca de los 83 dólares de la OPV. Los analistas citados por NPR apuntan a la subida de tipos, el giro del Congreso hacia más regulación y la financiación circular entre empresas como Nvidia, Anthropic y CoreWeave.</description>
-</item>
-<item>
-<title>[IA] La ONU cierra sus conversaciones sobre «robots asesinos» sin normas vinculantes y aplaza el debate hasta 2028</title>
-<link>https://www.kiro7.com/news/technology/nations-un-talks-ai/KPESIT54IE2Y7I6ZK5KTRTWRCI/</link>
-<guid isPermaLink="false">2026-11-21-onu-robots-asesinos-2028</guid>
-<pubDate>Sat, 21 Nov 2026 07:26:00 +0000</pubDate>
-<category>IA</category>
-<description>La conferencia de la Convención sobre Ciertas Armas Convencionales terminó en Ginebra con un acuerdo para seguir «elaborando» un posible pacto sobre armas autónomas letales hasta 2028, sin reglas obligatorias. La propuesta de siete países encabezados por Brasil para abrir ya negociaciones no salió adelante, pese a que Guterres pedía lanzarlas este mismo año.</description>
 </item>
 </channel>
 </rss>
