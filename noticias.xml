@@ -6,8 +6,32 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Sun, 29 Nov 2026 07:55:22 +0100</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 07:54:27 +0100</lastBuildDate>
 
+<item>
+<title>[IA] Rumor: Musk dice haber oído que un laboratorio de IA ha roto el cifrado RSA-2048, sin aportar pruebas</title>
+<link>https://analyticsindiamag.com/ai-news/elon-musk-weighs-in-on-ai-cryptography-breakthrough-rumours-as-21-cryptographers-form-review-group</link>
+<guid isPermaLink="false">2026-11-29-rumor-ia-rsa-2048-criptografos</guid>
+<pubDate>Mon, 30 Nov 2026 09:56:19 +0530</pubDate>
+<category>IA</category>
+<description>Es un rumor sin confirmar: Elon Musk respondió en X que varias personas le habían contado que un gran laboratorio de IA había descifrado RSA-2048, sin decir cuál ni dar pruebas. A la vez, 21 criptógrafos de renombre, entre ellos Dan Boneh y Matthew Green, han creado un grupo para asesorar sobre cómo divulgar posibles avances criptográficos y preparan un comunicado. Ningún laboratorio ha demostrado que RSA-2048 haya caído.</description>
+</item>
+<item>
+<title>[IA] Samsung prepara su primer robot humanoide y lo enseñaría en el CES de enero, según Reuters</title>
+<link>https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/</link>
+<guid isPermaLink="false">2026-11-29-samsung-robot-humanoide-ces</guid>
+<pubDate>Sun, 29 Nov 2026 17:43:03 +0000</pubDate>
+<category>IA</category>
+<description>Según Reuters, Samsung ya ha mostrado a su consejo de administración un prototipo de su primer humanoide y planea presentarlo en público en el CES 2027. La compañía quiere diferenciarse por la destreza de sus manos, pensando en tareas de fábrica, y para ello aprovecharía técnicas de fabricación de sus móviles plegables. Samsung no lo ha confirmado oficialmente.</description>
+</item>
+<item>
+<title>[IA] Google detiene las obras de su centro de datos de IA en Bélgica por un problema de permisos</title>
+<link>https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row</link>
+<guid isPermaLink="false">2026-11-29-google-detiene-centro-datos-belgica</guid>
+<pubDate>Sun, 29 Nov 2026 15:34:43 +0000</pubDate>
+<category>IA</category>
+<description>Google ha confirmado que paraliza la construcción de su campus de Farciennes, cerca de Charleroi, después de que el Gobierno valón le ordenara parar porque una parte se levantaba sin permiso válido. El conflicto viene del cambio de proyecto para refrigerar con agua del río Sambre, una licencia que el ministro regional revocó en agosto tras un recurso vecinal. El recurso de Google ante el Consejo de Estado belga se verá el 7 de enero.</description>
+</item>
 <item>
 <title>[IA] Rumor: el código de ChatGPT para Android apunta a que podrá llamar, enviar mensajes y leer la pantalla</title>
 <link>https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/</link>
@@ -295,54 +319,6 @@
 <pubDate>Mon, 23 Nov 2026 14:00:00 +0000</pubDate>
 <category>IA</category>
 <description>La junta de Nvidia votó por unanimidad devolver a Jensen Huang los puestos de presidente, consejero delegado y consejero, con efecto inmediato, tras recibir el visto bueno de altos cargos del Gobierno de EE. UU., que según la empresa no ven riesgo para la seguridad nacional. Colette Kress, que ejercía de consejera delegada interina, vuelve a ser solo directora financiera. Sigue abierta la investigación interna sobre si Huang fue objetivo de una operación de inteligencia extranjera, y Nvidia crea un comité de seguridad nacional y control de exportaciones y buscará un responsable de cumplimiento normativo.</description>
-</item>
-<item>
-<title>[IA] Los futuros de Wall Street rebotan entre un 2 % y un 3 % tras la peor semana del Nasdaq desde 2020</title>
-<link>https://news.sbs.co.kr/english/article.do?news_id=N1008859282</link>
-<guid isPermaLink="false">2026-11-23-futuros-rebotan-tras-venta-ia</guid>
-<pubDate>Mon, 23 Nov 2026 06:42:00 +0000</pubDate>
-<category>IA</category>
-<description>Los futuros de los principales índices de EE. UU. subían entre un 2 % y un 3 % en la madrugada del lunes, después de que la oleada de ventas de valores ligados a la IA dejara al S&amp;P 500 con un 8,6 % de caída semanal y al Nasdaq con un 10 %. El S&amp;P 500 encadenó el viernes su séptima sesión a la baja, la racha más larga desde febrero de 2020. Habrá que ver si el rebote se mantiene con la apertura.</description>
-</item>
-<item>
-<title>[IA] Gurman: los despidos en Siri afectaron al equipo del asistente antiguo y el agente avanzado de Apple no llegaría antes de finales de 2027</title>
-<link>https://www.macrumors.com/2026/11/22/siri-layoffs-spared-newer-ai-systems/</link>
-<guid isPermaLink="false">2026-11-22-gurman-despidos-siri-agente-2027</guid>
-<pubDate>Sun, 22 Nov 2026 20:29:43 +0000</pubDate>
-<category>IA</category>
-<description>Rumor: según el boletín de Mark Gurman en Bloomberg, recogido por MacRumors, los recientes recortes en Siri tocaron a quienes mantenían la infraestructura vieja del asistente y no a los equipos de los sistemas de IA nuevos. Gurman cree que el rígido calendario interno de lanzamientos de Apple frena su reacción ante la competencia y no espera un agente de IA más capaz hasta finales de 2027; Apple no lo ha confirmado.</description>
-</item>
-<item>
-<title>[IA] OpenAI publica la evolución de la perplejidad de sus modelos y propone límites comunes al entrenamiento de la IA</title>
-<link>https://openai.com/index/perplexity-and-intelligence/</link>
-<guid isPermaLink="false">2026-11-22-openai-perplejidad-limites-comunes</guid>
-<pubDate>Sun, 22 Nov 2026 18:00:00 +0000</pubDate>
-<category>IA</category>
-<description>En un ensayo titulado «Perplexity and Intelligence», el científico jefe de OpenAI, Jakub Pachocki, plantea que los laboratorios acuerden umbrales basados en la perplejidad del preentrenamiento y no los superen hasta cumplir hitos de supervisión y alineamiento. OpenAI muestra cómo ha bajado esa métrica de GPT-3.5 a sus modelos actuales sobre un conjunto propio de código, aunque no fija ninguna cifra límite. Microsoft AI apoyó la idea y publicó el dato de su modelo MAI-2 en la misma prueba; algunos críticos señalan que el conjunto de evaluación es pequeño y muy centrado en código.</description>
-</item>
-<item>
-<title>[IA] Los gobernadores de EE. UU. piden reglas federales para la IA de frontera, pero sin quitar a los estados la protección del consumidor</title>
-<link>https://www.nga.org/news/press-releases/governors-call-for-ai-action/</link>
-<guid isPermaLink="false">2026-11-22-gobernadores-principios-ia</guid>
-<pubDate>Sun, 22 Nov 2026 17:00:00 +0000</pubDate>
-<category>IA</category>
-<description>La Asociación Nacional de Gobernadores presentó una declaración de principios sobre IA, liderada por Wes Moore (Maryland) y Mike Braun (Indiana). Propone que el Congreso regule los modelos más avanzados con un enfoque basado en el riesgo, evaluaciones independientes y obligación de comunicar incidentes graves, mientras los estados conservan las normas sobre consumidores, menores, trabajadores y privacidad. Es solo un documento de principios: advierten de que cualquier intento de anular las leyes estatales debe contar antes con su opinión.</description>
-</item>
-<item>
-<title>[IA] Musk confirma que los coches de Tesla seguirán con el ordenador AI4 y que el chip AI5 irá a los robots Optimus</title>
-<link>https://teslanorth.com/2026/11/22/tesla-ai4-ai5-optimus/</link>
-<guid isPermaLink="false">2026-11-22-tesla-ai5-optimus-coches-ai4</guid>
-<pubDate>Sun, 22 Nov 2026 16:44:05 +0000</pubDate>
-<category>IA</category>
-<description>En varias respuestas en X, Elon Musk explicó que los coches de Tesla se quedarán con el AI4, que a su juicio basta para conducir mejor que una persona, mientras que el nuevo AI5, con unas 12 veces más capacidad de cálculo, se reserva para el robot humanoide Optimus. También afirmó que el AI4 cuesta ahora el doble de fabricar por la subida de precios de la memoria y el almacenamiento.</description>
-</item>
-<item>
-<title>[IA] La demanda eléctrica de los centros de datos crece un 19 % al año, mientras la red de EE. UU. solo lo hace un 2 %</title>
-<link>https://fortune.com/2026/11/22/ai-data-centers-power-grid-capacity/</link>
-<guid isPermaLink="false">2026-11-22-demanda-electrica-centros-datos-red</guid>
-<pubDate>Sun, 22 Nov 2026 16:34:00 +0000</pubDate>
-<category>IA</category>
-<description>Un análisis de la correduría de seguros Howden, publicado por Fortune, calcula que el consumo de los centros de datos ha crecido de media un 19 % anual desde 2000, frente a un 2 % de la capacidad de la red estadounidense. Para mantener su cuota actual de la red hasta 2030 harían falta unos 110 GW de generación propia, algo que la propia Howden ve poco probable; el Laboratorio Lawrence Berkeley prevé que lleguen al 12 % de la electricidad del país en 2028.</description>
 </item>
 </channel>
 </rss>
