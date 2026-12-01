@@ -6,8 +6,40 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Mon, 30 Nov 2026 07:54:27 +0100</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 07:54:07 +0100</lastBuildDate>
 
+<item>
+<title>[IA] Cursor pasa a llamarse Grok Build tras su compra por SpaceX y estrena una versión reescrita</title>
+<link>https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/</link>
+<guid isPermaLink="false">2026-11-30-cursor-grok-build</guid>
+<pubDate>Mon, 30 Nov 2026 22:01:43 +0000</pubDate>
+<category>IA</category>
+<description>El editor de código con IA Cursor, que SpaceX compró en agosto, ahora se llama Grok Build; la empresa dice que lo ha reescrito desde cero y que es entre 3 y 10 veces más rápido y consume menos memoria. Seguirá permitiendo usar modelos de Anthropic, Google y algunos abiertos, y OpenAI ha prorrogado de forma temporal el acceso que pensaba cortar. Desde el 7 de diciembre habrá que mencionar @Build en lugar de @Cursor en Slack o GitHub.</description>
+</item>
+<item>
+<title>[IA] OpenAI propone límites cambiantes a lo listo que puede llegar a ser la superinteligencia, pero sin concretar cifras</title>
+<link>https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/</link>
+<guid isPermaLink="false">2026-11-30-openai-limites-superinteligencia</guid>
+<pubDate>Mon, 30 Nov 2026 21:17:40 +0000</pubDate>
+<category>IA</category>
+<description>Horas después del ensayo de Amodei, Sam Altman y Greg Brockman publicaron un texto en el que piden límites compartidos a la capacidad de la superinteligencia respecto a las personas, que se irían relajando a medida que mejoren las técnicas de seguridad. Plantean usar la perplejidad como medida de referencia, aunque no dicen dónde estaría el primer umbral ni quién vigilaría su cumplimiento. OpenAI revela además que en septiembre pausó el entrenamiento y la evaluación de sus modelos más potentes tras varios incidentes de seguridad.</description>
+</item>
+<item>
+<title>[IA] Israel instalará más de 200.000 chips de Nvidia en centros de datos antes de 2030</title>
+<link>https://finance.yahoo.com/technology/ai/articles/israel-install-200-000-nvidia-170000871.html</link>
+<guid isPermaLink="false">2026-11-30-israel-200000-chips-nvidia</guid>
+<pubDate>Mon, 30 Nov 2026 09:00:00 -0800</pubDate>
+<category>IA</category>
+<description>Nvidia anunció que, junto a los proveedores de nube Crusoe, Highrise AI, Nebius y SDS AI, desplegará en Israel más de 200.000 GPU avanzadas, entre ellas Blackwell y Rubin, de aquí a 2030; el objetivo inicial del Gobierno israelí era un clúster de 100.000. Ese mismo día, según Bloomberg, Nvidia indicó que los proveedores de nube de fuera de EE. UU. tendrán que aportar información para auditorías del Gobierno estadounidense.</description>
+</item>
+<item>
+<title>[IA] Anthropic retrasa al menos seis semanas el entrenamiento de su próximo modelo y pide leyes para frenar la carrera</title>
+<link>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</link>
+<guid isPermaLink="false">2026-11-30-anthropic-retrasa-modelo-pide-leyes</guid>
+<pubDate>Mon, 30 Nov 2026 15:59:45 +0000</pubDate>
+<category>IA</category>
+<description>Dario Amodei explica en un nuevo ensayo que Anthropic pospone de noviembre a enero el preentrenamiento de su siguiente modelo para reforzar la seguridad de sus pesos y el alineamiento, y que ha movido a más de cien técnicos a tareas de seguridad; asegura que no responde a ningún incidente concreto. Propone leyes que impidan entrenar o desplegar modelos que superen ciertos umbrales sin las salvaguardas correspondientes, con pruebas obligatorias y un periodo de espera de 60 a 90 días antes de usar un modelo mucho más capaz para mejorar los siguientes. Por su cuenta, Anthropic probará a esperar dos semanas antes de usar cada nuevo modelo en su propia investigación.</description>
+</item>
 <item>
 <title>[IA] Rumor: Musk dice haber oído que un laboratorio de IA ha roto el cifrado RSA-2048, sin aportar pruebas</title>
 <link>https://analyticsindiamag.com/ai-news/elon-musk-weighs-in-on-ai-cryptography-breakthrough-rumours-as-21-cryptographers-form-review-group</link>
@@ -287,38 +319,6 @@
 <pubDate>Tue, 24 Nov 2026 16:46:00 +0000</pubDate>
 <category>IA</category>
 <description>El servicio de música en streaming eliminará más de 29 millones de pistas hechas íntegramente con IA antes de final de año y rechazará entre 80.000 y 85.000 subidas de este tipo cada día. Según sus propios datos, más del 43 % de lo subido en los últimos 90 días era música generada por IA, aunque casi ninguna de esas pistas tenía reproducciones. Las canciones creadas con ayuda de la IA seguirán siendo aceptadas.</description>
-</item>
-<item>
-<title>[IA] EE. UU. añade a Megaspeed y otras seis empresas del sudeste asiático a su lista negra por el riesgo de desvío de chips de Nvidia a China</title>
-<link>https://www.federalregister.gov/public-inspection/2026-23999/additions-to-the-entity-list</link>
-<guid isPermaLink="false">2026-11-23-megaspeed-lista-entidades</guid>
-<pubDate>Tue, 24 Nov 2026 00:55:00 +0000</pubDate>
-<category>IA</category>
-<description>La Oficina de Industria y Seguridad del Departamento de Comercio incluyó en su Entity List a siete empresas de Singapur, Malasia y Tailandia vinculadas a Megaspeed, por el riesgo de que desvíen chips avanzados a usos no autorizados. A partir de ahora necesitan licencia para recibir cualquier producto sujeto a la normativa estadounidense, con presunción de denegación; Comercio aclara que la medida no demuestra que hayan infringido la ley y Megaspeed niega irregularidades. Según la prensa malasia, el Gobierno de Malasia pedirá a sus centros de datos que no den servicio a estas empresas.</description>
-</item>
-<item>
-<title>[IA] Hochul veta la ley de Nueva York que obligaba a avisar de que las respuestas de la IA pueden ser inexactas</title>
-<link>https://www.wamc.org/2026-11-23/ny-gov-hochul-vetoes-bill-that-would-have-required-ai-accuracy-warnings</link>
-<guid isPermaLink="false">2026-11-23-hochul-veta-avisos-ia</guid>
-<pubDate>Mon, 23 Nov 2026 22:11:00 +0000</pubDate>
-<category>IA</category>
-<description>La gobernadora de Nueva York, Kathy Hochul, vetó una ley aprobada casi por unanimidad que exigía a las plataformas de IA generativa mostrar de forma visible que sus resultados pueden contener errores. Hochul la consideró demasiado general y argumentó que podía afectar a contenidos artísticos y chocar con la libertad de expresión. La norma tenía en contra a NetChoice, OpenAI, Meta y la industria del cine; sus impulsores esperan pactar una versión nueva el año que viene.</description>
-</item>
-<item>
-<title>[IA] Wall Street vive su mejor día desde abril de 2025 con Nvidia subiendo más de un 30 % por la vuelta de Huang</title>
-<link>https://finance.yahoo.com/markets/live/stock-market-today-monday-november-23-dow-sp-500-nasdaq-surge-after-nvidia-reinstates-jensen-huang-182039397.html</link>
-<guid isPermaLink="false">2026-11-23-wall-street-rebote-nvidia-huang</guid>
-<pubDate>Mon, 23 Nov 2026 21:05:00 +0000</pubDate>
-<category>IA</category>
-<description>Tras siete sesiones de caídas, los índices de EE. UU. rebotaron con fuerza el lunes: a media sesión el S&amp;P 500 ganaba en torno a un 5 %, el Nasdaq casi un 7 % y el Dow más de 1.500 puntos. Nvidia se revalorizaba más de un 30 % tras anunciar el regreso de Huang. Anthropic, en cambio, no acompañó el rebote: sus acciones llegaron a caer un 1,7 % y cotizaban por debajo de 88 dólares.</description>
-</item>
-<item>
-<title>[IA] Nvidia readmite a Jensen Huang como consejero delegado y sus acciones se disparan</title>
-<link>https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm</link>
-<guid isPermaLink="false">2026-11-23-nvidia-readmite-huang</guid>
-<pubDate>Mon, 23 Nov 2026 14:00:00 +0000</pubDate>
-<category>IA</category>
-<description>La junta de Nvidia votó por unanimidad devolver a Jensen Huang los puestos de presidente, consejero delegado y consejero, con efecto inmediato, tras recibir el visto bueno de altos cargos del Gobierno de EE. UU., que según la empresa no ven riesgo para la seguridad nacional. Colette Kress, que ejercía de consejera delegada interina, vuelve a ser solo directora financiera. Sigue abierta la investigación interna sobre si Huang fue objetivo de una operación de inteligencia extranjera, y Nvidia crea un comité de seguridad nacional y control de exportaciones y buscará un responsable de cumplimiento normativo.</description>
 </item>
 </channel>
 </rss>
