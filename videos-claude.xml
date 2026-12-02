@@ -6,8 +6,16 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/videos-claude.xml" rel="self" type="application/rss+xml"/>
 <description>Vídeos recientes de menos de 15 minutos del canal de YouTube de Claude (sin Shorts), con resumen en español</description>
 <language>es-es</language>
-<lastBuildDate>Tue, 24 Nov 2026 07:56:25 +0100</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 07:53:31 +0100</lastBuildDate>
 
+<item>
+<title>How AI is being used in medical research (8:31)</title>
+<link>https://www.youtube.com/watch?v=WPWZ8tqrd3Y</link>
+<guid isPermaLink="false">yt-WPWZ8tqrd3Y</guid>
+<pubDate>Tue, 01 Dec 2026 16:19:51 +0100</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/WPWZ8tqrd3Y" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=WPWZ8tqrd3Y"><img src="https://i.ytimg.com/vi/WPWZ8tqrd3Y/hqdefault.jpg" alt="Miniatura"/></a></p><p>Visita al Garvan Institute of Medical Research de Sídney, donde los científicos usan Claude para entender mejor el origen de las enfermedades y convertir esos hallazgos en nuevos medicamentos.</p><p>Duración: 8:31 · <a href="https://www.youtube.com/watch?v=WPWZ8tqrd3Y">Ver en YouTube</a></p>]]></description>
+</item>
 <item>
 <title>Everything new in Claude this month (4:29)</title>
 <link>https://www.youtube.com/watch?v=EuOg5f_Egns</link>
@@ -159,14 +167,6 @@
 <pubDate>Fri, 09 Oct 2026 21:49:09 +0200</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/omihvjf0A2k" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=omihvjf0A2k"><img src="https://i.ytimg.com/vi/omihvjf0A2k/hqdefault.jpg" alt="Miniatura"/></a></p><p>Cómo funcionan los proyectos de Claude Code: una conversación continua en la que Claude reparte el trabajo en hilos que avanzan en paralelo. Enseña a crear un proyecto, dirigir los hilos, revisar pull requests y programar tareas.</p><p>Duración: 4:33 · <a href="https://www.youtube.com/watch?v=omihvjf0A2k">Ver en YouTube</a></p>]]></description>
-</item>
-<item>
-<title>Introducing Claude Dashboards and Claude Motion (1:22)</title>
-<link>https://www.youtube.com/watch?v=en0GuyhieQk</link>
-<guid isPermaLink="false">yt-en0GuyhieQk</guid>
-<pubDate>Thu, 08 Oct 2026 20:52:44 +0200</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/en0GuyhieQk" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=en0GuyhieQk"><img src="https://i.ytimg.com/vi/en0GuyhieQk/hqdefault.jpg" alt="Miniatura"/></a></p><p>Presentación de dos novedades en beta: Claude Dashboards, que convierte tus datos en paneles que se actualizan solos, y Claude Motion, que crea vídeos explicativos animados a partir de una idea.</p><p>Duración: 1:22 · <a href="https://www.youtube.com/watch?v=en0GuyhieQk">Ver en YouTube</a></p>]]></description>
 </item>
 </channel>
 </rss>

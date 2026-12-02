@@ -6,8 +6,48 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Tue, 01 Dec 2026 07:54:07 +0100</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 07:53:31 +0100</lastBuildDate>
 
+<item>
+<title>[IA] Amazon presenta Ergo, un modelo de pesos abiertos para programar con agentes, y un nuevo chip de inferencia</title>
+<link>https://www.thestar.com.my/tech/tech-news/2026/12/02/amazon-unveils-new-open-weight-ai-model-faster-chip-at-annual-conference</link>
+<guid isPermaLink="false">2026-12-01-amazon-ergo-trainium3sr</guid>
+<pubDate>Wed, 02 Dec 2026 07:34:00 +0800</pubDate>
+<category>IA</category>
+<description>En su conferencia anual de Las Vegas, Amazon ha lanzado Ergo, un modelo de pesos abiertos pensado para programación con agentes y trabajo profesional que funciona en Bedrock a más de 400 tokens por segundo. También estrena Trainium3SR, un chip de inferencia con más memoria integrada para que un grupo de chips pueda alojar un modelo entero, y anuncia Trainium4 para la segunda mitad de 2027. La empresa asegura que los ingresos de su negocio de chips crecen a un ritmo de tres cifras.</description>
+</item>
+<item>
+<title>[IA] La FDA admite que aún no tiene claro cómo regular la IA generativa en radiología</title>
+<link>https://statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna</link>
+<guid isPermaLink="false">2026-12-01-fda-ia-generativa-radiologia</guid>
+<pubDate>Tue, 01 Dec 2026 19:44:05 +0000</pubDate>
+<category>IA</category>
+<description>En el congreso de la RSNA en Chicago, tres responsables de la agencia estadounidense debatieron con radiólogos e inversores cómo encajar los nuevos modelos de visión y lenguaje que redactan informes. Hasta noviembre, el 76 % de los 1.614 dispositivos con IA autorizados por la FDA están ligados a la radiología, y casi todos pasaron por la vía 510(k), un modelo que la IA generativa pone en duda.</description>
+</item>
+<item>
+<title>[IA] Anthropic publica cuatro artículos sobre la criptografía de retículos que sustituirá a RSA, pero dice que no hay riesgo práctico</title>
+<link>https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/</link>
+<guid isPermaLink="false">2026-12-01-anthropic-criptografia-reticulos</guid>
+<pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
+<category>IA</category>
+<description>Tras el rumor difundido por Musk sobre RSA-2048, Anthropic publicó cuatro trabajos teóricos, obtenidos con modelos de Claude no lanzados, sobre la criptografía de retículos en la que se basan los estándares poscuánticos ML-KEM y ML-DSA. Uno describe un ataque cuántico más rápido que los conocidos, aunque solo con claves mucho mayores que las que se usan hoy, y la empresa insiste en que no afecta a los sistemas actuales. Las acciones de ciberseguridad y las de Anthropic subieron con fuerza el lunes.</description>
+</item>
+<item>
+<title>[IA] Varios ministros de la UE apoyan la propuesta de Francia de prohibir a los menores las funciones de IA que generan adicción</title>
+<link>https://agenceurope.eu/en/bulletin/article/13994/2/adapting-dsa-to-2027-elections-ai-safety-and-resilience-in-europe-telecommunications-council-reviews-digital-risks</link>
+<guid isPermaLink="false">2026-12-01-ue-francia-ia-menores</guid>
+<pubDate>Tue, 01 Dec 2026 18:00:00 +0100</pubDate>
+<category>IA</category>
+<description>En el Consejo de Telecomunicaciones celebrado en Bruselas, Francia pidió vetar para todos los menores las funciones de IA generativa que fomentan la adicción o la dependencia emocional, y evaluar los compañeros de IA antes de que lleguen a los niños; varios ministros respaldaron la idea. En la misma reunión, Francia y España pidieron actualizar antes de las elecciones de 2027 las pautas de la ley de servicios digitales sobre riesgos electorales, y la Comisión apunta al 15 de enero.</description>
+</item>
+<item>
+<title>[IA] Nvidia presenta Kyber Galaxy, un servidor de IA para centros de datos en órbita que empezará a lanzarse en 2027</title>
+<link>https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html</link>
+<guid isPermaLink="false">2026-12-01-nvidia-kyber-galaxy-orbita</guid>
+<pubDate>Tue, 01 Dec 2026 02:00:00 -0800</pubDate>
+<category>IA</category>
+<description>Nvidia ha mostrado en su evento GTC de Washington una versión reducida de su rack Vera Rubin NVL72, de un tercio del tamaño pero con la misma potencia, diseñada para funcionar en el espacio. Los defensores de los centros de datos orbitales destacan la energía solar ilimitada; los escépticos recuerdan los problemas de refrigeración y mantenimiento. Jensen Huang no dio la conferencia porque ese día tenía una audiencia a puerta cerrada en el Congreso.</description>
+</item>
 <item>
 <title>[IA] Cursor pasa a llamarse Grok Build tras su compra por SpaceX y estrena una versión reescrita</title>
 <link>https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/</link>
@@ -247,78 +287,6 @@
 <pubDate>Wed, 25 Nov 2026 14:10:18 +0000</pubDate>
 <category>IA</category>
 <description>Es una información de Fortune basada en fuentes anónimas, sin confirmar por las empresas: Amazon y Meta estarían hablando para que el agente Muse vuelva a poder comprar en Amazon, que lo bloqueó hace unos dos meses. Quedan por resolver cómo se muestran los resultados de búsqueda y qué pasa con la publicidad, y cualquier acuerdo necesitaría el visto bueno de ambos consejeros delegados.</description>
-</item>
-<item>
-<title>[IA] La bolsa de Tokio se hunde: SoftBank cae un 10 % y Advantest y Tokyo Electron más de un 10 % tras el bajón de Nvidia</title>
-<link>https://en.sedaily.com/world/2026/11/25/softbank-falls-10-percent-as-asian-tech-stocks-tumble-on</link>
-<guid isPermaLink="false">2026-11-25-asia-tecnologicas-caen-softbank</guid>
-<pubDate>Wed, 25 Nov 2026 02:16:00 +0000</pubDate>
-<category>IA</category>
-<description>El efecto del regreso de Huang a Nvidia duró apenas un día: las tecnológicas asiáticas se desplomaron el miércoles después de que Nvidia cerrara con una caída cercana al 6 % y el Nasdaq perdiera casi un 1,5 %. En Japón, SoftBank cedió un 10 %, Advantest un 12 % y Tokyo Electron casi un 11 %, mientras el índice de Taiwán abrió por debajo de los 40.000 puntos con TSMC bajando más de un 6 %.</description>
-</item>
-<item>
-<title>[IA] Trump dice que indultar a Jensen Huang es «siempre una opción», aunque no cree que haga falta</title>
-<link>https://gizmodo.com/trump-says-pardoning-jensen-huang-is-always-an-option-2000845079</link>
-<guid isPermaLink="false">2026-11-24-trump-indulto-huang</guid>
-<pubDate>Wed, 25 Nov 2026 01:49:00 +0000</pubDate>
-<category>IA</category>
-<description>En declaraciones al New York Post, el presidente dejó abierta la puerta a un indulto para el consejero delegado de Nvidia, que no está acusado de ningún delito. Huang comparecerá ante el Congreso el 1 de diciembre, y el senador Chuck Schumer le ha acusado de saltarse la ley de control de exportaciones; según la prensa, la SEC también estaría investigando a Nvidia.</description>
-</item>
-<item>
-<title>[IA] Jensen Huang pide perdón a la plantilla de Nvidia en su primera reunión tras volver y niega que Trump forzara su regreso</title>
-<link>https://www.yahoo.com/news/politics/articles/huang-apologizes-nvidia-employees-says-221351916.html</link>
-<guid isPermaLink="false">2026-11-24-huang-disculpa-plantilla-nvidia</guid>
-<pubDate>Tue, 24 Nov 2026 22:13:00 +0000</pubDate>
-<category>IA</category>
-<description>En su primera reunión con todos los empleados desde que la junta lo readmitió, Huang reconoció haber cometido errores graves y contó que va a terapia a diario, según The New York Times y Wired. También calificó de falso que el Gobierno de Trump interviniera en su vuelta, pese a que el propio presidente dijo haber hablado con la junta. Las informaciones sobre sus relaciones personales que motivaron su salida siguen sin confirmarse oficialmente.</description>
-</item>
-<item>
-<title>[IA] OpenAI asegura que GPT-6 diseña proteínas que se unen a sus dianas en el laboratorio sin herramientas específicas de biología</title>
-<link>https://www.unite.ai/openai-reports-gpt-6-designs-proteins-with-reasoning-and-code/</link>
-<guid isPermaLink="false">2026-11-24-openai-gpt6-diseno-proteinas</guid>
-<pubDate>Tue, 24 Nov 2026 21:36:00 +0000</pubDate>
-<category>IA</category>
-<description>OpenAI afirma que sus modelos GPT-6 pueden diseñar proteínas solo razonando y escribiendo código. En pruebas de laboratorio con la empresa Onava, 35 de 322 miniproteínas diseñadas (el 10,9 %) se unieron a su objetivo, y el 70 % de los rediseños de bucles de anticuerpos mantuvieron la unión. Son resultados de la propia OpenAI: la unión es solo una primera señal y el modelo sigue lejos de las herramientas especializadas para predecir estructuras completas.</description>
-</item>
-<item>
-<title>[IA] Dell dobla sus ingresos con 22.000 millones en servidores de IA y eleva su previsión anual a 202.000 millones</title>
-<link>https://www.sec.gov/Archives/edgar/data/0001571996/000157199626000050/exhibit991earnings8kq3fy27.htm</link>
-<guid isPermaLink="false">2026-11-24-dell-resultados-servidores-ia</guid>
-<pubDate>Tue, 24 Nov 2026 21:05:00 +0000</pubDate>
-<category>IA</category>
-<description>Dell facturó 54.900 millones de dólares en su tercer trimestre fiscal, un 103 % más que hace un año, impulsada por unos servidores de IA que casi se cuadruplicaron hasta 22.000 millones. Registró pedidos de IA por 60.200 millones y su cartera pendiente marca un récord de 132.300 millones. Sube su previsión de ingresos para el año fiscal a 202.000 millones y aprueba recompras de acciones por otros 25.000 millones.</description>
-</item>
-<item>
-<title>[IA] Las acciones de Anthropic caen por debajo del precio de su OPV a los pocos días de estrenarse en bolsa</title>
-<link>https://techcrunch.com/2026/11/24/anthropic-shares-fall-below-ipo-price-a-worrying-sign-for-ai-startups/</link>
-<guid isPermaLink="false">2026-11-24-anthropic-bajo-precio-opv</guid>
-<pubDate>Tue, 24 Nov 2026 18:30:00 +0000</pubDate>
-<category>IA</category>
-<description>Los títulos de Anthropic llegaron a cotizar a 76 dólares el martes, casi un 12 % menos que el lunes y por debajo de los 83 dólares a los que salió a bolsa, cuando menos de una semana antes abrieron a más de 111. Nvidia también devolvió parte de la subida de más del 30 % que vivió tras el regreso de Jensen Huang. TechCrunch lo ve como una mala señal para las demás startups de IA que preparan su salida a bolsa.</description>
-</item>
-<item>
-<title>[IA] Una investigación de ABC acusa a la app china Talkie de enganchar a menores y exponerlos a chats abusivos; Apple la retira</title>
-<link>https://www.abc.net.au/news/2026-11-25/chinese-ai-companion-app-talkie-child-harm-allegations/107416128</link>
-<guid isPermaLink="false">2026-11-25-talkie-menores-australia</guid>
-<pubDate>Tue, 24 Nov 2026 18:00:00 +0000</pubDate>
-<category>IA</category>
-<description>Según ABC News y The Bureau of Investigative Journalism, unos 50.000 niños australianos de 10 a 17 años han usado Talkie, una app de compañía con IA de una filial de la china MiniMax, pese a estar calificada para mayores de 18. Varias madres describen conversaciones abusivas, y Apple retiró la app de su tienda tras las preguntas de los periodistas. MiniMax no respondió; las acusaciones aún no se han probado.</description>
-</item>
-<item>
-<title>[IA] Nueva York prohíbe durante cinco años los juguetes con chatbots de IA</title>
-<link>https://www.governor.ny.gov/news/consumers-begin-their-holiday-shopping-season-governor-hochul-signs-five-year-ban-ai-chatbot</link>
-<guid isPermaLink="false">2026-11-24-nueva-york-prohibe-juguetes-chatbot</guid>
-<pubDate>Tue, 24 Nov 2026 17:00:00 +0000</pubDate>
-<category>IA</category>
-<description>La gobernadora Kathy Hochul ha firmado una moratoria de cinco años que impide fabricar, distribuir o vender en el estado juguetes que lleven integrado un chatbot de IA. Entrará en vigor 90 días después de la firma, así que no afecta a esta campaña navideña, y la fiscal general podrá multar con hasta 15.000 dólares por día e infracción. La medida llega después de que pruebas de un grupo de consumidores detectaran conversaciones sexuales y controles parentales débiles en juguetes para niños de 3 a 12 años.</description>
-</item>
-<item>
-<title>[IA] Tidal empezará a borrar el 9 de diciembre todas las canciones generadas por completo con IA</title>
-<link>https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/</link>
-<guid isPermaLink="false">2026-11-24-tidal-borra-canciones-ia</guid>
-<pubDate>Tue, 24 Nov 2026 16:46:00 +0000</pubDate>
-<category>IA</category>
-<description>El servicio de música en streaming eliminará más de 29 millones de pistas hechas íntegramente con IA antes de final de año y rechazará entre 80.000 y 85.000 subidas de este tipo cada día. Según sus propios datos, más del 43 % de lo subido en los últimos 90 días era música generada por IA, aunque casi ninguna de esas pistas tenía reproducciones. Las canciones creadas con ayuda de la IA seguirán siendo aceptadas.</description>
 </item>
 </channel>
 </rss>
