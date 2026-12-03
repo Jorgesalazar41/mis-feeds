@@ -6,8 +6,48 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Wed, 02 Dec 2026 07:53:31 +0100</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 07:54:23 +0100</lastBuildDate>
 
+<item>
+<title>[IA] Entra en vigor la prohibición europea de las apps de IA que desnudan a personas en imágenes</title>
+<link>https://www.irishtimes.com/technology/2026/12/03/eu-ban-on-nudification-apps-is-a-victory-of-sorts-but-the-war-is-far-from-over/</link>
+<guid isPermaLink="false">2026-12-02-ue-prohibe-apps-desnudar-ia</guid>
+<pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
+<category>IA</category>
+<description>Desde el 2 de diciembre, la reforma de la Ley de IA europea prohíbe los sistemas pensados para crear imágenes íntimas sin consentimiento o material de abuso infantil, y también los que se lanzan sin salvaguardas razonables contra ese uso. Las multas pueden llegar a 35 millones de euros o al 7 % de la facturación mundial. Los críticos avisan de que habrá quien la esquive con VPN o modelos locales.</description>
+</item>
+<item>
+<title>[IA] OpenAI da marcha atrás y mantendrá sus modelos en Grok Build, el antiguo Cursor, tras un acuerdo con SpaceX</title>
+<link>https://news.sulat.com/2026/12/03/openai-grok-build/</link>
+<guid isPermaLink="false">2026-12-02-openai-spacex-grok-build-acuerdo</guid>
+<pubDate>Thu, 03 Dec 2026 00:46:00 +0000</pubDate>
+<category>IA</category>
+<description>OpenAI anunció el 2 de diciembre un acuerdo con SpaceX para que sus modelos, incluido Astra, sigan disponibles en Grok Build, el editor de código que hasta hace unos días se llamaba Cursor. La empresa había decidido en agosto cortar ese contrato y lo había ido prorrogando. No se han hecho públicas las condiciones económicas.</description>
+</item>
+<item>
+<title>[IA] Newsom anuncia una orden ejecutiva para que California prepare leyes de seguridad de la IA antes de que se aprueben</title>
+<link>https://www.kqed.org/news/12112296/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass</link>
+<guid isPermaLink="false">2026-12-02-newsom-orden-ejecutiva-seguridad-ia</guid>
+<pubDate>Wed, 02 Dec 2026 12:00:00 -0800</pubDate>
+<category>IA</category>
+<description>El gobernador de California dijo en un acto de Politico que firmará la semana que viene una orden para que las agencias del estado adelanten el trabajo de aplicar nuevas normas de seguridad de la IA. Varios legisladores preparan proyectos de ley basados en un informe de 85 páginas que publicó su Administración en noviembre. De momento es un anuncio: la orden aún no se ha firmado.</description>
+</item>
+<item>
+<title>[IA] Gemini Tasks, el agente que hace encargos por su cuenta, pasa a ser gratis en 190 países, aunque no en Europa</title>
+<link>https://9to5google.com/2026/12/02/gemini-tasks-free-world</link>
+<guid isPermaLink="false">2026-12-02-gemini-tasks-gratis-190-paises</guid>
+<pubDate>Wed, 02 Dec 2026 19:50:58 +0000</pubDate>
+<category>IA</category>
+<description>Google está abriendo gratis Gemini Tasks, la función que se presentó en mayo como Gemini Spark, a usuarios de 190 países y territorios tras probarla el mes pasado en solo seis. Permite lanzar hasta 15 tareas a la vez, programarlas y pausarlas desde una pestaña propia. Europa se queda fuera de este despliegue.</description>
+</item>
+<item>
+<title>[IA] Google lanza Gemini 4 Live, con respuestas de voz más rápidas y traducción simultánea en más de 70 idiomas</title>
+<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate</link>
+<guid isPermaLink="false">2026-12-02-google-gemini-4-live</guid>
+<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
+<category>IA</category>
+<description>Google ha presentado Gemini 4 Live, su nuevo modelo de voz en tiempo real, que según sus propias pruebas tarda unas tres veces menos en empezar a hablar (alrededor de 0,4 segundos). La variante Live Translate reduce a menos de dos segundos el retraso al traducir conversaciones en más de 70 idiomas. Llega desde hoy a la app de Gemini, Search Live, Google Translate y Meet, y las gafas inteligentes con traducción saldrán a la venta el 10 de diciembre.</description>
+</item>
 <item>
 <title>[IA] Amazon presenta Ergo, un modelo de pesos abiertos para programar con agentes, y un nuevo chip de inferencia</title>
 <link>https://www.thestar.com.my/tech/tech-news/2026/12/02/amazon-unveils-new-open-weight-ai-model-faster-chip-at-annual-conference</link>
@@ -247,46 +287,6 @@
 <pubDate>Thu, 26 Nov 2026 09:42:00 +0000</pubDate>
 <category>IA</category>
 <description>Fuentes citadas por Reuters aseguran que GLM-5.5, el gran modelo de Z.AI previsto para este mes, podría irse al primer trimestre de 2027, y que Moonshot teme que el hueco entre sus lanzamientos pase de unos seis meses a un año si pierde el cómputo que alquila fuera de China. Las causas serían la nueva norma de licencias de EE. UU. para centros de datos en el extranjero y las medidas contra la destilación de modelos estadounidenses. Ninguna de las dos empresas lo ha confirmado.</description>
-</item>
-<item>
-<title>[IA] Una investigación de CBS News revela que dos clientes californianos de Nvidia están controlados por empresas chinas</title>
-<link>https://www.cbsnews.com/news/nvidia-china-ai-chips-computing-sales/</link>
-<guid isPermaLink="false">2026-11-25-cbs-clientes-nvidia-capital-chino</guid>
-<pubDate>Wed, 25 Nov 2026 23:10:00 +0000</pubDate>
-<category>IA</category>
-<description>Según la cadena, RiCloud AI, socio preferente de Nvidia con sede en San José, pertenece a una empresa de Shenzhen, y Aivres, la antigua Inspur, habría exportado al menos 5.600 millones de dólares en tecnología avanzada al sudeste asiático entre 2024 y 2026. CBS aclara que el Gobierno no ha acusado de nada a RiCloud ni a su matriz; las sospechas de desvío de chips a China siguen siendo acusaciones.</description>
-</item>
-<item>
-<title>[IA] La FCC autoriza a SpaceX a lanzar hasta un millón de satélites para su red de centros de datos orbitales Starmind</title>
-<link>https://www.satellitetoday.com/connectivity/2026/11/25/fcc-approves-spacexs-1-million-satellite-orbital-data-center-constellation/</link>
-<guid isPermaLink="false">2026-11-25-fcc-spacex-starmind</guid>
-<pubDate>Wed, 25 Nov 2026 20:39:03 +0000</pubDate>
-<category>IA</category>
-<description>Es la primera constelación de centros de datos en órbita que aprueba el regulador estadounidense: los satélites volarían entre 500 y unos 1.000 km de altura y cada uno llevaría de media 175 kW de capacidad de cómputo. SpaceX quiere empezar los lanzamientos en 2027; la FCC desestimó las objeciones de Amazon, Viasat y la Sociedad Astronómica Estadounidense, y varios expertos dudan de que el concepto sea viable técnica y económicamente.</description>
-</item>
-<item>
-<title>[IA] Dario Amodei tacha de «absurdas» las acusaciones de que Anthropic quiere ceder el control humano a la IA</title>
-<link>https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/</link>
-<guid isPermaLink="false">2026-11-25-amodei-rechaza-acusaciones-control</guid>
-<pubDate>Wed, 25 Nov 2026 19:44:24 +0000</pubDate>
-<category>IA</category>
-<description>En un largo mensaje en X, el consejero delegado de Anthropic respondió a rivales como Sam Altman y Alexandr Wang, que le acusan de querer renunciar a la supervisión humana. Amodei dijo que la empresa no debería desarrollar sus siguientes modelos de frontera de forma totalmente autónoma, sin un control humano real, y marcó como límite la automejora recursiva.</description>
-</item>
-<item>
-<title>[IA] Anthropic traslada su API de mensajes de Python a Rust con ayuda de agentes de Claude y reduce un 70 % el uso de CPU</title>
-<link>https://www.anthropic.com/research/migrating-api-to-rust</link>
-<guid isPermaLink="false">2026-11-25-anthropic-api-rust</guid>
-<pubDate>Wed, 25 Nov 2026 16:27:00 +0000</pubDate>
-<category>IA</category>
-<description>Anthropic ha contado cómo reescribió en Rust la API de mensajes que da servicio a Claude, usando la API de producción como referencia para que agentes de Claude detectaran y corrigieran las diferencias entre ambas versiones. Según la empresa, la nueva versión gasta alrededor de un 70 % menos de CPU por petición, recorta un 20 % la mediana del tiempo hasta el primer token y se desplegó sin cortes de servicio.</description>
-</item>
-<item>
-<title>[IA] Amazon y Meta negocian levantar el bloqueo al agente de compras Muse en la tienda de Amazon (según Fortune)</title>
-<link>https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/</link>
-<guid isPermaLink="false">2026-11-25-amazon-meta-muse-negociacion</guid>
-<pubDate>Wed, 25 Nov 2026 14:10:18 +0000</pubDate>
-<category>IA</category>
-<description>Es una información de Fortune basada en fuentes anónimas, sin confirmar por las empresas: Amazon y Meta estarían hablando para que el agente Muse vuelva a poder comprar en Amazon, que lo bloqueó hace unos dos meses. Quedan por resolver cómo se muestran los resultados de búsqueda y qué pasa con la publicidad, y cualquier acuerdo necesitaría el visto bueno de ambos consejeros delegados.</description>
 </item>
 </channel>
 </rss>
