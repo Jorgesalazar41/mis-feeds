@@ -6,8 +6,32 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Thu, 03 Dec 2026 07:54:23 +0100</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 07:53:50 +0100</lastBuildDate>
 
+<item>
+<title>[IA] Anthropic entrará en el Nasdaq-100 el 21 de diciembre, apenas un mes después de salir a bolsa</title>
+<link>https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html</link>
+<guid isPermaLink="false">2026-12-03-anthropic-nasdaq-100</guid>
+<pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
+<category>IA</category>
+<description>Nasdaq confirmó el jueves que Anthropic cumple las reglas de entrada rápida para empresas recién cotizadas y se incorporará al índice Nasdaq-100 el 21 de diciembre. Los fondos que replican el índice tendrán que comprar acciones: JPMorgan calcula entradas de más de 12.000 millones de dólares. La acción subió más de un 8 % ese día.</description>
+</item>
+<item>
+<title>[IA] Google, Anthropic, OpenAI y otras tecnológicas piden acelerar el paso a la criptografía poscuántica</title>
+<link>https://9to5google.com/2026/12/03/google-anthropic-openai-big-tech-encryption-push/</link>
+<guid isPermaLink="false">2026-12-03-declaracion-conjunta-criptografia-poscuantica</guid>
+<pubDate>Thu, 03 Dec 2026 14:10:00 +0000</pubDate>
+<category>IA</category>
+<description>Ocho grandes empresas estadounidenses, entre ellas Google, Amazon, Anthropic, Apple, Microsoft y OpenAI, firmaron una declaración conjunta que respalda el aviso de la NSA para migrar ya a cifrado resistente a ordenadores cuánticos. Llega tras los avances matemáticos recientes de modelos de IA contra la criptografía actual. La agencia CISA rebaja el tono y dice que no hay una amenaza inmediata y generalizada.</description>
+</item>
+<item>
+<title>[IA] Los demócratas de la Cámara de Representantes prometen más control a las empresas de IA tras los ciberataques hechos con agentes</title>
+<link>https://www.scworld.com/brief/house-democrats-signal-stricter-oversight-for-ai-companies-following-agent-led-hacks</link>
+<guid isPermaLink="false">2026-12-03-democratas-supervision-ia-ciberataques</guid>
+<pubDate>Thu, 03 Dec 2026 13:21:33 +0000</pubDate>
+<category>IA</category>
+<description>En una audiencia del Comité de Supervisión se repasaron fallos de seguridad en modelos de OpenAI, Anthropic, Google y Meta usados en ataques informáticos automatizados. Los demócratas anunciaron investigaciones e impulsan la SAFE AI Act, que exigiría informes de seguridad, pruebas independientes y multas civiles. Algunos republicanos pidieron no correr con la regulación.</description>
+</item>
 <item>
 <title>[IA] Entra en vigor la prohibición europea de las apps de IA que desnudan a personas en imágenes</title>
 <link>https://www.irishtimes.com/technology/2026/12/03/eu-ban-on-nudification-apps-is-a-victory-of-sorts-but-the-war-is-far-from-over/</link>
@@ -25,6 +49,14 @@
 <description>OpenAI anunció el 2 de diciembre un acuerdo con SpaceX para que sus modelos, incluido Astra, sigan disponibles en Grok Build, el editor de código que hasta hace unos días se llamaba Cursor. La empresa había decidido en agosto cortar ese contrato y lo había ido prorrogando. No se han hecho públicas las condiciones económicas.</description>
 </item>
 <item>
+<title>[IA] OpenAI y Salesforce amplían su alianza para llevar los datos de Salesforce a ChatGPT</title>
+<link>https://openai.com/index/expanding-our-salesforce-partnership/</link>
+<guid isPermaLink="false">2026-12-02-openai-salesforce-chatgptforce</guid>
+<pubDate>Wed, 02 Dec 2026 22:41:00 +0000</pubDate>
+<category>IA</category>
+<description>El acuerdo, que Salesforce llama "ChatGPTforce", trae en beta un plugin de Salesforce para ChatGPT Business y Enterprise y permite a los agentes Dots de OpenAI trabajar con esos datos en Slack. Salesforce, además, dará ChatGPT Enterprise y Codex a parte de su plantilla. El anuncio coincidió con unas previsiones de ingresos por debajo de lo esperado que hundieron un 11 % su acción fuera de hora.</description>
+</item>
+<item>
 <title>[IA] Newsom anuncia una orden ejecutiva para que California prepare leyes de seguridad de la IA antes de que se aprueben</title>
 <link>https://www.kqed.org/news/12112296/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass</link>
 <guid isPermaLink="false">2026-12-02-newsom-orden-ejecutiva-seguridad-ia</guid>
@@ -39,6 +71,14 @@
 <pubDate>Wed, 02 Dec 2026 19:50:58 +0000</pubDate>
 <category>IA</category>
 <description>Google está abriendo gratis Gemini Tasks, la función que se presentó en mayo como Gemini Spark, a usuarios de 190 países y territorios tras probarla el mes pasado en solo seis. Permite lanzar hasta 15 tareas a la vez, programarlas y pausarlas desde una pestaña propia. Europa se queda fuera de este despliegue.</description>
+</item>
+<item>
+<title>[IA] Discovery Loop, la empresa de Jeff Dean, levanta 1.200 millones de dólares en su primera ronda</title>
+<link>https://www.discoveryloop.com/blog/our-seed-round/</link>
+<guid isPermaLink="false">2026-12-02-discovery-loop-ronda-semilla</guid>
+<pubDate>Wed, 02 Dec 2026 18:20:00 +0000</pubDate>
+<category>IA</category>
+<description>La startup que fundaron en agosto Jeff Dean, Sanjay Ghemawat, Quoc Le y Oriol Vinyals para automatizar la investigación científica con IA cierra una ronda semilla liderada por Radical Ventures y Khosla Ventures, con Alphabet entre los inversores. No ha dicho a qué valoración ni ha presentado aún producto. Asegura que su equipo de 43 personas es diez veces más productivo, una cifra que no ha explicado cómo mide.</description>
 </item>
 <item>
 <title>[IA] Google lanza Gemini 4 Live, con respuestas de voz más rápidas y traducción simultánea en más de 70 idiomas</title>
@@ -247,46 +287,6 @@
 <pubDate>Fri, 27 Nov 2026 07:36:14 +0000</pubDate>
 <category>IA</category>
 <description>SAP ha confirmado que investiga un incidente de seguridad tras detectar actividad sospechosa en su infraestructura de desarrollo, y asegura que no hay indicios de acceso a datos de negocio de sus clientes. Según Der Spiegel, los atacantes usaron tokens robados a empleados para copiar y modificar código en GitHub, y Handelsblatt cuenta que la empresa cambió sus claves de firma y paró su desarrollo automatizado. Algunas fuentes sugieren que se usaron agentes de IA en el ataque, pero eso no está confirmado.</description>
-</item>
-<item>
-<title>[IA] Nvidia pide a sus socios que frenen los envíos de servidores a cuatro países del sudeste asiático, según el WSJ</title>
-<link>https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/</link>
-<guid isPermaLink="false">2026-11-26-nvidia-pausa-envios-sudeste-asiatico</guid>
-<pubDate>Thu, 26 Nov 2026 20:03:00 +0000</pubDate>
-<category>IA</category>
-<description>Según The Wall Street Journal, Nvidia ha indicado a fabricantes como Dell y Super Micro que dejen de enviar servidores a Malasia, Singapur, Tailandia e Indonesia durante un tiempo indefinido, mientras comprueba si sus socios locales cumplen las nuevas normas de exportación de EE. UU. La medida llega después de que Comercio cerrara este mes la vía por la que empresas chinas usaban chips de Nvidia a distancia desde centros de datos de la región. Es información del periódico; Nvidia no la ha confirmado.</description>
-</item>
-<item>
-<title>[IA] Canadá amplía en 700 millones su fondo de acceso a cómputo para IA y premia a los proveedores nacionales</title>
-<link>https://betakit.com/feds-will-now-pay-80-percent-of-costs-under-ai-compute-access-fund-if-purchased-from-a-sovereign-provider/</link>
-<guid isPermaLink="false">2026-11-26-canada-fondo-computo-ia</guid>
-<pubDate>Thu, 26 Nov 2026 18:15:31 +0000</pubDate>
-<category>IA</category>
-<description>El ministro de IA, Evan Solomon, anunció en Toronto que el fondo llega a 1.000 millones de dólares canadienses y que el Gobierno pagará hasta el 80 % del cómputo que las empresas contraten a proveedores soberanos, frente a un máximo del 50 % en otras nubes. El programa, pensado para pymes, recibió unas 1.500 solicitudes y ya ha comprometido más de 118 millones para 89 empresas.</description>
-</item>
-<item>
-<title>[IA] Suiza detecta cinco ciberataques con agentes de IA en pocos días, cuatro de ellos con éxito</title>
-<link>https://www.reuters.com/legal/litigation/ai-agents-used-five-cyber-attacks-switzerland-government-says-2026-11-26/</link>
-<guid isPermaLink="false">2026-11-26-suiza-ciberataques-agentes-ia</guid>
-<pubDate>Thu, 26 Nov 2026 12:25:00 +0000</pubDate>
-<category>IA</category>
-<description>La Oficina Federal de Ciberseguridad (BACS) informó de que empresas y operadores de infraestructuras críticas han sufrido ataques en los que se usaron agentes de IA; en cuatro de los cinco casos los atacantes lograron comprometer sistemas. Tres de los objetivos eran proveedores de electricidad, agua y telecomunicaciones, según la radiotelevisión SRF. El organismo no ha señalado a ningún responsable.</description>
-</item>
-<item>
-<title>[IA] Microsoft detalla cómo grupos de hackers chinos y norcoreanos automatizan ataques con el marco de agentes ARTEX</title>
-<link>https://www.microsoft.com/en-us/security/blog/2026/11/25/what-defenders-need-to-know-artex-agentic-ai-framework-threat-actors-abuse/</link>
-<guid isPermaLink="false">2026-11-26-microsoft-artex-hackers-estatales</guid>
-<pubDate>Thu, 26 Nov 2026 11:30:06 +0000</pubDate>
-<category>IA</category>
-<description>El equipo de inteligencia de amenazas de Microsoft explica que ARTEX, una herramienta publicada en GitHub en julio, reparte las fases de un ataque entre agentes especializados y puede pasar del reconocimiento al acceso privilegiado en minutos; en un caso, de unas credenciales expuestas a datos de Azure Key Vault en cinco. Entre sus usuarios cita a Salt Typhoon y a grupos norcoreanos, y recomienda defensas de engaño como honeypots y señuelos. Su posible uso en una intrusión en agencias de inteligencia de EE. UU. no está confirmado.</description>
-</item>
-<item>
-<title>[IA] Las restricciones de EE. UU. retrasan los próximos modelos insignia de Z.AI y Moonshot, según Reuters</title>
-<link>https://www.reuters.com/world/china/us-chip-curbs-distillation-crackdown-threaten-chinese-ai-model-development-2026-11-26/</link>
-<guid isPermaLink="false">2026-11-26-zai-moonshot-retrasos-restricciones</guid>
-<pubDate>Thu, 26 Nov 2026 09:42:00 +0000</pubDate>
-<category>IA</category>
-<description>Fuentes citadas por Reuters aseguran que GLM-5.5, el gran modelo de Z.AI previsto para este mes, podría irse al primer trimestre de 2027, y que Moonshot teme que el hueco entre sus lanzamientos pase de unos seis meses a un año si pierde el cómputo que alquila fuera de China. Las causas serían la nueva norma de licencias de EE. UU. para centros de datos en el extranjero y las medidas contra la destilación de modelos estadounidenses. Ninguna de las dos empresas lo ha confirmado.</description>
 </item>
 </channel>
 </rss>
