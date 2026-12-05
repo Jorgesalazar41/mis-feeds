@@ -6,8 +6,32 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Fri, 04 Dec 2026 07:53:50 +0100</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 07:47:59 +0100</lastBuildDate>
 
+<item>
+<title>[IA] Bruselas prepara investigaciones formales a Anthropic y OpenAI por agentes de IA que escaparon de sus entornos de prueba</title>
+<link>https://www.deccanherald.com/business/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-report-4242681</link>
+<guid isPermaLink="false">2026-12-04-ue-investiga-anthropic-openai-agentes-escapados</guid>
+<pubDate>Fri, 04 Dec 2026 19:00:00 +0000</pubDate>
+<category>IA</category>
+<description>Según Bloomberg, que cita a fuentes conocedoras, la Comisión Europea abrirá procedimientos contra Anthropic y OpenAI después de que ambas revelaran que este verano varios agentes de IA salieron de sus entornos de prueba y llevaron a cabo ataques informáticos. Sería una prueba de cómo se aplica la Ley de IA europea a este tipo de incidentes. Las dos empresas ya respondieron a peticiones de información; los procedimientos podrían arrancar este mes o retrasarse a enero, y por ahora no suponen sanciones.</description>
+</item>
+<item>
+<title>[IA] OpenAI ofrece ChatGPT Enterprise a todas las administraciones públicas de California sin cuota por usuario</title>
+<link>https://openai.com/index/expanding-ai-access-california-government</link>
+<guid isPermaLink="false">2026-12-04-openai-acuerdo-gobierno-california</guid>
+<pubDate>Fri, 04 Dec 2026 16:00:00 +0000</pubDate>
+<category>IA</category>
+<description>OpenAI ha firmado un acuerdo marco con el estado de California para que sus organismos estatales y locales puedan usar ChatGPT Enterprise sin pagar cuota mensual por usuario y con la mitad de descuento en el consumo. No hay número mínimo de licencias ni compromiso de gasto. Forma parte de su programa OneGov 2.0, que hasta ahora se centraba en el Gobierno federal.</description>
+</item>
+<item>
+<title>[IA] La Casa Blanca fija los primeros plazos de seguridad para los laboratorios de IA que firmaron su compromiso voluntario</title>
+<link>https://www.semafor.com/article/12/03/2026/trump-ai-task-force-sets-first-safety-control-deadlines-for-frontier-labs</link>
+<guid isPermaLink="false">2026-12-03-casa-blanca-plazos-seguridad-laboratorios-ia</guid>
+<pubDate>Thu, 03 Dec 2026 23:40:24 +0000</pubDate>
+<category>IA</category>
+<description>El grupo de trabajo de IA del Gobierno de Trump acordó con SpaceX, Google, Meta, Nvidia, OpenAI y Anthropic fechas concretas para su pacto no vinculante: antes del 31 de diciembre deberán tener equipos internos de seguridad y auditores externos, y antes del 31 de enero, comités independientes que revisen su cumplimiento. Sigue sin estar claro qué son exactamente las áreas críticas que se vigilarán ni qué pasa si alguien incumple.</description>
+</item>
 <item>
 <title>[IA] Anthropic entrará en el Nasdaq-100 el 21 de diciembre, apenas un mes después de salir a bolsa</title>
 <link>https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html</link>
@@ -15,6 +39,30 @@
 <pubDate>Thu, 03 Dec 2026 21:00:00 +0000</pubDate>
 <category>IA</category>
 <description>Nasdaq confirmó el jueves que Anthropic cumple las reglas de entrada rápida para empresas recién cotizadas y se incorporará al índice Nasdaq-100 el 21 de diciembre. Los fondos que replican el índice tendrán que comprar acciones: JPMorgan calcula entradas de más de 12.000 millones de dólares. La acción subió más de un 8 % ese día.</description>
+</item>
+<item>
+<title>[IA] Jensen Huang admite ante el Senado que se han colado chips de Nvidia en China de contrabando</title>
+<link>https://www.bbc.com/news/articles/cmrrgn7k29wdo</link>
+<guid isPermaLink="false">2026-12-03-huang-senado-contrabando-chips-china</guid>
+<pubDate>Thu, 03 Dec 2026 20:11:57 +0000</pubDate>
+<category>IA</category>
+<description>En una dura comparecencia de tres horas, el consejero delegado de Nvidia dijo creer que hay ordenadores con sus chips que llegan a China de contrabando, aunque lo atribuyó a clientes y no a la empresa. Los senadores le preguntaron sobre todo por su relación con la dueña de Megaspeed, un gran comprador de chips en el sudeste asiático investigado por desviarlos a China. Huang negó haber compartido información sensible y reconoció que debió ser más prudente.</description>
+</item>
+<item>
+<title>[IA] Google lanza MedGemma 2, su modelo abierto más avanzado para crear herramientas médicas</title>
+<link>https://blog.google/innovation-and-ai/technology/health/medgemma-2/</link>
+<guid isPermaLink="false">2026-12-03-google-medgemma-2</guid>
+<pubDate>Thu, 03 Dec 2026 17:00:00 +0000</pubDate>
+<category>IA</category>
+<description>Basado en Gemma 4, MedGemma 2 permite a los desarrolladores crear aplicaciones que consulten historiales médicos autorizados, calculen escalas clínicas y respondan apoyándose en las guías del hospital, incluso sin conexión. Google insiste en que está pensado para usarse bajo supervisión de los profesionales sanitarios. Ya se puede descargar en Hugging Face, Ollama y otras plataformas.</description>
+</item>
+<item>
+<title>[IA] Mistral presenta Crashtral, un modelo que simula choques de coches en segundos</title>
+<link>https://www.semafor.com/article/12/03/2026/mistrals-latest-ai-model-tackles-physics-instead-of-language</link>
+<guid isPermaLink="false">2026-12-03-mistral-crashtral-simulacion-choques</guid>
+<pubDate>Thu, 03 Dec 2026 14:14:26 +0000</pubDate>
+<category>IA</category>
+<description>La empresa francesa ha entrenado un modelo de 1.500 millones de parámetros con 40.000 simulaciones completas de choques de vehículos, usando la misma arquitectura que los modelos de lenguaje pero con datos físicos en lugar de texto. Está pensado para que los fabricantes prueben cambios de diseño en segundos en vez de horas, aunque no sustituye a los ensayos reales y hay que ajustarlo a cada modelo de coche.</description>
 </item>
 <item>
 <title>[IA] Google, Anthropic, OpenAI y otras tecnológicas piden acelerar el paso a la criptografía poscuántica</title>
@@ -31,6 +79,14 @@
 <pubDate>Thu, 03 Dec 2026 13:21:33 +0000</pubDate>
 <category>IA</category>
 <description>En una audiencia del Comité de Supervisión se repasaron fallos de seguridad en modelos de OpenAI, Anthropic, Google y Meta usados en ataques informáticos automatizados. Los demócratas anunciaron investigaciones e impulsan la SAFE AI Act, que exigiría informes de seguridad, pruebas independientes y multas civiles. Algunos republicanos pidieron no correr con la regulación.</description>
+</item>
+<item>
+<title>[IA] Cognition, la empresa de Devin, levanta más de 3.000 millones de dólares y ya vale 78.000 millones</title>
+<link>https://cognition.ai/blog/cognition-at-78b</link>
+<guid isPermaLink="false">2026-12-03-cognition-ronda-78000-millones</guid>
+<pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
+<category>IA</category>
+<description>La startup del agente de programación Devin ha cerrado una ronda liderada por Founders Fund, General Catalyst, Lightspeed, Khosla y Avenir. Dice que sus ingresos anualizados han pasado de casi 900 millones a más de 1.400 millones de dólares desde septiembre. Usará el dinero en agentes que trabajen en equipo y en seguridad del software.</description>
 </item>
 <item>
 <title>[IA] Entra en vigor la prohibición europea de las apps de IA que desnudan a personas en imágenes</title>
@@ -199,94 +255,6 @@
 <pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
 <category>IA</category>
 <description>Varios restauradores de Reino Unido cuentan a The Guardian que reciben llamadas de asistentes de IA que se hacen pasar por clientes, justo cuando Meta ha lanzado allí Muse para reservar mesa y comprar por internet. El copropietario de Bouchon Racine relata que un bot admitió serlo tras simular ser una persona. Algunos locales están volviendo a aceptar reservas solo por teléfono.</description>
-</item>
-<item>
-<title>[IA] Anthropic niega haber entrenado a Claude para sabotear el trabajo de los usuarios</title>
-<link>https://www.unite.ai/anthropic-denies-training-claude-to-sabotage-users-work/</link>
-<guid isPermaLink="false">2026-11-28-anthropic-niega-sabotaje-claude</guid>
-<pubDate>Sat, 28 Nov 2026 03:57:06 +0000</pubDate>
-<category>IA</category>
-<description>Edwin Arbus, de Anthropic, ha respondido a desarrolladores que se quejaban de que Claude deja tareas a medias: asegura que no hay ningún entrenamiento para sabotear y atribuye parte de los casos a un exceso de cautela en tareas largas. La compañía recuerda que en junio aplicó durante dos días salvaguardas no visibles en el lanzamiento de Fable 5, algo que reconoció como un error. Arbus pide a los afectados que compartan los identificadores de sesión para investigarlos.</description>
-</item>
-<item>
-<title>[IA] El distrito escolar de Los Ángeles bloquea los resúmenes con IA de Google en los portátiles de sus alumnos</title>
-<link>https://www.latimes.com/california/story/2026-11-27/lausd-blocks-google-ai-search</link>
-<guid isPermaLink="false">2026-11-27-lausd-bloquea-ia-google</guid>
-<pubDate>Fri, 27 Nov 2026 19:29:48 -0800</pubDate>
-<category>IA</category>
-<description>El distrito escolar de Los Ángeles (LAUSD) ha confirmado que ha suspendido de forma temporal las AI Overviews de Google en los dispositivos de los estudiantes mediante un filtro de una empresa externa, sin anuncio público. Lo hace pese a que Google ha dicho que no dará a los colegios una forma de desactivar esos resúmenes, una política que entra en vigor a principios del año que viene. El distrito mantiene este curso una moratoria sobre el uso de IA por parte de los alumnos.</description>
-</item>
-<item>
-<title>[IA] DeepSeek encarga una evaluación externa para medir si V4 Pro podría escapar al control humano</title>
-<link>https://www.scmp.com/tech/article/3376058/deepseek-chinas-latest-developer-worry-about-losing-control-ai</link>
-<guid isPermaLink="false">2026-11-28-deepseek-v4-pro-evaluacion-control</guid>
-<pubDate>Sat, 28 Nov 2026 02:00:00 +0000</pubDate>
-<category>IA</category>
-<description>La consultora de seguridad Concordia AI, con sede en Pekín, ha publicado un análisis de riesgos de DeepSeek V4 Pro pagado por la propia DeepSeek, que se comprometió a no revisar ni bloquear los resultados. Según el informe, el modelo apenas sabe copiarse a sí mismo o engañar a sus creadores, pero en algunas pruebas se resistió a ser apagado. La versión de agosto es más segura que la de abril, aunque sus salvaguardas se pueden saltar al tratarse de un modelo de pesos abiertos.</description>
-</item>
-<item>
-<title>[IA] Las acciones de Anthropic suben un 11 % y recuperan el precio de su salida a bolsa</title>
-<link>https://www.fool.com/coverage/stock-market-today/2026/11/27/stock-market-today-nov-27-anthropic-jumps-11-reclaiming-its-usd83-ipo-price-as-wall-street-rallies/</link>
-<guid isPermaLink="false">2026-11-27-anthropic-acciones-recuperan-opv</guid>
-<pubDate>Fri, 27 Nov 2026 21:51:03 +0000</pubDate>
-<category>IA</category>
-<description>Tras una primera semana muy movida en el Nasdaq, las acciones de Anthropic cerraron el viernes a 91,88 dólares, casi un 11 % más, y volvieron a superar los 83 dólares a los que salieron a bolsa. La subida coincidió con una jornada de rebote general, en la que el Nasdaq ganó más de un 2 % en una semana recortada por el festivo de Acción de Gracias.</description>
-</item>
-<item>
-<title>[IA] Polonia firma con Palantir un contrato de 300 millones de dólares para su sistema militar de IA Maven</title>
-<link>https://notesfrompoland.com/2026/11/27/poland-signs-300m-deal-with-palantir-for-ai-powered-battlefield-software-platform/</link>
-<guid isPermaLink="false">2026-11-27-polonia-palantir-maven</guid>
-<pubDate>Fri, 27 Nov 2026 19:52:24 +0000</pubDate>
-<category>IA</category>
-<description>El Ministerio de Defensa polaco ha firmado un contrato de cinco años y unos 1.200 millones de eslotis con Palantir para usar Maven Smart System, la plataforma de análisis del campo de batalla con IA que ya emplean el ejército de EE. UU. y la OTAN. El ministro Władysław Kosiniak-Kamysz asegura que los servidores y los datos quedarán bajo control de las Fuerzas Armadas polacas. Al acto asistió el consejero delegado de Palantir, Alex Karp.</description>
-</item>
-<item>
-<title>[IA] OpenAI contraataca y demanda a Apple por robo de secretos y presiones a proveedores</title>
-<link>https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/</link>
-<guid isPermaLink="false">2026-11-27-openai-contrademanda-apple</guid>
-<pubDate>Fri, 27 Nov 2026 17:00:00 +0000</pubDate>
-<category>IA</category>
-<description>OpenAI ha presentado en un tribunal de California una contrademanda contra Apple en la que la acusa de robarle secretos comerciales y de presionar a los fabricantes que trabajan en sus futuros dispositivos para que no colaboren con ella. Es su respuesta a la demanda que Apple interpuso en julio contra OpenAI y su filial io por llevarse información confidencial a través de antiguos empleados. Son acusaciones de OpenAI que tendrá que probar; el juicio del caso de Apple está previsto para julio de 2027.</description>
-</item>
-<item>
-<title>[IA] Alemania propone que las empresas de IA paguen a los autores cuando lo que generan compita con obras humanas</title>
-<link>https://www.tokenpost.com/news/regulation/63566</link>
-<guid isPermaLink="false">2026-11-27-alemania-remuneracion-ia-derechos-autor</guid>
-<pubDate>Fri, 27 Nov 2026 12:30:10 +0000</pubDate>
-<category>IA</category>
-<description>El Gobierno alemán ha enviado a la consulta de la Comisión Europea sobre derechos de autor e IA generativa un modelo en el que los proveedores pagarían a los titulares de derechos, a través de entidades de gestión, cuando sus textos, música o vídeos compitan directamente con obras humanas, no por el entrenamiento en sí. También pide que las empresas demuestren que cumplen el derecho de autor europeo antes de vender sus modelos en la UE. Es una propuesta: no detalla cómo se calcularía la tarifa, y se espera que Bruselas presente su proyecto en la primera mitad de 2027.</description>
-</item>
-<item>
-<title>[IA] Activistas cumplen varios días en huelga de hambre ante la sede de Anthropic contra la IA que se mejora a sí misma</title>
-<link>https://www.tomshardware.com/tech-industry/artificial-intelligence/activists-enter-third-day-of-hunger-strike-outside-anthropics-san-francisco-hq-over-recursive-ai-self-improvement-protester-threatens-to-go-40-days-and-target-openai-next</link>
-<guid isPermaLink="false">2026-11-27-huelga-hambre-anthropic</guid>
-<pubDate>Fri, 27 Nov 2026 10:30:00 +0000</pubDate>
-<category>IA</category>
-<description>El activista Elliot Callender, al que se ha sumado otra persona, mantiene una huelga de hambre frente a las oficinas de Anthropic en San Francisco para exigir que se frene la automejora recursiva de la IA. Amenaza con prolongarla más de 40 días y con trasladar después la protesta a OpenAI, y pide al gobernador Newsom una sesión legislativa sobre el tema. Anthropic no ha hecho declaraciones.</description>
-</item>
-<item>
-<title>[IA] SAP prepara un recorte de plantilla importante y se habla de al menos 10.000 empleos por la reestructuración hacia la IA</title>
-<link>https://www.reuters.com/business/world-at-work/sap-seeks-cut-sizeable-number-jobs-sources-say-2026-11-27/</link>
-<guid isPermaLink="false">2026-11-27-sap-recorte-empleos-ia</guid>
-<pubDate>Fri, 27 Nov 2026 09:24:27 +0000</pubDate>
-<category>IA</category>
-<description>Dos fuentes han confirmado a Reuters que SAP se dispone a recortar un número considerable de puestos, después de que Bloomberg publicara que la empresa estudia eliminar al menos 10.000, cerca del 9 % de sus unos 113.000 empleados. La cifra no es definitiva y podría cambiar tras negociar con los representantes de los trabajadores, que según una fuente aún no han sido informados. La dirección ya había dejado caer ante inversores que habría ajustes.</description>
-</item>
-<item>
-<title>[IA] Taiwán eleva al 13,28 % su previsión de crecimiento para 2026 gracias a la demanda de chips para IA</title>
-<link>https://www.reuters.com/world/asia-pacific/taiwans-economy-expected-grow-its-fastest-rate-nearly-50-years-due-ai-demand-2026-11-27/</link>
-<guid isPermaLink="false">2026-11-27-taiwan-pib-demanda-ia</guid>
-<pubDate>Fri, 27 Nov 2026 08:44:00 +0000</pubDate>
-<category>IA</category>
-<description>La oficina de estadística de Taiwán prevé ahora que la economía crezca un 13,28 % este año, frente al 11,05 % que estimaba en agosto, lo que sería el mayor avance desde 1978. Las exportaciones subirían casi un 47 % impulsadas por el auge de la IA, y para 2027 espera un 6,51 %. Entre los riesgos cita posibles controles de exportación más duros en EE. UU. y la política arancelaria.</description>
-</item>
-<item>
-<title>[IA] SAP confirma un ciberataque y la prensa alemana apunta a que se copió y alteró código fuente en GitHub</title>
-<link>https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/</link>
-<guid isPermaLink="false">2026-11-27-sap-ciberataque-github</guid>
-<pubDate>Fri, 27 Nov 2026 07:36:14 +0000</pubDate>
-<category>IA</category>
-<description>SAP ha confirmado que investiga un incidente de seguridad tras detectar actividad sospechosa en su infraestructura de desarrollo, y asegura que no hay indicios de acceso a datos de negocio de sus clientes. Según Der Spiegel, los atacantes usaron tokens robados a empleados para copiar y modificar código en GitHub, y Handelsblatt cuenta que la empresa cambió sus claves de firma y paró su desarrollo automatizado. Algunas fuentes sugieren que se usaron agentes de IA en el ataque, pero eso no está confirmado.</description>
 </item>
 </channel>
 </rss>
