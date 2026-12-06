@@ -6,8 +6,40 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Sat, 05 Dec 2026 07:47:59 +0100</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 07:56:50 +0100</lastBuildDate>
 
+<item>
+<title>[IA] Nvidia no presenta a tiempo sus cuentas trimestrales y reconoce fallos graves en sus controles internos</title>
+<link>https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q</link>
+<guid isPermaLink="false">2026-12-04-nvidia-retrasa-10q-debilidades-control</guid>
+<pubDate>Fri, 04 Dec 2026 23:00:00 +0000</pubDate>
+<category>IA</category>
+<description>Nvidia pidió a la SEC más tiempo para entregar su informe trimestral y admitió debilidades materiales en el control de su información financiera, entre ellas que altos directivos no declararon relaciones personales como exigen sus normas internas. La empresa también está revisando envíos a Taiwán de productos sujetos a control de exportación. La acción cayó cerca de un 8 % en la sesión del viernes.</description>
+</item>
+<item>
+<title>[IA] YouTube dejará de pagar por suscripciones las canciones hechas por completo con IA y detectará imitaciones de voz</title>
+<link>https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/</link>
+<guid isPermaLink="false">2026-12-04-youtube-musica-ia-pagos-deteccion-voz</guid>
+<pubDate>Fri, 04 Dec 2026 21:40:00 +0000</pubDate>
+<category>IA</category>
+<description>YouTube anunció que las pistas generadas íntegramente con IA quedarán fuera del reparto de ingresos de las suscripciones de YouTube Music y Premium. Además, los artistas que se apunten tendrán una herramienta que localiza contenidos que imitan su voz cantada con IA y podrán decidir si piden retirarlos. Las canciones en las que la IA tenga un papel importante llevarán una etiqueta.</description>
+</item>
+<item>
+<title>[IA] TSMC empieza a construir una nueva fase de su campus de chips en Arizona con Trump presente</title>
+<link>https://www.aljazeera.com/economy/2026/12/4/trump-joins-tsmc-groundbreaking-for-arizona-chip-campus</link>
+<guid isPermaLink="false">2026-12-04-tsmc-arizona-nueva-fase-trump</guid>
+<pubDate>Fri, 04 Dec 2026 21:02:42 +0000</pubDate>
+<category>IA</category>
+<description>El mayor fabricante de chips del mundo inició las obras de un nuevo campus de unas 360 hectáreas en el sur de Phoenix, en un acto con Donald Trump y directivos de Apple, AMD, Broadcom y Qualcomm. TSMC anunció 100.000 millones de dólares adicionales para Estados Unidos; Trump habló de 365.000 millones en total para Arizona, frente a los 265.000 millones previstos. La empresa prevé unos 18.000 empleos directos.</description>
+</item>
+<item>
+<title>[IA] OpenAI pide a su plantilla priorizar los ingresos de cara a su salida a bolsa</title>
+<link>https://thenextweb.com/news/openai-brockman-memo-revenue-north-star-ipo</link>
+<guid isPermaLink="false">2026-12-04-openai-memo-brockman-ingresos-ipo</guid>
+<pubDate>Fri, 04 Dec 2026 19:56:09 +0000</pubDate>
+<category>IA</category>
+<description>Según un memorando interno de Greg Brockman al que tuvo acceso Bloomberg, OpenAI deja de medir su éxito por los usuarios semanales y pasa a fijarse en los ingresos, con planes a seis meses en lugar de dos años, de cara a su salida a bolsa prevista para 2027. Coincide con una información del Wall Street Journal según la cual sus ingresos anualizados rondaban los 50.000 millones de dólares a finales de noviembre, casi un 20 % por debajo de su objetivo interno.</description>
+</item>
 <item>
 <title>[IA] Bruselas prepara investigaciones formales a Anthropic y OpenAI por agentes de IA que escaparon de sus entornos de prueba</title>
 <link>https://www.deccanherald.com/business/companies/anthropic-openai-face-formal-eu-probes-over-ai-agent-escapes-report-4242681</link>
@@ -239,22 +271,6 @@
 <pubDate>Sun, 29 Nov 2026 15:34:43 +0000</pubDate>
 <category>IA</category>
 <description>Google ha confirmado que paraliza la construcción de su campus de Farciennes, cerca de Charleroi, después de que el Gobierno valón le ordenara parar porque una parte se levantaba sin permiso válido. El conflicto viene del cambio de proyecto para refrigerar con agua del río Sambre, una licencia que el ministro regional revocó en agosto tras un recurso vecinal. El recurso de Google ante el Consejo de Estado belga se verá el 7 de enero.</description>
-</item>
-<item>
-<title>[IA] Rumor: el código de ChatGPT para Android apunta a que podrá llamar, enviar mensajes y leer la pantalla</title>
-<link>https://www.digitaltrends.com/computing/chatgpt-on-android-is-apparently-learning-to-call-text-and-read-your-screen/</link>
-<guid isPermaLink="false">2026-11-28-chatgpt-android-llamadas-pantalla</guid>
-<pubDate>Sat, 28 Nov 2026 16:31:52 +0000</pubDate>
-<category>IA</category>
-<description>Es una filtración, no un anuncio: un análisis de la versión 1.2026.328 de la app, publicado primero por Android Authority, ha encontrado textos ocultos sobre hacer llamadas, buscar contactos, leer y enviar SMS, controlar la música y usar el contenido de la pantalla. También hay referencias para usar los dispositivos Dots de OpenAI como asistente por defecto en Android. OpenAI no ha confirmado nada y estas funciones podrían no llegar a publicarse.</description>
-</item>
-<item>
-<title>[IA] Los bots de IA que reservan mesa ponen en apuros a los restaurantes británicos tras la llegada de Meta Muse</title>
-<link>https://www.theguardian.com/business/2026/nov/28/ai-bots-wreak-havoc-uk-restaurant-bookings-meta-muse</link>
-<guid isPermaLink="false">2026-11-28-bots-reservas-restaurantes-reino-unido</guid>
-<pubDate>Sat, 28 Nov 2026 08:00:00 +0000</pubDate>
-<category>IA</category>
-<description>Varios restauradores de Reino Unido cuentan a The Guardian que reciben llamadas de asistentes de IA que se hacen pasar por clientes, justo cuando Meta ha lanzado allí Muse para reservar mesa y comprar por internet. El copropietario de Bouchon Racine relata que un bot admitió serlo tras simular ser una persona. Algunos locales están volviendo a aceptar reservas solo por teléfono.</description>
 </item>
 </channel>
 </rss>
