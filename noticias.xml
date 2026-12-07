@@ -6,8 +6,40 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Sun, 06 Dec 2026 07:56:50 +0100</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 07:49:14 +0100</lastBuildDate>
 
+<item>
+<title>[IA] El Gobierno británico descarta una ley específica de IA pese a las advertencias sobre sus riesgos</title>
+<link>https://www.itv.com/news/2026-12-06/uk-cannot-pass-a-law-to-make-ai-risks-go-away-business-secretary-says</link>
+<guid isPermaLink="false">2026-12-06-reino-unido-descarta-ley-ia</guid>
+<pubDate>Sun, 06 Dec 2026 11:52:50 +0000</pubDate>
+<category>IA</category>
+<description>El ministro de Empresa, Jonathan Reynolds, dijo en la BBC que el Reino Unido no puede hacer desaparecer con una ley nacional los riesgos de la IA más avanzada. Argumentó que imponer normas duras a las empresas podría dejar al país sin acceso a los modelos punteros, que se desarrollan sobre todo en EE. UU. y China. En su lugar, apuesta por prepararse, colaborar con otros países y desarrollar capacidad propia.</description>
+</item>
+<item>
+<title>[IA] Anthropic y OpenAI adelantan a 2027 su paso a la criptografía poscuántica tras detectar fallos con sus modelos</title>
+<link>https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/</link>
+<guid isPermaLink="false">2026-12-05-anthropic-openai-adelantan-poscuantica-2027</guid>
+<pubDate>Sat, 05 Dec 2026 23:16:00 +0000</pubDate>
+<category>IA</category>
+<description>En un comunicado conjunto poco habitual, Anthropic y OpenAI explican que, probando por separado modelos aún no publicados, encontraron debilidades en la criptografía que protege buena parte de internet. Aseguran que no suponen un riesgo inmediato para el público, que ya han informado al Gobierno de EE. UU. y que adelantan su propia migración a la criptografía poscuántica, prevista para dentro de varios años, al primer semestre de 2027. También han restringido el acceso a estos hallazgos y no publicarán sus métodos.</description>
+</item>
+<item>
+<title>[IA] Rumor desmentido: OpenAI niega haber demostrado que P = BQP, como aseguró Martin Shkreli</title>
+<link>https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/</link>
+<guid isPermaLink="false">2026-12-05-openai-niega-rumor-p-bqp-shkreli</guid>
+<pubDate>Sat, 05 Dec 2026 10:50:03 +0000</pubDate>
+<category>IA</category>
+<description>Martin Shkreli afirmó en X, sin aportar pruebas, que OpenAI había comunicado a los servicios de inteligencia de EE. UU. una demostración de que P = BQP, algo que pondría en peligro cifrados como RSA. Los investigadores de OpenAI Mark Chen y Dan Roberts lo negaron, y el propio Shkreli acabó atribuyéndolo a un matemático externo y reconoció que no domina el tema. Es un rumor sin base que circula en plena preocupación por la seguridad criptográfica.</description>
+</item>
+<item>
+<title>[IA] Alibaba, ByteDance y Tencent usan chips vetados de Nvidia alquilándolos en centros de datos de EE. UU., según NBC News</title>
+<link>https://www.nbcnews.com/tech/tech-news/nvidia-chips-ai-china-bytedance-tencent-alibaba-access-loophole-data-rcna612234</link>
+<guid isPermaLink="false">2026-12-05-china-alquila-chips-nvidia-centros-datos-eeuu</guid>
+<pubDate>Sat, 05 Dec 2026 01:00:00 +0000</pubDate>
+<category>IA</category>
+<description>Según expertos consultados por NBC News, grandes tecnológicas chinas gastan miles de millones en acceder a distancia a chips Blackwell de Nvidia y de AMD instalados en centros de datos estadounidenses, algo que los controles de exportación no impiden porque se centran en el envío físico. La cifra es una estimación de los expertos, no un dato confirmado. Una norma de Comercio de noviembre solo cubre el alquiler en el extranjero y entra plenamente en vigor en febrero de 2027.</description>
+</item>
 <item>
 <title>[IA] Nvidia no presenta a tiempo sus cuentas trimestrales y reconoce fallos graves en sus controles internos</title>
 <link>https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q</link>
@@ -247,30 +279,6 @@
 <pubDate>Mon, 30 Nov 2026 15:59:45 +0000</pubDate>
 <category>IA</category>
 <description>Dario Amodei explica en un nuevo ensayo que Anthropic pospone de noviembre a enero el preentrenamiento de su siguiente modelo para reforzar la seguridad de sus pesos y el alineamiento, y que ha movido a más de cien técnicos a tareas de seguridad; asegura que no responde a ningún incidente concreto. Propone leyes que impidan entrenar o desplegar modelos que superen ciertos umbrales sin las salvaguardas correspondientes, con pruebas obligatorias y un periodo de espera de 60 a 90 días antes de usar un modelo mucho más capaz para mejorar los siguientes. Por su cuenta, Anthropic probará a esperar dos semanas antes de usar cada nuevo modelo en su propia investigación.</description>
-</item>
-<item>
-<title>[IA] Rumor: Musk dice haber oído que un laboratorio de IA ha roto el cifrado RSA-2048, sin aportar pruebas</title>
-<link>https://analyticsindiamag.com/ai-news/elon-musk-weighs-in-on-ai-cryptography-breakthrough-rumours-as-21-cryptographers-form-review-group</link>
-<guid isPermaLink="false">2026-11-29-rumor-ia-rsa-2048-criptografos</guid>
-<pubDate>Mon, 30 Nov 2026 09:56:19 +0530</pubDate>
-<category>IA</category>
-<description>Es un rumor sin confirmar: Elon Musk respondió en X que varias personas le habían contado que un gran laboratorio de IA había descifrado RSA-2048, sin decir cuál ni dar pruebas. A la vez, 21 criptógrafos de renombre, entre ellos Dan Boneh y Matthew Green, han creado un grupo para asesorar sobre cómo divulgar posibles avances criptográficos y preparan un comunicado. Ningún laboratorio ha demostrado que RSA-2048 haya caído.</description>
-</item>
-<item>
-<title>[IA] Samsung prepara su primer robot humanoide y lo enseñaría en el CES de enero, según Reuters</title>
-<link>https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/</link>
-<guid isPermaLink="false">2026-11-29-samsung-robot-humanoide-ces</guid>
-<pubDate>Sun, 29 Nov 2026 17:43:03 +0000</pubDate>
-<category>IA</category>
-<description>Según Reuters, Samsung ya ha mostrado a su consejo de administración un prototipo de su primer humanoide y planea presentarlo en público en el CES 2027. La compañía quiere diferenciarse por la destreza de sus manos, pensando en tareas de fábrica, y para ello aprovecharía técnicas de fabricación de sus móviles plegables. Samsung no lo ha confirmado oficialmente.</description>
-</item>
-<item>
-<title>[IA] Google detiene las obras de su centro de datos de IA en Bélgica por un problema de permisos</title>
-<link>https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row</link>
-<guid isPermaLink="false">2026-11-29-google-detiene-centro-datos-belgica</guid>
-<pubDate>Sun, 29 Nov 2026 15:34:43 +0000</pubDate>
-<category>IA</category>
-<description>Google ha confirmado que paraliza la construcción de su campus de Farciennes, cerca de Charleroi, después de que el Gobierno valón le ordenara parar porque una parte se levantaba sin permiso válido. El conflicto viene del cambio de proyecto para refrigerar con agua del río Sambre, una licencia que el ministro regional revocó en agosto tras un recurso vecinal. El recurso de Google ante el Consejo de Estado belga se verá el 7 de enero.</description>
 </item>
 </channel>
 </rss>
