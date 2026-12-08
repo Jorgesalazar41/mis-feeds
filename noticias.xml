@@ -6,8 +6,48 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Mon, 07 Dec 2026 07:49:14 +0100</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 07:55:32 +0100</lastBuildDate>
 
+<item>
+<title>[IA] Schumer sitúa la regulación de la IA entre las prioridades de la nueva mayoría demócrata en el Senado</title>
+<link>https://political.org/2026/12/07/schumer-outlines-senate-democrats-priorities-for-new-congress-including-affordability-and-ai/</link>
+<guid isPermaLink="false">2026-12-07-schumer-prioridades-regulacion-ia</guid>
+<pubDate>Mon, 07 Dec 2026 16:23:13 -0800</pubDate>
+<category>IA</category>
+<description>En un discurso en el Senado, Chuck Schumer, futuro líder de la mayoría demócrata, defendió aprobar salvaguardas sensatas para la IA y acusó al Congreso republicano de no haber hecho nada. Presentó la IA como el terreno donde más fácil sería un acuerdo entre partidos, junto a la protección de infraestructuras críticas, la regulación de los centros de datos y la defensa de los trabajadores. La Cámara de Representantes seguirá en manos republicanas y el presidente puede vetar, así que su aprobación no está garantizada.</description>
+</item>
+<item>
+<title>[IA] Nvidia aceptó en secreto ante Pekín seguir vendiendo GPU en China para comprar Mellanox, según CBS News</title>
+<link>https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/</link>
+<guid isPermaLink="false">2026-12-07-nvidia-acuerdo-secreto-pekin-mellanox</guid>
+<pubDate>Mon, 07 Dec 2026 11:22:00 -0500</pubDate>
+<category>IA</category>
+<description>Una investigación de CBS News revela que, para aprobar en 2020 la compra de Mellanox, el regulador chino de la competencia impuso a Nvidia condiciones vinculantes, entre ellas seguir suministrando aceleradores al mercado chino y, en una cláusula confidencial, no trasladar a EE. UU. la tecnología de Mellanox. Un abogado de Nvidia lo admitió ante el Congreso. Registros de empresas chinas muestran además que llegaron a China cientos de chips H800 tras su veto, aunque no consta cómo; Nvidia asegura haber cumplido siempre las normas de exportación.</description>
+</item>
+<item>
+<title>[IA] DatologyAI, especializada en datos de entrenamiento, levanta 100 millones de dólares y alcanza una valoración de 1.000 millones</title>
+<link>https://cioinfluence.com/metadata/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data/</link>
+<guid isPermaLink="false">2026-12-07-datologyai-ronda-100-millones</guid>
+<pubDate>Mon, 07 Dec 2026 14:22:19 +0000</pubDate>
+<category>IA</category>
+<description>La startup, que ayuda a las empresas a entrenar modelos propios seleccionando mejor sus datos, cierra una ronda serie B liderada por Bain Capital Ventures y NEA. Según la compañía, sus ingresos se han multiplicado por diez en un año y su modelo Thomson-1, hecho con Thomson Reuters, abarata mucho la inferencia en tareas legales. Su consejero delegado, Ari Morcos, plantea que las empresas dejen de alquilar inteligencia y pasen a tener la suya.</description>
+</item>
+<item>
+<title>[IA] Viktor, el empleado de IA que trabaja dentro de Slack, levanta 100 millones y ya vale 2.000 millones de dólares</title>
+<link>https://viktor.com/blog/viktor-series-b</link>
+<guid isPermaLink="false">2026-12-07-viktor-ronda-serie-b</guid>
+<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
+<category>IA</category>
+<description>Diez meses después de su lanzamiento, Viktor cierra una ronda serie B de 100 millones liderada por DST Global, con Accel y Balderton entre los participantes. La empresa asegura que más de 80.000 equipos se han registrado y estrena Viktor Jobs, donde se le encarga un objetivo en lugar de una tarea y el agente planifica y ejecuta el trabajo, pidiendo permiso antes de acciones irreversibles como gastar dinero.</description>
+</item>
+<item>
+<title>[IA] Atacan el centro de datos nacional de IA de Corea del Sur aprovechando un fallo en los drivers de GPU de Nvidia</title>
+<link>https://dataconomy.com/2026/12/07/nhn-cloud-confirms-nvidia-gpu-driver-breach-at-ai-data/</link>
+<guid isPermaLink="false">2026-12-07-nhn-cloud-ataque-drivers-nvidia</guid>
+<pubDate>Mon, 07 Dec 2026 08:25:16 +0100</pubDate>
+<category>IA</category>
+<description>NHN Cloud ha confirmado que unos atacantes entraron en su centro de datos nacional de IA de Gwangju explotando una vulnerabilidad de los drivers de GPU de Nvidia y llegaron hasta la capa del hipervisor. Instalaron malware en varias máquinas virtuales de clientes, aunque la empresa dice no haber detectado fuga de datos personales. Ha aislado los equipos afectados, revocado credenciales y avisado a la agencia de ciberseguridad coreana; el centro da servicio a unas 200 instituciones.</description>
+</item>
 <item>
 <title>[IA] El Gobierno británico descarta una ley específica de IA pese a las advertencias sobre sus riesgos</title>
 <link>https://www.itv.com/news/2026-12-06/uk-cannot-pass-a-law-to-make-ai-risks-go-away-business-secretary-says</link>
@@ -247,38 +287,6 @@
 <pubDate>Tue, 01 Dec 2026 02:00:00 -0800</pubDate>
 <category>IA</category>
 <description>Nvidia ha mostrado en su evento GTC de Washington una versión reducida de su rack Vera Rubin NVL72, de un tercio del tamaño pero con la misma potencia, diseñada para funcionar en el espacio. Los defensores de los centros de datos orbitales destacan la energía solar ilimitada; los escépticos recuerdan los problemas de refrigeración y mantenimiento. Jensen Huang no dio la conferencia porque ese día tenía una audiencia a puerta cerrada en el Congreso.</description>
-</item>
-<item>
-<title>[IA] Cursor pasa a llamarse Grok Build tras su compra por SpaceX y estrena una versión reescrita</title>
-<link>https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/</link>
-<guid isPermaLink="false">2026-11-30-cursor-grok-build</guid>
-<pubDate>Mon, 30 Nov 2026 22:01:43 +0000</pubDate>
-<category>IA</category>
-<description>El editor de código con IA Cursor, que SpaceX compró en agosto, ahora se llama Grok Build; la empresa dice que lo ha reescrito desde cero y que es entre 3 y 10 veces más rápido y consume menos memoria. Seguirá permitiendo usar modelos de Anthropic, Google y algunos abiertos, y OpenAI ha prorrogado de forma temporal el acceso que pensaba cortar. Desde el 7 de diciembre habrá que mencionar @Build en lugar de @Cursor en Slack o GitHub.</description>
-</item>
-<item>
-<title>[IA] OpenAI propone límites cambiantes a lo listo que puede llegar a ser la superinteligencia, pero sin concretar cifras</title>
-<link>https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/</link>
-<guid isPermaLink="false">2026-11-30-openai-limites-superinteligencia</guid>
-<pubDate>Mon, 30 Nov 2026 21:17:40 +0000</pubDate>
-<category>IA</category>
-<description>Horas después del ensayo de Amodei, Sam Altman y Greg Brockman publicaron un texto en el que piden límites compartidos a la capacidad de la superinteligencia respecto a las personas, que se irían relajando a medida que mejoren las técnicas de seguridad. Plantean usar la perplejidad como medida de referencia, aunque no dicen dónde estaría el primer umbral ni quién vigilaría su cumplimiento. OpenAI revela además que en septiembre pausó el entrenamiento y la evaluación de sus modelos más potentes tras varios incidentes de seguridad.</description>
-</item>
-<item>
-<title>[IA] Israel instalará más de 200.000 chips de Nvidia en centros de datos antes de 2030</title>
-<link>https://finance.yahoo.com/technology/ai/articles/israel-install-200-000-nvidia-170000871.html</link>
-<guid isPermaLink="false">2026-11-30-israel-200000-chips-nvidia</guid>
-<pubDate>Mon, 30 Nov 2026 09:00:00 -0800</pubDate>
-<category>IA</category>
-<description>Nvidia anunció que, junto a los proveedores de nube Crusoe, Highrise AI, Nebius y SDS AI, desplegará en Israel más de 200.000 GPU avanzadas, entre ellas Blackwell y Rubin, de aquí a 2030; el objetivo inicial del Gobierno israelí era un clúster de 100.000. Ese mismo día, según Bloomberg, Nvidia indicó que los proveedores de nube de fuera de EE. UU. tendrán que aportar información para auditorías del Gobierno estadounidense.</description>
-</item>
-<item>
-<title>[IA] Anthropic retrasa al menos seis semanas el entrenamiento de su próximo modelo y pide leyes para frenar la carrera</title>
-<link>https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/</link>
-<guid isPermaLink="false">2026-11-30-anthropic-retrasa-modelo-pide-leyes</guid>
-<pubDate>Mon, 30 Nov 2026 15:59:45 +0000</pubDate>
-<category>IA</category>
-<description>Dario Amodei explica en un nuevo ensayo que Anthropic pospone de noviembre a enero el preentrenamiento de su siguiente modelo para reforzar la seguridad de sus pesos y el alineamiento, y que ha movido a más de cien técnicos a tareas de seguridad; asegura que no responde a ningún incidente concreto. Propone leyes que impidan entrenar o desplegar modelos que superen ciertos umbrales sin las salvaguardas correspondientes, con pruebas obligatorias y un periodo de espera de 60 a 90 días antes de usar un modelo mucho más capaz para mejorar los siguientes. Por su cuenta, Anthropic probará a esperar dos semanas antes de usar cada nuevo modelo en su propia investigación.</description>
 </item>
 </channel>
 </rss>
