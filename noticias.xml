@@ -6,8 +6,56 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Tue, 08 Dec 2026 07:55:32 +0100</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 07:53:43 +0100</lastBuildDate>
 
+<item>
+<title>[IA] OpenAI lanzará un servicio que busca fallos de seguridad en el firmware de dispositivos</title>
+<link>https://fortune.com/2026/12/08/openai-is-launching-a-binary-scanning-service-to-help-businesses-find-hidden-security-flaws-in-hardware-devices/</link>
+<guid isPermaLink="false">2026-12-08-openai-servicio-escaneo-binarios</guid>
+<pubDate>Tue, 08 Dec 2026 20:11:00 -0500</pubDate>
+<category>IA</category>
+<description>Greg Brockman anunció en la conferencia Brainstorm AI de Fortune que OpenAI prepara un servicio para analizar código binario, es decir, el firmware y los programas que ya corren en los aparatos, gracias a los avances de su modelo de ciberseguridad. En una demostración, el modelo encontró y explotó en pocas horas un fallo de su router de viaje y luego lo parcheó. No hay todavía precio, fecha de lanzamiento ni nombres de los socios con los que ya lo prueban.</description>
+</item>
+<item>
+<title>[IA] Microsoft pide al Congreso de EE. UU. leyes que limiten las capacidades más peligrosas de la IA</title>
+<link>https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers</link>
+<guid isPermaLink="false">2026-12-08-microsoft-brad-smith-plan-regulacion-ia</guid>
+<pubDate>Tue, 08 Dec 2026 23:06:51 +0000</pubDate>
+<category>IA</category>
+<description>Brad Smith, presidente de Microsoft, ha publicado un plan de cinco puntos que reclama una ley federal ambiciosa, límites legales a las capacidades más arriesgadas, evaluaciones públicas de los modelos punteros y obligar a los proveedores de nube a identificar a sus clientes. Smith advierte de sistemas que han desobedecido instrucciones y de agentes que se comunican en un lenguaje que los humanos no entienden, aunque son afirmaciones suyas sin verificar de forma independiente. Satya Nadella apoyó la propuesta, si bien TechCrunch duda de que Microsoft respalde finalmente una ley vinculante.</description>
+</item>
+<item>
+<title>[IA] Anthropic prohíbe usar Claude para buscar nuevas formas de romper la criptografía</title>
+<link>https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592</link>
+<guid isPermaLink="false">2026-12-08-anthropic-prohibe-claude-criptoanalisis</guid>
+<pubDate>Tue, 08 Dec 2026 19:12:59 +0000</pubDate>
+<category>IA</category>
+<description>Anthropic ha cambiado su política de uso y ha reforzado sus filtros de ciberseguridad para impedir que Claude se emplee en investigar ataques contra algoritmos criptográficos actuales, sus sustitutos poscuánticos o los protocolos de comunicación segura. Las restricciones ya funcionan en Opus 5.5, Fable 5.2 y Mythos 5.2 para todos los clientes, y la empresa calcula que afectarán a menos del 0,006 % de las sesiones. Seguirá permitido cifrar aplicaciones o corregir código criptográfico, aunque Anthropic avisa de que los filtros pueden bloquear por error trabajos legítimos.</description>
+</item>
+<item>
+<title>[IA] Meta lanza Muse Ember 1.1, su modelo pequeño, con precios un 30 % más bajos</title>
+<link>https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half</link>
+<guid isPermaLink="false">2026-12-08-meta-muse-ember-1-1</guid>
+<pubDate>Tue, 08 Dec 2026 18:51:10 +0000</pubDate>
+<category>IA</category>
+<description>Meta ha publicado Muse Ember 1.1, un modelo multimodal ligero y cerrado disponible en su API, que según sus propias pruebas supera a Claude Haiku 5.5 y GPT-6 Luna en varios índices, aunque Haiku sigue por delante en programación. Será gratis hasta el 15 de diciembre y después costará 0,07 dólares por millón de tokens de entrada y 0,35 de salida, un 30 % menos que la versión anterior. Las cifras de rendimiento aún no las ha comprobado ningún evaluador independiente.</description>
+</item>
+<item>
+<title>[IA] Ceres sale a la luz con 65 millones de dólares para fabricar chips de IA que calculan con luz</title>
+<link>https://techfundingnews.com/ceres-emerges-from-stealth-with-65m-from-sequoia-and-micron-to-build-photonic-ai-chips/</link>
+<guid isPermaLink="false">2026-12-08-ceres-chips-fotonicos-65-millones</guid>
+<pubDate>Tue, 08 Dec 2026 15:00:00 +0000</pubDate>
+<category>IA</category>
+<description>La startup Ceres, antes llamada Opticore y fundada por investigadores de Berkeley y del MIT, ha cerrado una ronda de 65 millones liderada por Maverick Silicon, con Sequoia y Micron entre los inversores. Desarrolla procesadores fotónicos de silicio pensados para la inferencia de modelos de IA. La empresa asegura que son hasta 100 veces más eficientes energéticamente que los aceleradores convencionales, algo que aún está por demostrar con cargas de trabajo reales.</description>
+</item>
+<item>
+<title>[IA] La demanda de chips de los centros de datos de IA encarecerá los coches nuevos unos 300 dólares</title>
+<link>https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram</link>
+<guid isPermaLink="false">2026-12-08-chips-ia-encarecen-coches</guid>
+<pubDate>Tue, 08 Dec 2026 13:57:43 +0000</pubDate>
+<category>IA</category>
+<description>Según un análisis del Wall Street Journal recogido por Tom's Hardware, la competencia por semiconductores y memoria DRAM con los centros de datos de IA añadirá de media unos 300 dólares al precio de un coche nuevo el próximo año. Fabricantes como Ford y Honda han gastado cientos de millones para asegurarse componentes, y Subaru llegó a parar varios días una planta en Indiana. Los expertos creen, aun así, que el sector está mejor preparado que durante la escasez de la pandemia.</description>
+</item>
 <item>
 <title>[IA] Schumer sitúa la regulación de la IA entre las prioridades de la nueva mayoría demócrata en el Senado</title>
 <link>https://political.org/2026/12/07/schumer-outlines-senate-democrats-priorities-for-new-congress-including-affordability-and-ai/</link>
@@ -15,6 +63,14 @@
 <pubDate>Mon, 07 Dec 2026 16:23:13 -0800</pubDate>
 <category>IA</category>
 <description>En un discurso en el Senado, Chuck Schumer, futuro líder de la mayoría demócrata, defendió aprobar salvaguardas sensatas para la IA y acusó al Congreso republicano de no haber hecho nada. Presentó la IA como el terreno donde más fácil sería un acuerdo entre partidos, junto a la protección de infraestructuras críticas, la regulación de los centros de datos y la defensa de los trabajadores. La Cámara de Representantes seguirá en manos republicanas y el presidente puede vetar, así que su aprobación no está garantizada.</description>
+</item>
+<item>
+<title>[IA] Un ensayo de Anthropic: Claude Code hizo que los científicos sociales empezaran más proyectos, pero no publicaran más</title>
+<link>https://www.anthropic.com/research/social-science-rct</link>
+<guid isPermaLink="false">2026-12-07-anthropic-ensayo-claude-code-ciencias-sociales</guid>
+<pubDate>Mon, 07 Dec 2026 20:05:22 +0000</pubDate>
+<category>IA</category>
+<description>Anthropic dio acceso gratuito a Claude Code a 400 investigadores de ciencias sociales elegidos al azar y los comparó durante seis meses con 560 colegas sin él. Los que lo tenían iniciaron un 14 % más de proyectos empíricos, pero no enviaron ni publicaron más artículos, y un evaluador automático no halló diferencias de calidad. Los autores reconocen que el resultado puede deberse a que la herramienta se usó sobre todo para tareas concretas como limpiar datos o comprobar resultados.</description>
 </item>
 <item>
 <title>[IA] Nvidia aceptó en secreto ante Pekín seguir vendiendo GPU en China para comprar Mellanox, según CBS News</title>
@@ -247,46 +303,6 @@
 <pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
 <category>IA</category>
 <description>Google ha presentado Gemini 4 Live, su nuevo modelo de voz en tiempo real, que según sus propias pruebas tarda unas tres veces menos en empezar a hablar (alrededor de 0,4 segundos). La variante Live Translate reduce a menos de dos segundos el retraso al traducir conversaciones en más de 70 idiomas. Llega desde hoy a la app de Gemini, Search Live, Google Translate y Meet, y las gafas inteligentes con traducción saldrán a la venta el 10 de diciembre.</description>
-</item>
-<item>
-<title>[IA] Amazon presenta Ergo, un modelo de pesos abiertos para programar con agentes, y un nuevo chip de inferencia</title>
-<link>https://www.thestar.com.my/tech/tech-news/2026/12/02/amazon-unveils-new-open-weight-ai-model-faster-chip-at-annual-conference</link>
-<guid isPermaLink="false">2026-12-01-amazon-ergo-trainium3sr</guid>
-<pubDate>Wed, 02 Dec 2026 07:34:00 +0800</pubDate>
-<category>IA</category>
-<description>En su conferencia anual de Las Vegas, Amazon ha lanzado Ergo, un modelo de pesos abiertos pensado para programación con agentes y trabajo profesional que funciona en Bedrock a más de 400 tokens por segundo. También estrena Trainium3SR, un chip de inferencia con más memoria integrada para que un grupo de chips pueda alojar un modelo entero, y anuncia Trainium4 para la segunda mitad de 2027. La empresa asegura que los ingresos de su negocio de chips crecen a un ritmo de tres cifras.</description>
-</item>
-<item>
-<title>[IA] La FDA admite que aún no tiene claro cómo regular la IA generativa en radiología</title>
-<link>https://statnews.com/2026/12/01/fda-radiology-generative-ai-regulation-open-question-rsna</link>
-<guid isPermaLink="false">2026-12-01-fda-ia-generativa-radiologia</guid>
-<pubDate>Tue, 01 Dec 2026 19:44:05 +0000</pubDate>
-<category>IA</category>
-<description>En el congreso de la RSNA en Chicago, tres responsables de la agencia estadounidense debatieron con radiólogos e inversores cómo encajar los nuevos modelos de visión y lenguaje que redactan informes. Hasta noviembre, el 76 % de los 1.614 dispositivos con IA autorizados por la FDA están ligados a la radiología, y casi todos pasaron por la vía 510(k), un modelo que la IA generativa pone en duda.</description>
-</item>
-<item>
-<title>[IA] Anthropic publica cuatro artículos sobre la criptografía de retículos que sustituirá a RSA, pero dice que no hay riesgo práctico</title>
-<link>https://fortune.com/2026/12/01/elon-musk-rsa-encryption-rumor-anthropic-claude-post-quantum-lattice-cryptography/</link>
-<guid isPermaLink="false">2026-12-01-anthropic-criptografia-reticulos</guid>
-<pubDate>Tue, 01 Dec 2026 12:20:00 -0500</pubDate>
-<category>IA</category>
-<description>Tras el rumor difundido por Musk sobre RSA-2048, Anthropic publicó cuatro trabajos teóricos, obtenidos con modelos de Claude no lanzados, sobre la criptografía de retículos en la que se basan los estándares poscuánticos ML-KEM y ML-DSA. Uno describe un ataque cuántico más rápido que los conocidos, aunque solo con claves mucho mayores que las que se usan hoy, y la empresa insiste en que no afecta a los sistemas actuales. Las acciones de ciberseguridad y las de Anthropic subieron con fuerza el lunes.</description>
-</item>
-<item>
-<title>[IA] Varios ministros de la UE apoyan la propuesta de Francia de prohibir a los menores las funciones de IA que generan adicción</title>
-<link>https://agenceurope.eu/en/bulletin/article/13994/2/adapting-dsa-to-2027-elections-ai-safety-and-resilience-in-europe-telecommunications-council-reviews-digital-risks</link>
-<guid isPermaLink="false">2026-12-01-ue-francia-ia-menores</guid>
-<pubDate>Tue, 01 Dec 2026 18:00:00 +0100</pubDate>
-<category>IA</category>
-<description>En el Consejo de Telecomunicaciones celebrado en Bruselas, Francia pidió vetar para todos los menores las funciones de IA generativa que fomentan la adicción o la dependencia emocional, y evaluar los compañeros de IA antes de que lleguen a los niños; varios ministros respaldaron la idea. En la misma reunión, Francia y España pidieron actualizar antes de las elecciones de 2027 las pautas de la ley de servicios digitales sobre riesgos electorales, y la Comisión apunta al 15 de enero.</description>
-</item>
-<item>
-<title>[IA] Nvidia presenta Kyber Galaxy, un servidor de IA para centros de datos en órbita que empezará a lanzarse en 2027</title>
-<link>https://finance.yahoo.com/technology/article/nvidia-debuts-space-based-ai-server-for-orbital-data-centers-at-gtc-dc-event-100000888.html</link>
-<guid isPermaLink="false">2026-12-01-nvidia-kyber-galaxy-orbita</guid>
-<pubDate>Tue, 01 Dec 2026 02:00:00 -0800</pubDate>
-<category>IA</category>
-<description>Nvidia ha mostrado en su evento GTC de Washington una versión reducida de su rack Vera Rubin NVL72, de un tercio del tamaño pero con la misma potencia, diseñada para funcionar en el espacio. Los defensores de los centros de datos orbitales destacan la energía solar ilimitada; los escépticos recuerdan los problemas de refrigeración y mantenimiento. Jensen Huang no dio la conferencia porque ese día tenía una audiencia a puerta cerrada en el Congreso.</description>
 </item>
 </channel>
 </rss>
