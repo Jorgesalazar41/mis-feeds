@@ -6,8 +6,48 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Wed, 09 Dec 2026 07:53:43 +0100</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 07:57:29 +0100</lastBuildDate>
 
+<item>
+<title>[IA] Nvidia revela investigaciones del SEC, el Departamento de Justicia y Comercio en su informe trimestral</title>
+<link>https://www.fool.com/investing/2026/12/09/michael-burry-s-model-says-nvidia-stock-is-worth-usd52-did-nvidia-s-delayed-quarterly-report-just-make-his-case-stronger/</link>
+<guid isPermaLink="false">2026-12-09-nvidia-10q-investigaciones-megaspeed</guid>
+<pubDate>Wed, 09 Dec 2026 22:40:52 +0000</pubDate>
+<category>IA</category>
+<description>Nvidia presentó por fin el miércoles, cinco días después del plazo, sus cuentas trimestrales. En ellas reconoce que la SEC, el Departamento de Justicia, el de Comercio y varios estados investigan asuntos ligados a Jensen Huang y a la empresa Megaspeed, entre ellos el cumplimiento de los controles de exportación y sus controles internos. También admite una citación de un gran jurado de San Francisco recibida en diciembre de 2025 que no había mencionado antes, y al menos nueve demandas de accionistas.</description>
+</item>
+<item>
+<title>[IA] Un modelo chino abierto, Kimi K3.1 Pro, iguala a Claude Mythos en pruebas de ciberataques del Reino Unido</title>
+<link>https://gizmodo.com/remember-that-anthropic-ai-thats-too-dangerous-to-release-china-has-an-open-weight-rival-anyone-can-download-2000850813</link>
+<guid isPermaLink="false">2026-12-09-aisi-kimi-k3-1-pro-iguala-mythos</guid>
+<pubDate>Wed, 09 Dec 2026 20:05:55 +0000</pubDate>
+<category>IA</category>
+<description>El Instituto de Seguridad de la IA británico (AISI) concluye que Kimi K3.1 Pro, de Moonshot AI y con pesos descargables, rinde como Claude Mythos 5 al atacar redes y webs simuladas, y no rechazó ninguna de las tareas de hackeo. Al ser un modelo abierto, sus salvaguardas se pueden quitar y no puede retirarse; las pruebas se hicieron en entornos pequeños y con defensas básicas.</description>
+</item>
+<item>
+<title>[IA] El agente empresarial de Gemini llega a todo el mundo y podrá usar Claude y, pronto, modelos de OpenAI</title>
+<link>https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/</link>
+<guid isPermaLink="false">2026-12-09-google-agente-gemini-empresas-claude-minis</guid>
+<pubDate>Wed, 09 Dec 2026 17:59:47 +0000</pubDate>
+<category>IA</category>
+<description>Google ha empezado a desplegar en todo el mundo su agente de Gemini para empresas, que elige el modelo más adecuado para cada tarea y puede recurrir a Claude de Anthropic si el administrador lo activa; los modelos de OpenAI llegarán a prueba a partir del 14 de diciembre. Además presenta los «Minis», compañeros de IA con su propio correo que se encargan de tareas como preparar informes o registrar gastos, en vista previa durante diez días.</description>
+</item>
+<item>
+<title>[IA] Modelos internos de OpenAI y Anthropic ayudan a resolver en parte uno de los Problemas del Milenio</title>
+<link>https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/</link>
+<guid isPermaLink="false">2026-12-09-ia-yang-mills-problema-milenio-quanta</guid>
+<pubDate>Wed, 09 Dec 2026 17:05:25 +0000</pubDate>
+<category>IA</category>
+<description>Quanta Magazine repasa cómo dos equipos de matemáticos, uno con un modelo interno de OpenAI y otro con Claude, construyeron de forma rigurosa el campo de Yang-Mills a distancias cortas, con pruebas verificadas en Lean. Es un avance parcial: el famoso «salto de masa», que es la parte que da el premio del Instituto Clay, sigue sin demostrarse.</description>
+</item>
+<item>
+<title>[IA] Exa, el buscador para agentes de IA, levanta 500 millones de dólares y ya vale 7.000 millones</title>
+<link>https://exa.ai/blog/announcing-series-d</link>
+<guid isPermaLink="false">2026-12-09-exa-ronda-500-millones</guid>
+<pubDate>Wed, 09 Dec 2026 16:12:09 +0000</pubDate>
+<category>IA</category>
+<description>Exa, que ofrece a las aplicaciones de IA una forma de buscar en la web, ha cerrado una serie D de 500 millones liderada por Menlo Ventures con una valoración de 7.000 millones, según la propia empresa. Dice tener más de un millón de desarrolladores y clientes como Cursor y Cognition, y amplía su servicio a datos fuera de la web como vuelos, documentos financieros o el tiempo.</description>
+</item>
 <item>
 <title>[IA] OpenAI lanzará un servicio que busca fallos de seguridad en el firmware de dispositivos</title>
 <link>https://fortune.com/2026/12/08/openai-is-launching-a-binary-scanning-service-to-help-businesses-find-hidden-security-flaws-in-hardware-devices/</link>
@@ -247,62 +287,6 @@
 <pubDate>Thu, 03 Dec 2026 12:00:00 +0000</pubDate>
 <category>IA</category>
 <description>La startup del agente de programación Devin ha cerrado una ronda liderada por Founders Fund, General Catalyst, Lightspeed, Khosla y Avenir. Dice que sus ingresos anualizados han pasado de casi 900 millones a más de 1.400 millones de dólares desde septiembre. Usará el dinero en agentes que trabajen en equipo y en seguridad del software.</description>
-</item>
-<item>
-<title>[IA] Entra en vigor la prohibición europea de las apps de IA que desnudan a personas en imágenes</title>
-<link>https://www.irishtimes.com/technology/2026/12/03/eu-ban-on-nudification-apps-is-a-victory-of-sorts-but-the-war-is-far-from-over/</link>
-<guid isPermaLink="false">2026-12-02-ue-prohibe-apps-desnudar-ia</guid>
-<pubDate>Thu, 03 Dec 2026 06:00:00 +0000</pubDate>
-<category>IA</category>
-<description>Desde el 2 de diciembre, la reforma de la Ley de IA europea prohíbe los sistemas pensados para crear imágenes íntimas sin consentimiento o material de abuso infantil, y también los que se lanzan sin salvaguardas razonables contra ese uso. Las multas pueden llegar a 35 millones de euros o al 7 % de la facturación mundial. Los críticos avisan de que habrá quien la esquive con VPN o modelos locales.</description>
-</item>
-<item>
-<title>[IA] OpenAI da marcha atrás y mantendrá sus modelos en Grok Build, el antiguo Cursor, tras un acuerdo con SpaceX</title>
-<link>https://news.sulat.com/2026/12/03/openai-grok-build/</link>
-<guid isPermaLink="false">2026-12-02-openai-spacex-grok-build-acuerdo</guid>
-<pubDate>Thu, 03 Dec 2026 00:46:00 +0000</pubDate>
-<category>IA</category>
-<description>OpenAI anunció el 2 de diciembre un acuerdo con SpaceX para que sus modelos, incluido Astra, sigan disponibles en Grok Build, el editor de código que hasta hace unos días se llamaba Cursor. La empresa había decidido en agosto cortar ese contrato y lo había ido prorrogando. No se han hecho públicas las condiciones económicas.</description>
-</item>
-<item>
-<title>[IA] OpenAI y Salesforce amplían su alianza para llevar los datos de Salesforce a ChatGPT</title>
-<link>https://openai.com/index/expanding-our-salesforce-partnership/</link>
-<guid isPermaLink="false">2026-12-02-openai-salesforce-chatgptforce</guid>
-<pubDate>Wed, 02 Dec 2026 22:41:00 +0000</pubDate>
-<category>IA</category>
-<description>El acuerdo, que Salesforce llama "ChatGPTforce", trae en beta un plugin de Salesforce para ChatGPT Business y Enterprise y permite a los agentes Dots de OpenAI trabajar con esos datos en Slack. Salesforce, además, dará ChatGPT Enterprise y Codex a parte de su plantilla. El anuncio coincidió con unas previsiones de ingresos por debajo de lo esperado que hundieron un 11 % su acción fuera de hora.</description>
-</item>
-<item>
-<title>[IA] Newsom anuncia una orden ejecutiva para que California prepare leyes de seguridad de la IA antes de que se aprueben</title>
-<link>https://www.kqed.org/news/12112296/newsom-plans-executive-order-to-fast-track-ai-safety-laws-before-they-pass</link>
-<guid isPermaLink="false">2026-12-02-newsom-orden-ejecutiva-seguridad-ia</guid>
-<pubDate>Wed, 02 Dec 2026 12:00:00 -0800</pubDate>
-<category>IA</category>
-<description>El gobernador de California dijo en un acto de Politico que firmará la semana que viene una orden para que las agencias del estado adelanten el trabajo de aplicar nuevas normas de seguridad de la IA. Varios legisladores preparan proyectos de ley basados en un informe de 85 páginas que publicó su Administración en noviembre. De momento es un anuncio: la orden aún no se ha firmado.</description>
-</item>
-<item>
-<title>[IA] Gemini Tasks, el agente que hace encargos por su cuenta, pasa a ser gratis en 190 países, aunque no en Europa</title>
-<link>https://9to5google.com/2026/12/02/gemini-tasks-free-world</link>
-<guid isPermaLink="false">2026-12-02-gemini-tasks-gratis-190-paises</guid>
-<pubDate>Wed, 02 Dec 2026 19:50:58 +0000</pubDate>
-<category>IA</category>
-<description>Google está abriendo gratis Gemini Tasks, la función que se presentó en mayo como Gemini Spark, a usuarios de 190 países y territorios tras probarla el mes pasado en solo seis. Permite lanzar hasta 15 tareas a la vez, programarlas y pausarlas desde una pestaña propia. Europa se queda fuera de este despliegue.</description>
-</item>
-<item>
-<title>[IA] Discovery Loop, la empresa de Jeff Dean, levanta 1.200 millones de dólares en su primera ronda</title>
-<link>https://www.discoveryloop.com/blog/our-seed-round/</link>
-<guid isPermaLink="false">2026-12-02-discovery-loop-ronda-semilla</guid>
-<pubDate>Wed, 02 Dec 2026 18:20:00 +0000</pubDate>
-<category>IA</category>
-<description>La startup que fundaron en agosto Jeff Dean, Sanjay Ghemawat, Quoc Le y Oriol Vinyals para automatizar la investigación científica con IA cierra una ronda semilla liderada por Radical Ventures y Khosla Ventures, con Alphabet entre los inversores. No ha dicho a qué valoración ni ha presentado aún producto. Asegura que su equipo de 43 personas es diez veces más productivo, una cifra que no ha explicado cómo mide.</description>
-</item>
-<item>
-<title>[IA] Google lanza Gemini 4 Live, con respuestas de voz más rápidas y traducción simultánea en más de 70 idiomas</title>
-<link>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate</link>
-<guid isPermaLink="false">2026-12-02-google-gemini-4-live</guid>
-<pubDate>Wed, 02 Dec 2026 17:00:00 +0000</pubDate>
-<category>IA</category>
-<description>Google ha presentado Gemini 4 Live, su nuevo modelo de voz en tiempo real, que según sus propias pruebas tarda unas tres veces menos en empezar a hablar (alrededor de 0,4 segundos). La variante Live Translate reduce a menos de dos segundos el retraso al traducir conversaciones en más de 70 idiomas. Llega desde hoy a la app de Gemini, Search Live, Google Translate y Meet, y las gafas inteligentes con traducción saldrán a la venta el 10 de diciembre.</description>
 </item>
 </channel>
 </rss>

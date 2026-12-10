@@ -6,8 +6,16 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/videos-claude.xml" rel="self" type="application/rss+xml"/>
 <description>Vídeos recientes de menos de 15 minutos del canal de YouTube de Claude (sin Shorts), con resumen en español</description>
 <language>es-es</language>
-<lastBuildDate>Fri, 04 Dec 2026 07:53:50 +0100</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 07:57:29 +0100</lastBuildDate>
 
+<item>
+<title>Introducing Explore (0:57)</title>
+<link>https://www.youtube.com/watch?v=fUFePz0A2bs</link>
+<guid isPermaLink="false">yt-fUFePz0A2bs</guid>
+<pubDate>Wed, 09 Dec 2026 19:51:59 +0100</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/fUFePz0A2bs" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=fUFePz0A2bs"><img src="https://i.ytimg.com/vi/fUFePz0A2bs/hqdefault.jpg" alt="Miniatura"/></a></p><p>Presenta Explore, una nueva página de Claude en beta para descubrir artefactos que ha creado otra gente y pedir a Claude una versión adaptada a tu trabajo; las organizaciones Team y Enterprise tienen además su propio Explore interno.</p><p>Duración: 0:57 · <a href="https://www.youtube.com/watch?v=fUFePz0A2bs">Ver en YouTube</a></p>]]></description>
+</item>
 <item>
 <title>Inside an 83-year-old submarine (1:38)</title>
 <link>https://www.youtube.com/watch?v=uw9atnMi6oE</link>
@@ -159,14 +167,6 @@
 <pubDate>Tue, 20 Oct 2026 18:00:00 +0200</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/SkFmiMHDN38" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=SkFmiMHDN38"><img src="https://i.ytimg.com/vi/SkFmiMHDN38/hqdefault.jpg" alt="Miniatura"/></a></p><p>Vídeo breve en el que un ingeniero de Anthropic enseña cómo usa Claude Docs, los documentos editables de Claude, en su trabajo diario.</p><p>Duración: 1:23 · <a href="https://www.youtube.com/watch?v=SkFmiMHDN38">Ver en YouTube</a></p>]]></description>
-</item>
-<item>
-<title>Coding on the go with Claude Code (4:02)</title>
-<link>https://www.youtube.com/watch?v=-OH1y7CjIew</link>
-<guid isPermaLink="false">yt--OH1y7CjIew</guid>
-<pubDate>Tue, 13 Oct 2026 18:00:00 +0200</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/-OH1y7CjIew" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=-OH1y7CjIew"><img src="https://i.ytimg.com/vi/-OH1y7CjIew/hqdefault.jpg" alt="Miniatura"/></a></p><p>Qué son las sesiones en la nube de Claude Code: corren en su propia máquina virtual, siguen trabajando aunque no estés y puedes lanzarlas desde el móvil o tener varias a la vez. Explica cómo conectar GitHub, preparar el entorno y revisar el resultado.</p><p>Duración: 4:02 · <a href="https://www.youtube.com/watch?v=-OH1y7CjIew">Ver en YouTube</a></p>]]></description>
 </item>
 </channel>
 </rss>
