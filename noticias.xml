@@ -6,8 +6,16 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Sat, 12 Dec 2026 07:54:43 +0100</lastBuildDate>
+<lastBuildDate>Sun, 13 Dec 2026 07:59:51 +0100</lastBuildDate>
 
+<item>
+<title>[IA] Trump ordena a las agencias federales usar modelos de IA de frontera para defender sus redes</title>
+<link>https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense</link>
+<guid isPermaLink="false">2026-12-11-trump-memorando-ia-ciberdefensa</guid>
+<pubDate>Fri, 11 Dec 2026 21:50:52 +0000</pubDate>
+<category>IA</category>
+<description>Un nuevo memorando presidencial (NSPM-19) pide a las agencias civiles de EE. UU. que usen IA de frontera para buscar vulnerabilidades, con 30 días para inventariar sus sistemas expuestos a internet y 90 para evaluar los riesgos. También les da un año para retirar tecnología obsoleta, si hay fondos, y estudia condicionar ciertas subvenciones a que los estados cumplan unas normas mínimas de ciberseguridad. La orden llega tras una oleada de ataques a organismos públicos que, según varios medios, se habrían apoyado en herramientas de IA.</description>
+</item>
 <item>
 <title>[IA] OpenAI lanza GPT-6.3 Astra para responder a las críticas que recibió su modelo anterior</title>
 <link>https://finance.yahoo.com/technology/article/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html</link>
@@ -15,6 +23,38 @@
 <pubDate>Fri, 11 Dec 2026 13:22:00 -0800</pubDate>
 <category>IA</category>
 <description>OpenAI ha presentado GPT-6.3 Astra, su nuevo modelo insignia, después de que muchos usuarios se quejaran de las capacidades de GPT-6.2 Astra. Los suscriptores Plus, Pro y Business tendrán límites de uso tres veces mayores, y la empresa asegura que supera a Claude Opus 5.5 y Gemini 4 Neon en varias pruebas, aunque son datos propios sin verificar por terceros. El lanzamiento llega mientras OpenAI prepara su posible salida a bolsa a principios de 2027.</description>
+</item>
+<item>
+<title>[IA] Maryland declara el estado de emergencia por ciberataques atribuidos a herramientas de IA</title>
+<link>https://www.thebanner.com/politics-power/state-government/maryland-ai-cyberattack-state-of-emergency-RSXPT2TIUJFWHPZZWKFI7BRZHY/</link>
+<guid isPermaLink="false">2026-12-11-maryland-emergencia-ciberataques-ia</guid>
+<pubDate>Fri, 11 Dec 2026 19:56:05 +0000</pubDate>
+<category>IA</category>
+<description>El gobernador Wes Moore es el primero en declarar una emergencia por la ola de ataques que ha tumbado portales de desempleo y pagos en al menos 17 estados; en Maryland, el sistema de subsidios sigue sin aceptar nuevas solicitudes. Las autoridades creen que los atacantes usaron herramientas de IA, aunque aún no está confirmado, y hay una investigación federal abierta. Moore pidió al Gobierno federal que regule la IA y a los laboratorios que compartan antes las amenazas que detecten.</description>
+</item>
+<item>
+<title>[IA] Australia vincula a la IA con su oleada de ciberataques y Albanese se reunirá con Amodei, Pichai y Altman</title>
+<link>https://www.insurancejournal.com/news/international/2026/12/11/895518.htm</link>
+<guid isPermaLink="false">2026-12-11-australia-albanese-ciberataques-ia-g20</guid>
+<pubDate>Fri, 11 Dec 2026 12:26:37 +0000</pubDate>
+<category>IA</category>
+<description>El primer ministro australiano, Anthony Albanese, ha señalado el rápido avance de la IA como un factor clave en la oleada de ciberataques que ha afectado a Woolworths, Bunnings, Correos y empresas sanitarias del país. Aprovechará la cumbre del G20 en Florida para reunirse con los líderes de Anthropic, Google y OpenAI. Según el Gobierno, el tiempo entre que se descubre un fallo y se explota ha bajado de unos dos años y medio a unas 10 horas.</description>
+</item>
+<item>
+<title>[IA] Cloudflare lanza Clef 2, su modelo abierto para tomar decisiones rápidas en flujos de agentes</title>
+<link>https://huggingface.co/Cloudflare/clef-2</link>
+<guid isPermaLink="false">2026-12-11-cloudflare-clef-2</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+<category>IA</category>
+<description>Cloudflare ha publicado Clef 2, un modelo que no genera texto libre sino que elige entre opciones (sí/no o respuesta múltiple) a partir de texto, JSON y hasta 32 imágenes por petición. Está basado en Qwen4, tiene pesos abiertos con licencia Apache 2.0 y en Workers AI cuesta 0,24 dólares por millón de tokens de entrada, sin cobrar la salida. La empresa asegura que responde en unos 100 ms y que mejora a la primera versión en casi todas sus pruebas, datos propios sin verificar.</description>
+</item>
+<item>
+<title>[IA] Un ataque a PostHog expone 329 claves de proveedores de IA guardadas en trazas de modelos</title>
+<link>https://posthog.com/blog/posthog-attack-dec-2026</link>
+<guid isPermaLink="false">2026-12-11-posthog-ataque-claves-ia</guid>
+<pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
+<category>IA</category>
+<description>La plataforma de analítica PostHog ha revelado que un atacante encadenó varios fallos para entrar en sus sistemas internos entre el 6 y el 8 de diciembre. Se llevó 329 claves de API de proveedores como Google, OpenAI y Anthropic que aparecían en trazas de modelos y consultas, y vio nombres y correos de 321 clientes. La empresa dice que afecta a menos del 0,5 % de las organizaciones y que no hay pruebas de que se descargaran datos de analítica.</description>
 </item>
 <item>
 <title>[IA] IDC prevé que los chips de IA a medida superen a las GPU en unidades vendidas en 2027</title>
@@ -255,22 +295,6 @@
 <pubDate>Sun, 06 Dec 2026 11:52:50 +0000</pubDate>
 <category>IA</category>
 <description>El ministro de Empresa, Jonathan Reynolds, dijo en la BBC que el Reino Unido no puede hacer desaparecer con una ley nacional los riesgos de la IA más avanzada. Argumentó que imponer normas duras a las empresas podría dejar al país sin acceso a los modelos punteros, que se desarrollan sobre todo en EE. UU. y China. En su lugar, apuesta por prepararse, colaborar con otros países y desarrollar capacidad propia.</description>
-</item>
-<item>
-<title>[IA] Anthropic y OpenAI adelantan a 2027 su paso a la criptografía poscuántica tras detectar fallos con sus modelos</title>
-<link>https://fortune.com/2026/12/05/anthropic-openai-post-quantum-cryptography-security-2027-nsa-cryptographic-research/</link>
-<guid isPermaLink="false">2026-12-05-anthropic-openai-adelantan-poscuantica-2027</guid>
-<pubDate>Sat, 05 Dec 2026 23:16:00 +0000</pubDate>
-<category>IA</category>
-<description>En un comunicado conjunto poco habitual, Anthropic y OpenAI explican que, probando por separado modelos aún no publicados, encontraron debilidades en la criptografía que protege buena parte de internet. Aseguran que no suponen un riesgo inmediato para el público, que ya han informado al Gobierno de EE. UU. y que adelantan su propia migración a la criptografía poscuántica, prevista para dentro de varios años, al primer semestre de 2027. También han restringido el acceso a estos hallazgos y no publicarán sus métodos.</description>
-</item>
-<item>
-<title>[IA] Rumor desmentido: OpenAI niega haber demostrado que P = BQP, como aseguró Martin Shkreli</title>
-<link>https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/</link>
-<guid isPermaLink="false">2026-12-05-openai-niega-rumor-p-bqp-shkreli</guid>
-<pubDate>Sat, 05 Dec 2026 10:50:03 +0000</pubDate>
-<category>IA</category>
-<description>Martin Shkreli afirmó en X, sin aportar pruebas, que OpenAI había comunicado a los servicios de inteligencia de EE. UU. una demostración de que P = BQP, algo que pondría en peligro cifrados como RSA. Los investigadores de OpenAI Mark Chen y Dan Roberts lo negaron, y el propio Shkreli acabó atribuyéndolo a un matemático externo y reconoció que no domina el tema. Es un rumor sin base que circula en plena preocupación por la seguridad criptográfica.</description>
 </item>
 </channel>
 </rss>
