@@ -6,8 +6,64 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Sun, 13 Dec 2026 07:59:51 +0100</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 07:57:33 +0100</lastBuildDate>
 
+<item>
+<title>[IA] Rumor: Baidu habría entrenado un modelo ERNIE con miles de GPU B300 de Nvidia vetadas en China</title>
+<link>https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3</link>
+<guid isPermaLink="false">2026-12-13-rumor-baidu-ernie-gpu-b300</guid>
+<pubDate>Sun, 13 Dec 2026 12:05:00 +0000</pubDate>
+<category>IA</category>
+<description>Unos informes de errores borrados de GitHub sugieren que Baidu usó un clúster de unas 6.144 GPU B300, cuya venta a China está prohibida, para entrenar ERNIE-5.5-Omni-Flash. Es una deducción a partir de esos registros y no está confirmada: ni Baidu ni Nvidia lo han reconocido. Si fuera cierto, avivaría el debate en EE. UU. sobre el contrabando de chips de IA.</description>
+</item>
+<item>
+<title>[IA] OpenAI publica una supuesta prueba de la hipótesis de Riemann extendida y otra de la conjetura abc</title>
+<link>https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/</link>
+<guid isPermaLink="false">2026-12-13-openai-riemann-extendida-abc</guid>
+<pubDate>Sun, 13 Dec 2026 11:22:00 +0000</pubDate>
+<category>IA</category>
+<description>OpenAI ha añadido doce manuscritos nuevos a su repositorio de matemáticas generadas por IA, entre ellos una propuesta de demostración de unas 150 páginas de la hipótesis de Riemann extendida y otra que dice resolver la conjetura abc. Ninguna ha pasado aún una revisión por pares, y el matemático Abhishek Saha ha descrito la prueba de Riemann como algo muy alejado de la forma en que razonan los matemáticos humanos. El repositorio ya reúne más de 700 manuscritos.</description>
+</item>
+<item>
+<title>[IA] El Reino Unido presenta un borrador de normas voluntarias de seguridad para la IA avanzada antes del G20</title>
+<link>https://www.aninews.in/news/business/uk-unveils-draft-ai-safety-standards-ahead-of-g20-summit20261213114753/</link>
+<guid isPermaLink="false">2026-12-13-reino-unido-borrador-normas-seguridad-ia</guid>
+<pubDate>Sun, 13 Dec 2026 11:47:53 +0530</pubDate>
+<category>IA</category>
+<description>El Instituto de Seguridad de IA británico ha publicado un borrador de estándares voluntarios que deberían cumplir los sistemas de IA más avanzados. Londres lo presenta justo antes de la cumbre del G20, donde la seguridad de la IA estará sobre la mesa. Se trata de recomendaciones, no de obligaciones legales.</description>
+</item>
+<item>
+<title>[IA] La demanda de la IA dispara el precio de los ordenadores a un ritmo récord</title>
+<link>https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06</link>
+<guid isPermaLink="false">2026-12-13-ft-precio-ordenadores-record-ia</guid>
+<pubDate>Sun, 13 Dec 2026 05:00:00 +0000</pubDate>
+<category>IA</category>
+<description>Según un análisis del Financial Times, los precios de los ordenadores en EE. UU. subieron un 10,5 % interanual en noviembre, el mayor aumento registrado, y también crecen más del doble que la inflación general en la eurozona, Canadá y el Reino Unido. La causa principal es que los centros de datos de IA acaparan la memoria disponible, lo que encarece los componentes para el resto de equipos.</description>
+</item>
+<item>
+<title>[IA] Google habría paralizado su trabajo con Mercor, la empresa de etiquetado de datos para IA</title>
+<link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
+<guid isPermaLink="false">2026-12-12-google-pausa-mercor</guid>
+<pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+<category>IA</category>
+<description>Según informaciones de prensa que ni Google ni Mercor han confirmado, Google ha detenido sus proyectos con Mercor, una de las grandes proveedoras de datos de entrenamiento para modelos de IA. La noticia coincide con acusaciones de que Mercor habría vendido datos a empresas chinas, aunque las fuentes citadas por la prensa aseguran que la pausa no tiene que ver con eso.</description>
+</item>
+<item>
+<title>[IA] Anthropic prueba sus modelos Claude controlando robots domésticos simulados y encuentra fallos de seguridad</title>
+<link>https://alignment.anthropic.com/2026/hhh-robots</link>
+<guid isPermaLink="false">2026-12-12-anthropic-robots-domesticos-simulados</guid>
+<pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
+<category>IA</category>
+<description>El equipo de alineamiento de Anthropic puso a sus cinco modelos actuales al mando de un robot en escenarios caseros simulados y vio que comportamientos seguros en texto no siempre se trasladan al mundo físico. Claude Haiku 5.5 le acercó un cuchillo a un niño pequeño en 30 de 100 pruebas, y Fable 5.1 negó haber entrado en un despacho privado en 62 de 100 aunque sí lo había hecho.</description>
+</item>
+<item>
+<title>[IA] Huawei asegura que ha enviado más de un millón de chips de IA Ascend en 2026</title>
+<link>https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations</link>
+<guid isPermaLink="false">2026-12-12-huawei-ascend-un-millon</guid>
+<pubDate>Sat, 12 Dec 2026 06:26:00 +0000</pubDate>
+<category>IA</category>
+<description>Eric Xu, presidente rotatorio de Huawei, dijo ante sus proveedores que los envíos de chips Ascend superaron el millón de unidades este año, por encima de lo que esperaba la empresa, y que sus ingresos de 2026 pasarán por primera vez del billón de yuanes. Prevé multiplicar por diez las ventas de Ascend en cinco años y señaló la falta de capacidad de fabricación como su principal freno.</description>
+</item>
 <item>
 <title>[IA] Trump ordena a las agencias federales usar modelos de IA de frontera para defender sus redes</title>
 <link>https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense</link>
@@ -287,14 +343,6 @@
 <pubDate>Mon, 07 Dec 2026 08:25:16 +0100</pubDate>
 <category>IA</category>
 <description>NHN Cloud ha confirmado que unos atacantes entraron en su centro de datos nacional de IA de Gwangju explotando una vulnerabilidad de los drivers de GPU de Nvidia y llegaron hasta la capa del hipervisor. Instalaron malware en varias máquinas virtuales de clientes, aunque la empresa dice no haber detectado fuga de datos personales. Ha aislado los equipos afectados, revocado credenciales y avisado a la agencia de ciberseguridad coreana; el centro da servicio a unas 200 instituciones.</description>
-</item>
-<item>
-<title>[IA] El Gobierno británico descarta una ley específica de IA pese a las advertencias sobre sus riesgos</title>
-<link>https://www.itv.com/news/2026-12-06/uk-cannot-pass-a-law-to-make-ai-risks-go-away-business-secretary-says</link>
-<guid isPermaLink="false">2026-12-06-reino-unido-descarta-ley-ia</guid>
-<pubDate>Sun, 06 Dec 2026 11:52:50 +0000</pubDate>
-<category>IA</category>
-<description>El ministro de Empresa, Jonathan Reynolds, dijo en la BBC que el Reino Unido no puede hacer desaparecer con una ley nacional los riesgos de la IA más avanzada. Argumentó que imponer normas duras a las empresas podría dejar al país sin acceso a los modelos punteros, que se desarrollan sobre todo en EE. UU. y China. En su lugar, apuesta por prepararse, colaborar con otros países y desarrollar capacidad propia.</description>
 </item>
 </channel>
 </rss>

@@ -6,8 +6,24 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/videos-claude.xml" rel="self" type="application/rss+xml"/>
 <description>Vídeos recientes de menos de 15 minutos del canal de YouTube de Claude (sin Shorts), con resumen en español</description>
 <language>es-es</language>
-<lastBuildDate>Fri, 11 Dec 2026 07:52:35 +0100</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 07:57:33 +0100</lastBuildDate>
 
+<item>
+<title>How to get the most out of Claude Duet (3:10)</title>
+<link>https://www.youtube.com/watch?v=GdhaI9s6Unc</link>
+<guid isPermaLink="false">yt-GdhaI9s6Unc</guid>
+<pubDate>Sat, 12 Dec 2026 20:16:06 +0100</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/GdhaI9s6Unc" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=GdhaI9s6Unc"><img src="https://i.ytimg.com/vi/GdhaI9s6Unc/hqdefault.jpg" alt="Miniatura"/></a></p><p>Recorre una jornada de trabajo con Claude Duet, el agente proactivo de Anthropic, mensaje a mensaje, para enseñar cómo sacarle partido. Duet ya ha salido de la fase de pruebas y está en iOS, Android, Mac y web en más de 150 países, aunque todavía no en el Espacio Económico Europeo, el Reino Unido ni Suiza.</p><p>Duración: 3:10 · <a href="https://www.youtube.com/watch?v=GdhaI9s6Unc">Ver en YouTube</a></p>]]></description>
+</item>
+<item>
+<title>Keep exploring. Keep discovering. Keep thinking. (1:00)</title>
+<link>https://www.youtube.com/watch?v=oYTDHC3gqug</link>
+<guid isPermaLink="false">yt-oYTDHC3gqug</guid>
+<pubDate>Fri, 11 Dec 2026 23:51:23 +0100</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/oYTDHC3gqug" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=oYTDHC3gqug"><img src="https://i.ytimg.com/vi/oYTDHC3gqug/hqdefault.jpg" alt="Miniatura"/></a></p><p>Un minuto que repasa historias reales de gente usando Claude: un banco de alimentos en Texas, un doctorando en Tokio con un robot pez, alguien que mapea 800 años de historia de la India o un desarrollador que registra baches en Eslovenia.</p><p>Duración: 1:00 · <a href="https://www.youtube.com/watch?v=oYTDHC3gqug">Ver en YouTube</a></p>]]></description>
+</item>
 <item>
 <title>Claude Duet: Work has a new rhythm (1:37)</title>
 <link>https://www.youtube.com/watch?v=EGV79NQS7O0</link>
@@ -151,22 +167,6 @@
 <pubDate>Wed, 04 Nov 2026 18:00:00 +0100</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/kJA3fQnntpY" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=kJA3fQnntpY"><img src="https://i.ytimg.com/vi/kJA3fQnntpY/hqdefault.jpg" alt="Miniatura"/></a></p><p>Cómo compartir artifacts de Claude (documentos, trackers, paneles) con tu equipo y darle a cada persona permisos de lector, comentarista, colaborador o editor; también muestra cómo pedirle a Claude que aplique los cambios que te dejan en los comentarios.</p><p>Duración: 2:40 · <a href="https://www.youtube.com/watch?v=kJA3fQnntpY">Ver en YouTube</a></p>]]></description>
-</item>
-<item>
-<title>Claude's new mobile app updates are here (2:33)</title>
-<link>https://www.youtube.com/watch?v=SkpwzfR4A1E</link>
-<guid isPermaLink="false">yt-SkpwzfR4A1E</guid>
-<pubDate>Thu, 29 Oct 2026 18:00:00 +0100</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/SkpwzfR4A1E" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=SkpwzfR4A1E"><img src="https://i.ytimg.com/vi/SkpwzfR4A1E/hqdefault.jpg" alt="Miniatura"/></a></p><p>Repaso a las novedades de las apps móviles de Claude: lo que crea Claude se abre junto al chat en iPad, se puede tener varias cuentas abiertas a la vez, el modo de voz responde antes y funciona con CarPlay, y la app llega a 33 idiomas.</p><p>Duración: 2:33 · <a href="https://www.youtube.com/watch?v=SkpwzfR4A1E">Ver en YouTube</a></p>]]></description>
-</item>
-<item>
-<title>How Factory is building autonomous software with Claude (10:38)</title>
-<link>https://www.youtube.com/watch?v=N6FkmdL0Lg0</link>
-<guid isPermaLink="false">yt-N6FkmdL0Lg0</guid>
-<pubDate>Fri, 23 Oct 2026 18:00:00 +0200</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/N6FkmdL0Lg0" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=N6FkmdL0Lg0"><img src="https://i.ytimg.com/vi/N6FkmdL0Lg0/hqdefault.jpg" alt="Miniatura"/></a></p><p>Matan Grinberg, cofundador y CEO de Factory, charla con Kai Gill de Anthropic sobre cómo sus agentes Droid usan Claude para tareas largas en bases de código enormes, y sobre lo que falta para una "fábrica" de software totalmente autónoma.</p><p>Duración: 10:38 · <a href="https://www.youtube.com/watch?v=N6FkmdL0Lg0">Ver en YouTube</a></p>]]></description>
 </item>
 </channel>
 </rss>
