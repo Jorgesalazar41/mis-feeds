@@ -6,8 +6,40 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/videos-claude.xml" rel="self" type="application/rss+xml"/>
 <description>Vídeos recientes de menos de 15 minutos del canal de YouTube de Claude (sin Shorts), con resumen en español</description>
 <language>es-es</language>
-<lastBuildDate>Mon, 14 Dec 2026 07:57:33 +0100</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 07:56:59 +0100</lastBuildDate>
 
+<item>
+<title>How Harvey counts on Claude to reason like a lawyer (1:52)</title>
+<link>https://www.youtube.com/watch?v=AODgOqW4DGw</link>
+<guid isPermaLink="false">yt-AODgOqW4DGw</guid>
+<pubDate>Tue, 15 Dec 2026 00:44:40 +0100</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/AODgOqW4DGw" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=AODgOqW4DGw"><img src="https://i.ytimg.com/vi/AODgOqW4DGw/hqdefault.jpg" alt="Miniatura"/></a></p><p>Anique Drumright y Niko Grupen, de Harvey, cuentan cómo su plataforma para despachos usa Claude para planificar paso a paso trabajos jurídicos complejos, dejando siempre la decisión final a los abogados.</p><p>Duración: 1:52 · <a href="https://www.youtube.com/watch?v=AODgOqW4DGw">Ver en YouTube</a></p>]]></description>
+</item>
+<item>
+<title>Introducing widgets on Android (0:41)</title>
+<link>https://www.youtube.com/watch?v=_T-8fcJO9K8</link>
+<guid isPermaLink="false">yt-_T-8fcJO9K8</guid>
+<pubDate>Mon, 14 Dec 2026 18:54:51 +0100</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/_T-8fcJO9K8" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=_T-8fcJO9K8"><img src="https://i.ytimg.com/vi/_T-8fcJO9K8/hqdefault.jpg" alt="Miniatura"/></a></p><p>Presenta los widgets de Claude para la pantalla de inicio de Android: describes lo que quieres ver, como las notas de tu próxima reunión o un marcador, y Claude lo crea. Pueden tirar de apps conectadas y actualizarse solos; están en beta.</p><p>Duración: 0:41 · <a href="https://www.youtube.com/watch?v=_T-8fcJO9K8">Ver en YouTube</a></p>]]></description>
+</item>
+<item>
+<title>Introducing widgets on iOS (0:45)</title>
+<link>https://www.youtube.com/watch?v=Vyf_xvsn4Os</link>
+<guid isPermaLink="false">yt-Vyf_xvsn4Os</guid>
+<pubDate>Mon, 14 Dec 2026 18:54:39 +0100</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Vyf_xvsn4Os" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=Vyf_xvsn4Os"><img src="https://i.ytimg.com/vi/Vyf_xvsn4Os/hqdefault.jpg" alt="Miniatura"/></a></p><p>La versión para iPhone del mismo anuncio: Claude crea widgets a medida para la pantalla de inicio a partir de una descripción, conectados a tus apps para mantenerse al día. Disponible en beta en iOS y Android.</p><p>Duración: 0:45 · <a href="https://www.youtube.com/watch?v=Vyf_xvsn4Os">Ver en YouTube</a></p>]]></description>
+</item>
+<item>
+<title>Running an Alaskan fishing business with AI (2:18)</title>
+<link>https://www.youtube.com/watch?v=Z8ZEPCJ1wMk</link>
+<guid isPermaLink="false">yt-Z8ZEPCJ1wMk</guid>
+<pubDate>Mon, 14 Dec 2026 18:09:22 +0100</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Z8ZEPCJ1wMk" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=Z8ZEPCJ1wMk"><img src="https://i.ytimg.com/vi/Z8ZEPCJ1wMk/hqdefault.jpg" alt="Miniatura"/></a></p><p>Retrato de Kyle Lee, pescador de primera generación en Alaska, que dirige su empresa Outerseas desde el propio barco y se apoya en Claude para llevar el negocio.</p><p>Duración: 2:18 · <a href="https://www.youtube.com/watch?v=Z8ZEPCJ1wMk">Ver en YouTube</a></p>]]></description>
+</item>
 <item>
 <title>How to get the most out of Claude Duet (3:10)</title>
 <link>https://www.youtube.com/watch?v=GdhaI9s6Unc</link>
@@ -135,38 +167,6 @@
 <pubDate>Mon, 09 Nov 2026 18:02:00 +0100</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/vdYynH177h0" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=vdYynH177h0"><img src="https://i.ytimg.com/vi/vdYynH177h0/hqdefault.jpg" alt="Miniatura"/></a></p><p>A partir de un párrafo de instrucciones, Claude Fable 5.2 diseña la placa, la carcasa en CAD y el firmware de un asistente de voz, y Diode Computers fabrica la placa con esos archivos. Es un prototipo temprano y uno de tres aparatos diseñados por Claude para el proyecto.</p><p>Duración: 0:48 · <a href="https://www.youtube.com/watch?v=vdYynH177h0">Ver en YouTube</a></p>]]></description>
-</item>
-<item>
-<title>Claude Mythos 5.2 predicts the structure of a therapy capsid (0:57)</title>
-<link>https://www.youtube.com/watch?v=FMbXUxn_nBw</link>
-<guid isPermaLink="false">yt-FMbXUxn_nBw</guid>
-<pubDate>Mon, 09 Nov 2026 18:01:00 +0100</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/FMbXUxn_nBw" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=FMbXUxn_nBw"><img src="https://i.ytimg.com/vi/FMbXUxn_nBw/hqdefault.jpg" alt="Miniatura"/></a></p><p>Claude Mythos 5.2 escribe código que pliega por grupos las 60 copias de proteína de una cápside de AAV, la cubierta que se usa en terapia génica, y las une aprovechando su simetría. El resultado queda a una distancia de aproximadamente un átomo de la estructura medida en laboratorio.</p><p>Duración: 0:57 · <a href="https://www.youtube.com/watch?v=FMbXUxn_nBw">Ver en YouTube</a></p>]]></description>
-</item>
-<item>
-<title>Introducing Claude Fable 5.2 (0:19)</title>
-<link>https://www.youtube.com/watch?v=6a1QSJlsYpU</link>
-<guid isPermaLink="false">yt-6a1QSJlsYpU</guid>
-<pubDate>Mon, 09 Nov 2026 18:00:00 +0100</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/6a1QSJlsYpU" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=6a1QSJlsYpU"><img src="https://i.ytimg.com/vi/6a1QSJlsYpU/hqdefault.jpg" alt="Miniatura"/></a></p><p>Anuncio breve de Fable 5.2, el modelo de Anthropic para los proyectos técnicos más ambiciosos, con mejoras en programación, razonamiento y visión. Ya está disponible en los planes Pro, Max, Team y Enterprise.</p><p>Duración: 0:19 · <a href="https://www.youtube.com/watch?v=6a1QSJlsYpU">Ver en YouTube</a></p>]]></description>
-</item>
-<item>
-<title>Introducing Personal Finance in Claude (1:31)</title>
-<link>https://www.youtube.com/watch?v=UTubvRLX2j4</link>
-<guid isPermaLink="false">yt-UTubvRLX2j4</guid>
-<pubDate>Thu, 05 Nov 2026 18:00:00 +0100</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/UTubvRLX2j4" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=UTubvRLX2j4"><img src="https://i.ytimg.com/vi/UTubvRLX2j4/hqdefault.jpg" alt="Miniatura"/></a></p><p>Presentación de Personal Finance: conectas tus cuentas y Claude te explica gastos, recibos y saldos con acceso solo de lectura. Está en beta para Pro, Max y Ultra en EE. UU.</p><p>Duración: 1:31 · <a href="https://www.youtube.com/watch?v=UTubvRLX2j4">Ver en YouTube</a></p>]]></description>
-</item>
-<item>
-<title>Collaborate on artifacts in Claude (2:40)</title>
-<link>https://www.youtube.com/watch?v=kJA3fQnntpY</link>
-<guid isPermaLink="false">yt-kJA3fQnntpY</guid>
-<pubDate>Wed, 04 Nov 2026 18:00:00 +0100</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/kJA3fQnntpY" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=kJA3fQnntpY"><img src="https://i.ytimg.com/vi/kJA3fQnntpY/hqdefault.jpg" alt="Miniatura"/></a></p><p>Cómo compartir artifacts de Claude (documentos, trackers, paneles) con tu equipo y darle a cada persona permisos de lector, comentarista, colaborador o editor; también muestra cómo pedirle a Claude que aplique los cambios que te dejan en los comentarios.</p><p>Duración: 2:40 · <a href="https://www.youtube.com/watch?v=kJA3fQnntpY">Ver en YouTube</a></p>]]></description>
 </item>
 </channel>
 </rss>

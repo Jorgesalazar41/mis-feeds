@@ -6,8 +6,48 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Mon, 14 Dec 2026 07:57:33 +0100</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 07:56:59 +0100</lastBuildDate>
 
+<item>
+<title>[IA] Oracle dispara un 80 % sus ingresos en la nube gracias a la IA, aunque su cartera de contratos baja</title>
+<link>https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/</link>
+<guid isPermaLink="false">2026-12-14-oracle-resultados-nube-ia</guid>
+<pubDate>Mon, 14 Dec 2026 23:36:13 +0000</pubDate>
+<category>IA</category>
+<description>Oracle facturó 22.100 millones de dólares en su segundo trimestre fiscal, un 38 % más, y su negocio en la nube creció un 80 %, con la infraestructura disparada un 146 %; ambas cifras superaron las previsiones. En cambio, sus obligaciones de contratos pendientes bajaron de 664.000 a 638.000 millones, y el flujo de caja libre sigue muy en negativo por el gasto en centros de datos. La empresa prevé crecer entre un 36 % y un 40 % el próximo trimestre.</description>
+</item>
+<item>
+<title>[IA] Cloudflare firma un contrato de más de 8.600 millones de dólares con un gran laboratorio de IA estadounidense</title>
+<link>https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm</link>
+<guid isPermaLink="false">2026-12-14-cloudflare-acuerdo-8600-millones-ia</guid>
+<pubDate>Mon, 14 Dec 2026 22:34:21 +0000</pubDate>
+<category>IA</category>
+<description>Cloudflare ha comunicado un acuerdo a siete años con una empresa de IA de EE. UU. que no identifica: 7.900 millones son para capacidad de cálculo con CPU dedicada y el resto, más de 750 millones, para servicios en la nube. Es la primera vez que la compañía reserva hardware para un solo cliente, y tendrá que invertir unos 2.300 millones adicionales; la mitad aproximada de la capacidad debe estar lista a mediados de 2027. Sus acciones subieron tras el anuncio.</description>
+</item>
+<item>
+<title>[IA] Dos senadores preparan una ley para que el Departamento de Comercio pueda frenar el lanzamiento de modelos de IA</title>
+<link>https://reason.com/2026/12/14/senators-want-the-commerce-department-to-decide-which-ai-models-get-released</link>
+<guid isPermaLink="false">2026-12-14-senadores-banks-kim-comercio-bloquear-modelos</guid>
+<pubDate>Mon, 14 Dec 2026 22:12:24 +0000</pubDate>
+<category>IA</category>
+<description>Según adelantó Semafor, el republicano Jim Banks y el demócrata Andy Kim trabajan en un proyecto que permitiría al Departamento de Comercio examinar a los grandes desarrolladores de modelos cerrados y dictar órdenes temporales para detener un lanzamiento ante una amenaza grave para la seguridad nacional, con control judicial. Se parecería a un borrador que Anthropic presentó al Congreso en octubre. El texto aún no se ha publicado, y medios como Reason ya lo critican por favorecer a las empresas grandes.</description>
+</item>
+<item>
+<title>[IA] OpenAI lanza Skydive, que permite a ChatGPT manejar el Mac en tiempo real con la voz</title>
+<link>https://openai.com/index/meet-skydive/</link>
+<guid isPermaLink="false">2026-12-14-openai-skydive-mac</guid>
+<pubDate>Mon, 14 Dec 2026 19:33:08 +0000</pubDate>
+<category>IA</category>
+<description>Skydive es una nueva función de la app de ChatGPT para macOS que ve la pantalla y controla el ordenador siguiendo órdenes escritas o habladas. OpenAI asegura que es más de diez veces más rápida que su anterior uso del ordenador: en la prueba OSWorld 2.1 completa cada tarea en unos 2 minutos en lugar de 11, con una precisión parecida. Llega primero a los usuarios Pro fuera del Espacio Económico Europeo, el Reino Unido y Suiza, y a los de Business Premium en todo el mundo; Windows y Europa llegarán más adelante.</description>
+</item>
+<item>
+<title>[IA] Deutsche Bank avisa de que el cuello de botella de la IA pasará de los chips a los centros de datos</title>
+<link>https://www.roic.ai/news/ai-chip-boom-could-face-a-massive-data-center-shortage-by-2030-12-14-2026</link>
+<guid isPermaLink="false">2026-12-14-deutsche-bank-escasez-centros-datos</guid>
+<pubDate>Mon, 14 Dec 2026 15:13:41 +0000</pubDate>
+<category>IA</category>
+<description>Una nota de Deutsche Bank, basada en estimaciones de BloombergNEF, calcula que a partir de 2029 la construcción de centros de datos en EE. UU. no podrá alojar todos los chips de IA que se están acumulando. En el escenario más extremo faltarían casi 20 GW de capacidad en 2030 y 40 GW en 2033, porque levantar un centro de datos lleva entre cinco y ocho años. Es una proyección con mucha incertidumbre, no una previsión central.</description>
+</item>
 <item>
 <title>[IA] Rumor: Baidu habría entrenado un modelo ERNIE con miles de GPU B300 de Nvidia vetadas en China</title>
 <link>https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3</link>
@@ -295,54 +335,6 @@
 <pubDate>Tue, 08 Dec 2026 13:57:43 +0000</pubDate>
 <category>IA</category>
 <description>Según un análisis del Wall Street Journal recogido por Tom's Hardware, la competencia por semiconductores y memoria DRAM con los centros de datos de IA añadirá de media unos 300 dólares al precio de un coche nuevo el próximo año. Fabricantes como Ford y Honda han gastado cientos de millones para asegurarse componentes, y Subaru llegó a parar varios días una planta en Indiana. Los expertos creen, aun así, que el sector está mejor preparado que durante la escasez de la pandemia.</description>
-</item>
-<item>
-<title>[IA] Schumer sitúa la regulación de la IA entre las prioridades de la nueva mayoría demócrata en el Senado</title>
-<link>https://political.org/2026/12/07/schumer-outlines-senate-democrats-priorities-for-new-congress-including-affordability-and-ai/</link>
-<guid isPermaLink="false">2026-12-07-schumer-prioridades-regulacion-ia</guid>
-<pubDate>Mon, 07 Dec 2026 16:23:13 -0800</pubDate>
-<category>IA</category>
-<description>En un discurso en el Senado, Chuck Schumer, futuro líder de la mayoría demócrata, defendió aprobar salvaguardas sensatas para la IA y acusó al Congreso republicano de no haber hecho nada. Presentó la IA como el terreno donde más fácil sería un acuerdo entre partidos, junto a la protección de infraestructuras críticas, la regulación de los centros de datos y la defensa de los trabajadores. La Cámara de Representantes seguirá en manos republicanas y el presidente puede vetar, así que su aprobación no está garantizada.</description>
-</item>
-<item>
-<title>[IA] Un ensayo de Anthropic: Claude Code hizo que los científicos sociales empezaran más proyectos, pero no publicaran más</title>
-<link>https://www.anthropic.com/research/social-science-rct</link>
-<guid isPermaLink="false">2026-12-07-anthropic-ensayo-claude-code-ciencias-sociales</guid>
-<pubDate>Mon, 07 Dec 2026 20:05:22 +0000</pubDate>
-<category>IA</category>
-<description>Anthropic dio acceso gratuito a Claude Code a 400 investigadores de ciencias sociales elegidos al azar y los comparó durante seis meses con 560 colegas sin él. Los que lo tenían iniciaron un 14 % más de proyectos empíricos, pero no enviaron ni publicaron más artículos, y un evaluador automático no halló diferencias de calidad. Los autores reconocen que el resultado puede deberse a que la herramienta se usó sobre todo para tareas concretas como limpiar datos o comprobar resultados.</description>
-</item>
-<item>
-<title>[IA] Nvidia aceptó en secreto ante Pekín seguir vendiendo GPU en China para comprar Mellanox, según CBS News</title>
-<link>https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/</link>
-<guid isPermaLink="false">2026-12-07-nvidia-acuerdo-secreto-pekin-mellanox</guid>
-<pubDate>Mon, 07 Dec 2026 11:22:00 -0500</pubDate>
-<category>IA</category>
-<description>Una investigación de CBS News revela que, para aprobar en 2020 la compra de Mellanox, el regulador chino de la competencia impuso a Nvidia condiciones vinculantes, entre ellas seguir suministrando aceleradores al mercado chino y, en una cláusula confidencial, no trasladar a EE. UU. la tecnología de Mellanox. Un abogado de Nvidia lo admitió ante el Congreso. Registros de empresas chinas muestran además que llegaron a China cientos de chips H800 tras su veto, aunque no consta cómo; Nvidia asegura haber cumplido siempre las normas de exportación.</description>
-</item>
-<item>
-<title>[IA] DatologyAI, especializada en datos de entrenamiento, levanta 100 millones de dólares y alcanza una valoración de 1.000 millones</title>
-<link>https://cioinfluence.com/metadata/datologyai-raises-100m-series-b-at-a-1b-valuation-to-help-every-business-build-and-own-intelligence-powered-by-its-own-data/</link>
-<guid isPermaLink="false">2026-12-07-datologyai-ronda-100-millones</guid>
-<pubDate>Mon, 07 Dec 2026 14:22:19 +0000</pubDate>
-<category>IA</category>
-<description>La startup, que ayuda a las empresas a entrenar modelos propios seleccionando mejor sus datos, cierra una ronda serie B liderada por Bain Capital Ventures y NEA. Según la compañía, sus ingresos se han multiplicado por diez en un año y su modelo Thomson-1, hecho con Thomson Reuters, abarata mucho la inferencia en tareas legales. Su consejero delegado, Ari Morcos, plantea que las empresas dejen de alquilar inteligencia y pasen a tener la suya.</description>
-</item>
-<item>
-<title>[IA] Viktor, el empleado de IA que trabaja dentro de Slack, levanta 100 millones y ya vale 2.000 millones de dólares</title>
-<link>https://viktor.com/blog/viktor-series-b</link>
-<guid isPermaLink="false">2026-12-07-viktor-ronda-serie-b</guid>
-<pubDate>Mon, 07 Dec 2026 12:00:00 +0000</pubDate>
-<category>IA</category>
-<description>Diez meses después de su lanzamiento, Viktor cierra una ronda serie B de 100 millones liderada por DST Global, con Accel y Balderton entre los participantes. La empresa asegura que más de 80.000 equipos se han registrado y estrena Viktor Jobs, donde se le encarga un objetivo en lugar de una tarea y el agente planifica y ejecuta el trabajo, pidiendo permiso antes de acciones irreversibles como gastar dinero.</description>
-</item>
-<item>
-<title>[IA] Atacan el centro de datos nacional de IA de Corea del Sur aprovechando un fallo en los drivers de GPU de Nvidia</title>
-<link>https://dataconomy.com/2026/12/07/nhn-cloud-confirms-nvidia-gpu-driver-breach-at-ai-data/</link>
-<guid isPermaLink="false">2026-12-07-nhn-cloud-ataque-drivers-nvidia</guid>
-<pubDate>Mon, 07 Dec 2026 08:25:16 +0100</pubDate>
-<category>IA</category>
-<description>NHN Cloud ha confirmado que unos atacantes entraron en su centro de datos nacional de IA de Gwangju explotando una vulnerabilidad de los drivers de GPU de Nvidia y llegaron hasta la capa del hipervisor. Instalaron malware en varias máquinas virtuales de clientes, aunque la empresa dice no haber detectado fuga de datos personales. Ha aislado los equipos afectados, revocado credenciales y avisado a la agencia de ciberseguridad coreana; el centro da servicio a unas 200 instituciones.</description>
 </item>
 </channel>
 </rss>
