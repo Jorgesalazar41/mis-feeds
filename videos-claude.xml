@@ -6,8 +6,24 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/videos-claude.xml" rel="self" type="application/rss+xml"/>
 <description>Vídeos recientes de menos de 15 minutos del canal de YouTube de Claude (sin Shorts), con resumen en español</description>
 <language>es-es</language>
-<lastBuildDate>Tue, 15 Dec 2026 07:56:59 +0100</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 07:55:14 +0100</lastBuildDate>
 
+<item>
+<title>Hill climbing with Claude Code (5:58)</title>
+<link>https://www.youtube.com/watch?v=rjI-Xieb9v8</link>
+<guid isPermaLink="false">yt-rjI-Xieb9v8</guid>
+<pubDate>Tue, 15 Dec 2026 18:30:00 +0100</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/rjI-Xieb9v8" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=rjI-Xieb9v8"><img src="https://i.ytimg.com/vi/rjI-Xieb9v8/hqdefault.jpg" alt="Miniatura"/></a></p><p>Explica qué es una evaluación que puntúa una app de IA y cómo usar Claude Code para ir subiendo esa nota cambio a cambio, además de cinco errores habituales que hacen que la puntuación engañe, como las comprobaciones vagas, el ruido o el sobreajuste.</p><p>Duración: 5:58 · <a href="https://www.youtube.com/watch?v=rjI-Xieb9v8">Ver en YouTube</a></p>]]></description>
+</item>
+<item>
+<title>Boris Acket: Instruments in Everything (4:52)</title>
+<link>https://www.youtube.com/watch?v=Aq1eIkQQNfk</link>
+<guid isPermaLink="false">yt-Aq1eIkQQNfk</guid>
+<pubDate>Tue, 15 Dec 2026 18:00:00 +0100</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Aq1eIkQQNfk" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=Aq1eIkQQNfk"><img src="https://i.ytimg.com/vi/Aq1eIkQQNfk/hqdefault.jpg" alt="Miniatura"/></a></p><p>El artista Boris Acket muestra EINDER, una instalación con dos enormes telas movidas por 284 ventiladores, y cuenta cómo usó Claude Code para simular en 3D su movimiento y crear un shader que genera tormentas sintéticas dentro de su sistema de control.</p><p>Duración: 4:52 · <a href="https://www.youtube.com/watch?v=Aq1eIkQQNfk">Ver en YouTube</a></p>]]></description>
+</item>
 <item>
 <title>How Harvey counts on Claude to reason like a lawyer (1:52)</title>
 <link>https://www.youtube.com/watch?v=AODgOqW4DGw</link>
@@ -151,22 +167,6 @@
 <pubDate>Tue, 10 Nov 2026 18:01:00 +0100</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/YewAJPawE7I" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=YewAJPawE7I"><img src="https://i.ytimg.com/vi/YewAJPawE7I/hqdefault.jpg" alt="Miniatura"/></a></p><p>Presentación de las pizarras y las hojas de cálculo de Claude, ambas en beta, y de Claude Data, la nueva versión de Dashboards ya disponible para todos. Muestra cómo convertir un plan hablado en un tablero con fechas y cómo pedir a Claude un presupuesto con fórmulas para trabajarlo en equipo.</p><p>Duración: 0:58 · <a href="https://www.youtube.com/watch?v=YewAJPawE7I">Ver en YouTube</a></p>]]></description>
-</item>
-<item>
-<title>Your apps have moved into Claude (1:00)</title>
-<link>https://www.youtube.com/watch?v=Gy1jSeSzAhk</link>
-<guid isPermaLink="false">yt-Gy1jSeSzAhk</guid>
-<pubDate>Tue, 10 Nov 2026 18:00:00 +0100</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Gy1jSeSzAhk" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=Gy1jSeSzAhk"><img src="https://i.ytimg.com/vi/Gy1jSeSzAhk/hqdefault.jpg" alt="Miniatura"/></a></p><p>Los conectores interactivos permiten abrir Adobe, Atlassian o Box dentro de Claude y trabajar en ellos junto a la conversación. En el vídeo, Claude resume un plan en Confluence, edita una foto en Adobe y revisa un plano guardado en Box.</p><p>Duración: 1:00 · <a href="https://www.youtube.com/watch?v=Gy1jSeSzAhk">Ver en YouTube</a></p>]]></description>
-</item>
-<item>
-<title>Claude Fable 5.2 designs a working voice-assistant hub (0:48)</title>
-<link>https://www.youtube.com/watch?v=vdYynH177h0</link>
-<guid isPermaLink="false">yt-vdYynH177h0</guid>
-<pubDate>Mon, 09 Nov 2026 18:02:00 +0100</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/vdYynH177h0" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=vdYynH177h0"><img src="https://i.ytimg.com/vi/vdYynH177h0/hqdefault.jpg" alt="Miniatura"/></a></p><p>A partir de un párrafo de instrucciones, Claude Fable 5.2 diseña la placa, la carcasa en CAD y el firmware de un asistente de voz, y Diode Computers fabrica la placa con esos archivos. Es un prototipo temprano y uno de tres aparatos diseñados por Claude para el proyecto.</p><p>Duración: 0:48 · <a href="https://www.youtube.com/watch?v=vdYynH177h0">Ver en YouTube</a></p>]]></description>
 </item>
 </channel>
 </rss>

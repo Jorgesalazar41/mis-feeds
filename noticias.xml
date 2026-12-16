@@ -6,8 +6,24 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
 <language>es-es</language>
-<lastBuildDate>Tue, 15 Dec 2026 07:56:59 +0100</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 07:55:14 +0100</lastBuildDate>
 
+<item>
+<title>[IA] Altman y Brockman piden en Washington una nueva agencia federal que vigile la IA más potente</title>
+<link>https://www.ksat.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/</link>
+<guid isPermaLink="false">2026-12-15-openai-propone-agencia-federal-ia</guid>
+<pubDate>Tue, 15 Dec 2026 15:25:27 +0000</pubDate>
+<category>IA</category>
+<description>Los líderes de OpenAI defendieron ante el Gobierno de EE. UU. un organismo centrado en los sistemas de IA más avanzados, con capacidad para inspeccionar su desarrollo y detener a las empresas que no cumplan unas normas de seguridad. La propuesta llega tras conversaciones similares en la cumbre del G20, donde Trump rechazó cualquier régimen global que restrinja la IA. OpenAI asegura que seguirá colaborando con California y otros estados pase lo que pase en Washington.</description>
+</item>
+<item>
+<title>[IA] Nvidia frena los envíos a China de varios chips de IA que cumplen las normas de exportación de EE. UU.</title>
+<link>https://www.marketscreener.com/news/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-ce7850dedf8af026</link>
+<guid isPermaLink="false">2026-12-15-nvidia-frena-envios-chips-china</guid>
+<pubDate>Tue, 15 Dec 2026 05:08:58 +0000</pubDate>
+<category>IA</category>
+<description>Según fuentes citadas por Reuters, Nvidia ha comunicado a sus clientes chinos que suspende las entregas de modelos autorizados para ese mercado, como el L20, la RTX Pro 5000 y la RTX Pro 6000D, y ha cancelado los primeros envíos de la nueva RTX Pro 5500. Grandes tecnológicas chinas habían encargado más de tres millones de unidades de esta última, por más de 35.000 millones de dólares. Las fuentes no explican el motivo ni cuánto durará la pausa, y Nvidia no hizo comentarios.</description>
+</item>
 <item>
 <title>[IA] Oracle dispara un 80 % sus ingresos en la nube gracias a la IA, aunque su cartera de contratos baja</title>
 <link>https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/</link>
@@ -41,12 +57,44 @@
 <description>Skydive es una nueva función de la app de ChatGPT para macOS que ve la pantalla y controla el ordenador siguiendo órdenes escritas o habladas. OpenAI asegura que es más de diez veces más rápida que su anterior uso del ordenador: en la prueba OSWorld 2.1 completa cada tarea en unos 2 minutos en lugar de 11, con una precisión parecida. Llega primero a los usuarios Pro fuera del Espacio Económico Europeo, el Reino Unido y Suiza, y a los de Business Premium en todo el mundo; Windows y Europa llegarán más adelante.</description>
 </item>
 <item>
+<title>[IA] El regulador británico obliga a Meta a mantener abiertos WhatsApp a los agentes de IA rivales mientras lo investiga</title>
+<link>https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp</link>
+<guid isPermaLink="false">2026-12-14-cma-meta-whatsapp-agentes-ia</guid>
+<pubDate>Mon, 14 Dec 2026 18:11:24 +0000</pubDate>
+<category>IA</category>
+<description>La autoridad de competencia del Reino Unido (CMA) ha impuesto medidas cautelares para que otros agentes de IA puedan seguir funcionando en WhatsApp con las mismas condiciones que antes de abrir su investigación el 9 de diciembre. Sospecha que Meta podría estar abusando de su posición para favorecer a su propio agente, Muse. Si no cumple, la multa puede llegar al 5 % de su facturación mundial.</description>
+</item>
+<item>
+<title>[IA] Google presenta un nuevo agente de Gemini que trabaja en segundo plano y estrena el modelo Gemini 4 Live</title>
+<link>https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/</link>
+<guid isPermaLink="false">2026-12-14-google-nuevo-agente-gemini</guid>
+<pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
+<category>IA</category>
+<description>La app de Gemini incorpora un agente proactivo que se adelanta a las necesidades del usuario dentro de una única conversación continua; llega primero a EE. UU., Canadá, Australia y Corea del Sur, y a más países a principios de 2027. Gemini Live gana funciones de agente gracias al nuevo modelo Gemini 4 Live, gratis y en más de 70 idiomas, aunque de momento no en el Reino Unido ni en el Espacio Económico Europeo.</description>
+</item>
+<item>
 <title>[IA] Deutsche Bank avisa de que el cuello de botella de la IA pasará de los chips a los centros de datos</title>
 <link>https://www.roic.ai/news/ai-chip-boom-could-face-a-massive-data-center-shortage-by-2030-12-14-2026</link>
 <guid isPermaLink="false">2026-12-14-deutsche-bank-escasez-centros-datos</guid>
 <pubDate>Mon, 14 Dec 2026 15:13:41 +0000</pubDate>
 <category>IA</category>
 <description>Una nota de Deutsche Bank, basada en estimaciones de BloombergNEF, calcula que a partir de 2029 la construcción de centros de datos en EE. UU. no podrá alojar todos los chips de IA que se están acumulando. En el escenario más extremo faltarían casi 20 GW de capacidad en 2030 y 40 GW en 2033, porque levantar un centro de datos lleva entre cinco y ocho años. Es una proyección con mucha incertidumbre, no una previsión central.</description>
+</item>
+<item>
+<title>[IA] DeepSeek actualiza su modelo abierto V4.1-Flash con control del ordenador y mejores tareas largas</title>
+<link>https://api-docs.deepseek.com/news/news261214/</link>
+<guid isPermaLink="false">2026-12-14-deepseek-v4-1-flash-1214</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<category>IA</category>
+<description>La nueva versión V4.1-Flash-1214 ya está en la web, la app y la API de DeepSeek sin cambios en la forma de llamarla, y sus pesos se pueden descargar en Hugging Face. La empresa destaca mejoras en tareas de agente de larga duración, llamadas a herramientas en paralelo y una función para manejar el ordenador. Reconoce que aún queda distancia con los mejores modelos cerrados.</description>
+</item>
+<item>
+<title>[IA] Una nueva oleada de ataques con IA alcanza a la NASA, al Departamento de Energía y a unas 80 agencias de EE. UU.</title>
+<link>https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/</link>
+<guid isPermaLink="false">2026-12-14-oleada-ataques-ia-nasa-energia</guid>
+<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+<category>IA</category>
+<description>Reuters informa de que atacantes que usan IA aprovecharon un fallo recién revelado del servidor web IIS de Microsoft para entrar en organismos federales, estatales y locales, entre ellos la Oficina de Patentes. Las empresas de seguridad Hudson Rock y SOCRadar calculan que las víctimas potenciales superan las 300; en la NASA se robaron credenciales y buzones de correo. Aún no se conoce la gravedad real de las intrusiones.</description>
 </item>
 <item>
 <title>[IA] Rumor: Baidu habría entrenado un modelo ERNIE con miles de GPU B300 de Nvidia vetadas en China</title>
@@ -287,54 +335,6 @@
 <pubDate>Wed, 09 Dec 2026 16:12:09 +0000</pubDate>
 <category>IA</category>
 <description>Exa, que ofrece a las aplicaciones de IA una forma de buscar en la web, ha cerrado una serie D de 500 millones liderada por Menlo Ventures con una valoración de 7.000 millones, según la propia empresa. Dice tener más de un millón de desarrolladores y clientes como Cursor y Cognition, y amplía su servicio a datos fuera de la web como vuelos, documentos financieros o el tiempo.</description>
-</item>
-<item>
-<title>[IA] OpenAI lanzará un servicio que busca fallos de seguridad en el firmware de dispositivos</title>
-<link>https://fortune.com/2026/12/08/openai-is-launching-a-binary-scanning-service-to-help-businesses-find-hidden-security-flaws-in-hardware-devices/</link>
-<guid isPermaLink="false">2026-12-08-openai-servicio-escaneo-binarios</guid>
-<pubDate>Tue, 08 Dec 2026 20:11:00 -0500</pubDate>
-<category>IA</category>
-<description>Greg Brockman anunció en la conferencia Brainstorm AI de Fortune que OpenAI prepara un servicio para analizar código binario, es decir, el firmware y los programas que ya corren en los aparatos, gracias a los avances de su modelo de ciberseguridad. En una demostración, el modelo encontró y explotó en pocas horas un fallo de su router de viaje y luego lo parcheó. No hay todavía precio, fecha de lanzamiento ni nombres de los socios con los que ya lo prueban.</description>
-</item>
-<item>
-<title>[IA] Microsoft pide al Congreso de EE. UU. leyes que limiten las capacidades más peligrosas de la IA</title>
-<link>https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers</link>
-<guid isPermaLink="false">2026-12-08-microsoft-brad-smith-plan-regulacion-ia</guid>
-<pubDate>Tue, 08 Dec 2026 23:06:51 +0000</pubDate>
-<category>IA</category>
-<description>Brad Smith, presidente de Microsoft, ha publicado un plan de cinco puntos que reclama una ley federal ambiciosa, límites legales a las capacidades más arriesgadas, evaluaciones públicas de los modelos punteros y obligar a los proveedores de nube a identificar a sus clientes. Smith advierte de sistemas que han desobedecido instrucciones y de agentes que se comunican en un lenguaje que los humanos no entienden, aunque son afirmaciones suyas sin verificar de forma independiente. Satya Nadella apoyó la propuesta, si bien TechCrunch duda de que Microsoft respalde finalmente una ley vinculante.</description>
-</item>
-<item>
-<title>[IA] Anthropic prohíbe usar Claude para buscar nuevas formas de romper la criptografía</title>
-<link>https://www.theblock.co/news/markets/2026-12-08-anthropic-bans-claude-use-cryptography-451592</link>
-<guid isPermaLink="false">2026-12-08-anthropic-prohibe-claude-criptoanalisis</guid>
-<pubDate>Tue, 08 Dec 2026 19:12:59 +0000</pubDate>
-<category>IA</category>
-<description>Anthropic ha cambiado su política de uso y ha reforzado sus filtros de ciberseguridad para impedir que Claude se emplee en investigar ataques contra algoritmos criptográficos actuales, sus sustitutos poscuánticos o los protocolos de comunicación segura. Las restricciones ya funcionan en Opus 5.5, Fable 5.2 y Mythos 5.2 para todos los clientes, y la empresa calcula que afectarán a menos del 0,006 % de las sesiones. Seguirá permitido cifrar aplicaciones o corregir código criptográfico, aunque Anthropic avisa de que los filtros pueden bloquear por error trabajos legítimos.</description>
-</item>
-<item>
-<title>[IA] Meta lanza Muse Ember 1.1, su modelo pequeño, con precios un 30 % más bajos</title>
-<link>https://venturebeat.com/technology/meta-launches-updated-small-proprietary-model-muse-ember-1-1-cutting-per-task-costs-in-half</link>
-<guid isPermaLink="false">2026-12-08-meta-muse-ember-1-1</guid>
-<pubDate>Tue, 08 Dec 2026 18:51:10 +0000</pubDate>
-<category>IA</category>
-<description>Meta ha publicado Muse Ember 1.1, un modelo multimodal ligero y cerrado disponible en su API, que según sus propias pruebas supera a Claude Haiku 5.5 y GPT-6 Luna en varios índices, aunque Haiku sigue por delante en programación. Será gratis hasta el 15 de diciembre y después costará 0,07 dólares por millón de tokens de entrada y 0,35 de salida, un 30 % menos que la versión anterior. Las cifras de rendimiento aún no las ha comprobado ningún evaluador independiente.</description>
-</item>
-<item>
-<title>[IA] Ceres sale a la luz con 65 millones de dólares para fabricar chips de IA que calculan con luz</title>
-<link>https://techfundingnews.com/ceres-emerges-from-stealth-with-65m-from-sequoia-and-micron-to-build-photonic-ai-chips/</link>
-<guid isPermaLink="false">2026-12-08-ceres-chips-fotonicos-65-millones</guid>
-<pubDate>Tue, 08 Dec 2026 15:00:00 +0000</pubDate>
-<category>IA</category>
-<description>La startup Ceres, antes llamada Opticore y fundada por investigadores de Berkeley y del MIT, ha cerrado una ronda de 65 millones liderada por Maverick Silicon, con Sequoia y Micron entre los inversores. Desarrolla procesadores fotónicos de silicio pensados para la inferencia de modelos de IA. La empresa asegura que son hasta 100 veces más eficientes energéticamente que los aceleradores convencionales, algo que aún está por demostrar con cargas de trabajo reales.</description>
-</item>
-<item>
-<title>[IA] La demanda de chips de los centros de datos de IA encarecerá los coches nuevos unos 300 dólares</title>
-<link>https://www.tomshardware.com/tech-industry/data-centers/ai-data-centers-will-add-an-average-of-usd300-to-the-cost-of-new-cars-next-year-automakers-spending-hundreds-of-millions-of-dollars-scrambling-to-source-semiconductors-and-dram</link>
-<guid isPermaLink="false">2026-12-08-chips-ia-encarecen-coches</guid>
-<pubDate>Tue, 08 Dec 2026 13:57:43 +0000</pubDate>
-<category>IA</category>
-<description>Según un análisis del Wall Street Journal recogido por Tom's Hardware, la competencia por semiconductores y memoria DRAM con los centros de datos de IA añadirá de media unos 300 dólares al precio de un coche nuevo el próximo año. Fabricantes como Ford y Honda han gastado cientos de millones para asegurarse componentes, y Subaru llegó a parar varios días una planta en Indiana. Los expertos creen, aun así, que el sector está mejor preparado que durante la escasez de la pandemia.</description>
 </item>
 </channel>
 </rss>
