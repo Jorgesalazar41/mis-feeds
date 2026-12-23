@@ -6,15 +6,23 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
 <description>Artículos del blog oficial de Claude y noticias de HCP Arquitectos, resumidos en español</description>
 <language>es-es</language>
-<lastBuildDate>Wed, 23 Dec 2026 10:11:34 +0100</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 10:18:55 +0100</lastBuildDate>
 
 <item>
-<title>[Claude] Claude 3D Builds: de una idea a un objeto físico</title>
+<title>[Claude] Claude 3D Builds: diseña objetos físicos con Claude</title>
 <link>https://claude.com/resources/articles/claude-3d-builds</link>
 <guid isPermaLink="false">claude-claude-3d-builds</guid>
 <pubDate>Mon, 21 Dec 2026 20:34:45 +0100</pubDate>
 <category>Claude</category>
-<description>Anthropic lanza en beta un nuevo tipo de artefacto para diseñar objetos: describes lo que quieres, Claude genera el modelo 3D y lo vas ajustando en el chat. Puede simular movimiento y esfuerzos para ver dónde podría doblarse una pieza, da instrucciones de montaje con lista de piezas y exporta archivos para imprimir en 3D o plantillas si no tienes impresora. Disponible para Pro, Max y Ultra.</description>
+<description><![CDATA[<p><img src="https://claude.com/resources/articles/claude-3d-builds/opengraph-image/og" alt="Portada" style="max-width:100%"/></p>
+<p>Anthropic lanza en beta Claude 3D Builds, un nuevo tipo de artefacto para diseñar objetos en 3D hablando con Claude. Describes lo que quieres (un organizador, un juguete con piezas móviles…), Claude genera el modelo, lo vas ajustando y al final lo exportas para imprimirlo o construirlo tú. No hace falta saber CAD. Se apoya en la mejor visión espacial de Opus 5.6 y Sonnet 5.6.</p>
+<figure><img src="https://assets.claude.com/5f8e43799282d455ccef48b076d757967e30734d.png" alt="Una carcasa de pared para una pantalla LED: se puede desmontar para ver cómo encajan las piezas y someter a una prueba de esfuerzo." style="max-width:100%"/><figcaption>Una carcasa de pared para una pantalla LED: se puede desmontar para ver cómo encajan las piezas y someter a una prueba de esfuerzo.</figcaption></figure>
+<h3>Cómo funciona</h3>
+<ul><li><b>Diseñar:</b> describes el objeto o subes una foto, un boceto o un archivo CAD, con las medidas clave y cómo lo vas a fabricar. Puedes pedir cambios en el chat, comentar sobre el propio diseño o tocar tamaños, y volver a versiones anteriores.</li><li><b>Probar:</b> una simulación con física realista te deja ver si funciona antes de fabricarlo (empujar un juguete con ruedas, colgar algo de una percha…). También hay una prueba de esfuerzo que estima dónde podría doblarse o romperse una pieza; para cosas que aguanten peso o afecten a la seguridad, recomiendan probarlas también en real.</li><li><b>Construir:</b> Claude te da la lista de piezas, cómo hacer cada una y cómo montarlas. Descargas los archivos para tu programa de impresión 3D u otro CAD, o pides plantillas imprimibles si no tienes impresora.</li></ul>
+<figure><video src="https://assets.claude.com/1c470a6abee452f8d39790ae297e46a03d5d1f11.mp4" controls playsinline preload="metadata" style="max-width:100%"></video><figcaption>Un unicornio con alas de juguete: al empujarlo, los engranajes mueven las patas y las alas.</figcaption></figure>
+<h3>Disponibilidad</h3>
+<p>En beta para Pro, Max y Ultra. Se activa pidiéndole a Claude en el chat que use 3D Builds, o desde el menú de artefactos. Cada diseño gasta más uso del plan que un chat normal, y no se permiten armas ni personajes con copyright.</p>
+<p><a href="https://claude.com/resources/articles/claude-3d-builds">Leer el artículo completo en claude.com (en inglés)</a></p>]]></description>
 </item>
 
 <item>
@@ -23,70 +31,145 @@
 <guid isPermaLink="false">claude-seven-security-projects-defenders-start-now</guid>
 <pubDate>Fri, 18 Dec 2026 19:08:46 +0100</pubDate>
 <category>Claude</category>
-<description>El responsable de ciberseguridad de Anthropic propone siete proyectos a largo plazo para defenderse de ataques apoyados en IA, que pueden pasar del acceso inicial al daño en horas. Entre ellos: un inventario de activos siempre al día, parchear más rápido, revisar con IA cada cambio y acelerar la migración a criptografía poscuántica. Cada proyecto trae un primer paso y una métrica para medir el avance.</description>
+<description><![CDATA[<p><img src="https://claude.com/resources/articles/seven-security-projects-defenders-start-now/opengraph-image/og" alt="Portada" style="max-width:100%"/></p>
+<p>Segunda entrega de la serie de Anthropic para defensores, firmada por su responsable de ciberseguridad, Michael Moore. Después de seis medidas rápidas, ahora propone siete proyectos de varios trimestres. Ninguno es nuevo; lo que ha cambiado es el poco margen que hay: en un caso real, un atacante pasó de un token robado a controlar toda una nube en unas tres horas. Cada proyecto trae un primer paso y una métrica, y la IA puede hacer buena parte del trabajo que antes los atascaba.</p>
+<h3>Los siete proyectos</h3>
+<ul><li><b>Observabilidad que puedan usar los agentes:</b> reunir en un mismo sitio los registros de VPN, routers, SaaS, sistemas de build y de los propios agentes, con formato común y campos documentados, y dar acceso de lectura al contexto (código, inventario, dueños de servicios). Primer paso: medir cuánto tardas en responder las 10 preguntas clave de la primera hora de un incidente.</li><li><b>Mapa de activos siempre al día:</b> qué es cada sistema, quién lo lleva, qué datos tiene y con qué se conecta, incluidos dispositivos de red y OT, mantenido por agentes y bien protegido.</li><li><b>Infraestructura resistente y flexible:</b> copias inmutables separadas del dominio de producción, autenticar cada petición entre servicios, bloquear la salida a internet por defecto y poder reconstruir un servicio crítico desde cero.</li><li><b>Parchear más rápido:</b> recomiendan corregir lo crítico expuesto a internet en 24 horas. Para ello: dueño para cada activo, priorizar por explotación real, cambios preaprobados, tests y marcha atrás rápida, y verificar el arreglo en el sistema en marcha.</li><li><b>Revisión de seguridad con IA en cada cambio:</b> obligatoria en todas las pull requests (también las que escriben agentes), con un modelo de amenazas en cada repositorio que se actualiza junto al código.</li><li><b>Prepararse para incidentes rápidos y simultáneos:</b> decidir de antemano qué contención puede ser automática, tener canales de emergencia y practicar con simulacros de varios incidentes a la vez.</li><li><b>Migración a criptografía poscuántica:</b> nombrar un responsable e inventariar dónde se usa criptografía. Anthropic adelanta su propia migración a la primera mitad de 2027.</li></ul>
+<figure><img src="https://assets.claude.com/d584c1f54d5e73898d7934ad7ac60cd8cc4d490d.png" alt="A 5 de diciembre, los modelos de Claude habían encontrado 60.727 posibles vulnerabilidades en software libre; 5.279 se comunicaron a los mantenedores y 1.424 ya están parcheadas." style="max-width:100%"/><figcaption>A 5 de diciembre, los modelos de Claude habían encontrado 60.727 posibles vulnerabilidades en software libre; 5.279 se comunicaron a los mantenedores y 1.424 ya están parcheadas.</figcaption></figure>
+<p>El dato que justifica la prisa: según Verizon, las organizaciones solo arreglaron del todo el 26% de las vulnerabilidades explotadas conocidas en 2025, y la mediana para resolverlas subió de 32 a 43 días.</p>
+<figure><img src="https://assets.claude.com/247c4574829e2a236980f8b5e585a5e326069ef1.png" alt="El ciclo del defensor: con un modelo de amenazas y un entorno aislado, se repite descubrir, verificar, priorizar y parchear." style="max-width:100%"/><figcaption>El ciclo del defensor: con un modelo de amenazas y un entorno aislado, se repite descubrir, verificar, priorizar y parchear.</figcaption></figure>
+<p><a href="https://claude.com/resources/articles/seven-security-projects-defenders-start-now">Leer el artículo completo en claude.com (en inglés)</a></p>]]></description>
 </item>
 
 <item>
-<title>[Claude] Salesforce: las salvaguardas de la IA tienen que estar en la arquitectura</title>
+<title>[Claude] Salesforce: la seguridad de la IA tiene que estar en la arquitectura</title>
 <link>https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture</link>
 <guid isPermaLink="false">claude-salesforce-meir-amiel-on-why-safeguards-belong-in-architecture</guid>
 <pubDate>Fri, 18 Dec 2026 18:17:04 +0100</pubDate>
 <category>Claude</category>
-<description>Entrevista a Meir Amiel, responsable de confianza e infraestructura de Salesforce. Defiende que la seguridad, la privacidad y los controles deben diseñarse en el sistema desde el principio, no añadirse después como normas, y explica su trabajo con Anthropic en Enterprise Frontier Safeguards.</description>
+<description><![CDATA[<p><img src="https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture/opengraph-image/og" alt="Portada" style="max-width:100%"/></p>
+<p>Entrevista a Meir Amiel, presidente y responsable de confianza e infraestructura de Salesforce. Su empresa ha trabajado con Anthropic en Enterprise Frontier Safeguards, el sistema para usar los modelos más potentes en empresas sin renunciar a la privacidad.</p>
+<figure><video src="https://assets.claude.com/5e0b25a525aa3e3bf9d95ed8067208e07ad276f0.mp4" controls playsinline preload="metadata" style="max-width:100%"></video><figcaption>Vídeo de la entrevista (en inglés).</figcaption></figure>
+<h3>Ideas principales</h3>
+<ul><li>Cuanto más capaces son los modelos, más exigente tiene que ser el sistema que los rodea: la seguridad, la privacidad y los controles deben estar en el diseño desde el principio, no añadirse como normas después.</li><li>Salesforce quería protección frente a los riesgos más serios de estos modelos sin perjudicar a sus clientes en privacidad, obligaciones legales y capacidad de auditar sus propios controles.</li><li>Pone como ejemplo la revisión automática: solo la hacen máquinas, el contenido se analiza en memoria y no se guarda, y lo único que sale son avisos concretos, nunca los datos del cliente.</li><li>Su argumento para darse prisa: las empresas van a usar IA de todas formas, y si no se les da un camino seguro, buscarán el suyo con más riesgo.</li><li>Consejo a otros responsables de seguridad: no quedarse en las políticas y preguntar por la arquitectura. Quién tiene las claves, dónde están los datos de verdad, si alguien puede entrar en un sistema sin que lo sepas y qué pasa si el propio software falla.</li></ul>
+<p>Nota del artículo: Salesforce Ventures es inversor de Anthropic.</p>
+<p><a href="https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture">Leer el artículo completo en claude.com (en inglés)</a></p>]]></description>
 </item>
 
 <item>
-<title>[Claude] Morgan Stanley usa Claude para cuadrar registros financieros</title>
+<title>[Claude] Morgan Stanley usa agentes de Claude en finanzas y administración de fondos</title>
 <link>https://claude.com/resources/articles/morgan-stanley-works-with-claude</link>
 <guid isPermaLink="false">claude-morgan-stanley-works-with-claude</guid>
 <pubDate>Fri, 18 Dec 2026 16:00:08 +0100</pubDate>
 <category>Claude</category>
-<description>Morgan Stanley ha creado con Anthropic un agente que ayuda a investigar descuadres entre sistemas contables; en su primer mes revisó 18.000 casos y ahora propone acciones que valida el equipo. Su división de administración de fondos, con más de 350 clientes y casi un billón de dólares en activos, está extendiendo agentes con Claude a conciliaciones, informes y fiscalidad.</description>
+<description><![CDATA[<p><img src="https://claude.com/resources/articles/morgan-stanley-works-with-claude/opengraph-image/og" alt="Portada" style="max-width:100%"/></p>
+<p>Morgan Stanley ha desarrollado con Anthropic agentes que rastrean información entre sistemas e investigan excepciones, para que sus especialistas dediquen más tiempo a análisis y decisiones.</p>
+<h3>Descuadres en el cierre contable</h3>
+<ul><li>Cada mes, los controllers tienen que averiguar por qué no coinciden algunos registros entre sistemas (los llamados <i>breaks</i>).</li><li>En menos de cinco meses crearon un agente con Sonnet 4.6 que ya está en producción: investiga los descuadres y propone acciones que revisa el equipo.</li><li>En su primer mes procesó 18.000 descuadres. Ahora quieren pasarlo a Opus 5.5 y llevar más conocimiento de los controllers a otros agentes.</li></ul>
+<h3>Administración de fondos</h3>
+<ul><li>Morgan Stanley Fund Services lleva la gestión interna de más de 350 hedge funds, con casi un billón de dólares en activos administrados.</li><li>Está integrando agentes con Opus 5.5 en conciliaciones diarias, cálculo mensual del valor liquidativo, atención a inversores, informes y fiscalidad.</li><li>La idea: que cada cliente nuevo o cada capa de complejidad no suponga más trabajo manual. Su CEO habla de transformar todo el negocio con agentes, no solo automatizar tareas sueltas.</li></ul>
+<p>En ambos casos, las personas siguen siendo responsables de la supervisión, los controles y los resultados.</p>
+<p><a href="https://claude.com/resources/articles/morgan-stanley-works-with-claude">Leer el artículo completo en claude.com (en inglés)</a></p>]]></description>
 </item>
 
 <item>
-<title>[Claude] Retención cero de datos con Enterprise Frontier Safeguards</title>
+<title>[Claude] Retención cero de datos para clientes de productos hechos con Claude</title>
 <link>https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards</link>
 <guid isPermaLink="false">claude-offer-zero-data-retention-with-enterprise-frontier-safeguards</guid>
 <pubDate>Thu, 17 Dec 2026 19:59:39 +0100</pubDate>
 <category>Claude</category>
-<description>Sale en beta pública una opción para que las empresas que construyen sobre Claude ofrezcan a sus clientes los modelos más potentes sin que Anthropic guarde sus datos. La vigilancia de usos indebidos se hace de forma automática sobre infraestructura del propio cliente, y los riesgos que detecta se le notifican para que los revise.</description>
+<description><![CDATA[<p><img src="https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards/opengraph-image/og" alt="Portada" style="max-width:100%"/></p>
+<p>Las empresas que construyen productos sobre Claude ya pueden ofrecer a sus clientes elegibles retención cero de datos (ZDR) con Enterprise Frontier Safeguards (EFS), en beta pública. Así sus clientes pueden usar los modelos más potentes, como Fable 5.2, sin que nadie guarde sus datos. Antes esto solo cubría el uso interno de cada empresa. Lo han desarrollado con más de 100 clientes, entre ellos una cuarta parte del Fortune 100, y lo probaron Blitzy, Grok Build y Harvey.</p>
+<h3>Por qué hace falta</h3>
+<p>Los clasificadores que revisan cada petición por separado no detectan ataques sofisticados repartidos en muchas consultas que parecen inocentes una a una. EFS añade una vigilancia automática que busca patrones a lo largo de muchas peticiones, pero sin que Anthropic guarde nada: analiza datos almacenados en la infraestructura del cliente o de la empresa.</p>
+<figure><img src="https://assets.claude.com/c818e81a98fa6aa6e9405557321b81b18106fe7a.png" alt="Comparación entre la retención cero clásica y la de EFS: solo EFS añade la vigilancia automática de seguridad." style="max-width:100%"/><figcaption>Comparación entre la retención cero clásica y la de EFS: solo EFS añade la vigilancia automática de seguridad.</figcaption></figure>
+<h3>Qué garantiza</h3>
+<ul><li>Ni Anthropic ni el proveedor de nube guardan los datos de los clientes; el dueño del almacenamiento controla el acceso, los registros y las claves de cifrado.</li><li>Ninguna persona de Anthropic ni del proveedor de nube revisa entradas ni salidas.</li><li>Los datos nunca se usan para entrenar modelos ni clasificadores.</li></ul>
+<h3>Cómo se monta</h3>
+<ul><li>Dos opciones: que el cliente gestione el almacenamiento y revise los avisos (más control para él), o que lo haga la empresa en su nombre (menos configuración). Se usa Amazon S3 o Google Cloud Storage en la cuenta del dueño.</li><li>Cada cliente lleva un identificador (User Profile) en sus peticiones, para poder actuar solo sobre él si hay un mal uso y no sobre toda la empresa.</li><li>Cuando se detecta un riesgo se crea un aviso (Safety Case) para que lo revise el dueño del almacenamiento.</li></ul>
+<figure><img src="https://assets.claude.com/f73b52d015e6602e04eaf6bf2eb4093c0f68db2a.png" alt="Arquitectura de EFS ZDR para productos construidos sobre Claude." style="max-width:100%"/><figcaption>Arquitectura de EFS ZDR para productos construidos sobre Claude.</figcaption></figure>
+<p>Disponible en Claude Platform, Claude Platform en AWS, Amazon Bedrock y Google Cloud; Microsoft Foundry llegará pronto.</p>
+<p><a href="https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards">Leer el artículo completo en claude.com (en inglés)</a></p>]]></description>
 </item>
 
 <item>
-<title>[Claude] Cómo evaluar un modelo nuevo: cuatro consejos de seis equipos</title>
+<title>[Claude] Cómo evaluar un modelo nuevo: cuatro prácticas de seis empresas</title>
 <link>https://claude.com/resources/articles/how-teams-evaluate-new-models</link>
 <guid isPermaLink="false">claude-how-teams-evaluate-new-models</guid>
 <pubDate>Thu, 17 Dec 2026 19:38:58 +0100</pubDate>
 <category>Claude</category>
-<description>Recomienda montar las evaluaciones con trabajo real, corregidas por expertos del área, y repetirlas con cada nivel de esfuerzo cuando sale un modelo. También aconseja medir más que acierto o fallo (velocidad, coste, consistencia) y renovar las pruebas cuando todos los modelos ya las superan.</description>
+<description><![CDATA[<p><img src="https://claude.com/resources/articles/how-teams-evaluate-new-models/opengraph-image/og" alt="Portada" style="max-width:100%"/></p>
+<p>Los benchmarks públicos ya no bastan para distinguir modelos: muchos están casi saturados (en un subconjunto de SWE-bench Pro, Opus 5.5 resuelve el 89,9% y Fable 5.2 el 93%). El artículo recoge cómo evalúan los modelos seis equipos: Optiver, Rogo, Deloitte, Walleye Capital, Factory y Box.</p>
+<h3>1. Evaluar con trabajo real</h3>
+<ul><li><b>Rogo</b> (IA para banca de inversión) creó 928 tareas de análisis financiero escritas por profesionales, con más de 15.000 criterios de corrección que valoran el razonamiento, no solo la cifra final.</li><li><b>Walleye Capital</b> (hedge fund) prueba los modelos sobre su propio código y datos de mercado reales, para saber en qué partes puede fiarse y dónde necesita más supervisión.</li></ul>
+<h3>2. Repetir con cada nivel de esfuerzo</h3>
+<ul><li><b>Optiver</b>: en su examen para becarios de trading, Opus 5.5 en esfuerzo medio sacó 75,7% frente al 75% de Opus 5 en extra alto, usando un 53% menos de tokens.</li><li><b>Deloitte</b>: en revisión de código, Opus 5.5 en su nivel más bajo encontró el 72% de los bugs conocidos, frente al 56% de Opus 5 en alto. Además cuenta el tiempo que la gente pasa corrigiendo, porque una respuesta barata que hay que rehacer sale cara.</li><li><b>Factory</b>: Opus 5.5 en medio igualó a Opus 5 en alto con un 20-25% menos de tokens, y es el primer modelo que usarán por defecto en medio.</li></ul>
+<h3>3. Medir más que aprobado o suspenso</h3>
+<ul><li><b>Box</b> mide coste, tiempo y, sobre todo, consistencia al repetir la misma tarea, porque sus clientes la lanzan sobre miles de contratos. Opus 5.5 logró la misma calidad con un tercio de los tokens.</li><li><b>Deloitte</b> cuenta a la vez los fallos y las falsas alarmas, para no premiar a un modelo que avisa de todo ni a uno que apenas dice nada.</li></ul>
+<h3>4. Revisar la propia evaluación</h3>
+<p>En Optiver, Opus 5.5 fue el primer modelo en detectar que convertir marcas de tiempo en nanosegundos a números decimales normales las redondea y crea un patrón falso; repitió el cálculo con precisión completa. Como casi todo lo demás ya lo aprueban, preparan una prueba más difícil. Rogo hace lo mismo: retira las tareas que ya pasan todos los modelos.</p>
+<p><a href="https://claude.com/resources/articles/how-teams-evaluate-new-models">Leer el artículo completo en claude.com (en inglés)</a></p>]]></description>
 </item>
 
 <item>
-<title>[Claude] Cómo usa T-Mobile a Claude en sus equipos de software</title>
+<title>[Claude] Cómo usa T-Mobile a Claude para crear software más rápido</title>
 <link>https://claude.com/resources/articles/how-t-mobile-uses-claude</link>
 <guid isPermaLink="false">claude-how-t-mobile-uses-claude</guid>
 <pubDate>Thu, 17 Dec 2026 19:07:37 +0100</pubDate>
 <category>Claude</category>
-<description>T-Mobile usa Claude para pasar de requisitos a código y tests, y dice que ha duplicado la velocidad de nuevas funciones en su app T-Life y su ritmo de lanzamientos. Su sistema interno MIRA, también con Claude, investiga incidencias de clientes y ha reducido a menos de la mitad el tiempo para encontrar la causa de fallos sencillos.</description>
+<description><![CDATA[<p><img src="https://claude.com/resources/articles/how-t-mobile-uses-claude/opengraph-image/og" alt="Portada" style="max-width:100%"/></p>
+<p>T-Mobile, con más de 140 millones de clientes, ha extendido Claude a sus equipos de ingeniería para diseñar, programar, probar y mejorar sus productos, mientras moderniza su tecnología y trae más desarrollo a la propia empresa.</p>
+<h3>T-Mix en pocos meses</h3>
+<p>T-Mix, lanzado en todo EE. UU. el 5 de noviembre, permite personalizar la tarifa y elegir ventajas. Detrás hay miles de sistemas conectados (pedidos, socios, activación de líneas…). Los equipos le piden primero a Claude un mapa de cómo funciona cada sistema y de qué depende antes de tocar código, casi siempre desde Claude Code. En un caso mapearon uno de sus sistemas más complejos en un fin de semana.</p>
+<h3>NexCode: de requisitos a código</h3>
+<ul><li>Su plataforma interna usa Claude para pasar de requisitos y diseños a código con sus estándares y tests, y lo revisa mientras se escribe.</li><li>Resultados: el doble de velocidad en nuevas funciones de la app T-Life, el 70% de los problemas críticos detectados en la primera revisión, pantallas y analítica 3 veces más rápido (de tres días a uno) y el doble de lanzamientos de la app.</li></ul>
+<h3>MIRA: encontrar fallos</h3>
+<p>Sus agentes buscan la causa de los problemas de clientes en sistemas y código, y proponen un arreglo que un ingeniero revisa antes de publicarse. En fallos sencillos de API han reducido a menos de la mitad el tiempo para encontrar la causa; lo que antes costaba horas o días ahora lleva minutos.</p>
+<p>Los ingenieros siguen revisando y aprobando todo lo que va a producción, y la empresa pasó revisiones de seguridad y gobierno antes de ampliar el uso.</p>
+<p><a href="https://claude.com/resources/articles/how-t-mobile-uses-claude">Leer el artículo completo en claude.com (en inglés)</a></p>]]></description>
 </item>
 
 <item>
-<title>[Claude] Desarrollo de software con IA desde la base: por dónde empezar</title>
+<title>[Claude] Desarrollo de software con IA de principio a fin: por dónde empezar</title>
 <link>https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start</link>
 <guid isPermaLink="false">claude-the-path-to-an-ai-native-sdlc-where-and-how-to-start</guid>
 <pubDate>Thu, 17 Dec 2026 18:57:25 +0100</pubDate>
 <category>Claude</category>
-<description>Guía para organizar el ciclo de desarrollo alrededor de Claude Code: comprobar primero lo básico, fijar objetivos medibles de velocidad y calidad y clasificar los cambios según su riesgo. Después, atacar el cuello de botella más lento (a menudo la revisión antes de desplegar) con un solo equipo y en modo de prueba, y pasar al siguiente.</description>
+<description><![CDATA[<p><img src="https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start/opengraph-image/og" alt="Portada" style="max-width:100%"/></p>
+<p>Continuación de la guía más leída de claude.com, que describe cómo sería un ciclo de desarrollo de software en el que cada fase (planificar, diseñar, programar, probar, desplegar, mantener) está apoyada por IA. Esta vez responde a la pregunta que más reciben: cómo empezar.</p>
+<figure><img src="https://assets.claude.com/e06aa338c47e34675821feb136bfa08c9494c038.gif" alt="Acelerar una sola fase no basta: el código se escribe en minutos, pero luego espera días en revisión y despliegue." style="max-width:100%"/><figcaption>Acelerar una sola fase no basta: el código se escribe en minutos, pero luego espera días en revisión y despliegue.</figcaption></figure>
+<h3>Antes de empezar</h3>
+<ul><li>Al menos un equipo usa Claude Code cada semana en trabajo real (Stripe lo desplegó a 1.370 ingenieros sin configuración).</li><li>Los agentes pueden leer el código y los tickets, y la actividad de Claude Code se envía a un sistema de monitorización que ya uséis.</li><li>Hay límites claros sobre lo que pueden tocar los agentes: en Anthropic, el sandbox redujo un 84% las peticiones de permiso.</li><li>Los tests se lanzan con un solo comando, y hay un responsable del proyecto con un directivo que lo respalda.</li></ul>
+<h3>Paso 1: acordar objetivos</h3>
+<ul><li>Un número de velocidad y otro de calidad. Ejemplo: bajar de 20 a 15 días de ticket a despliegue sin más cambios revertidos.</li><li>Clasificar los cambios por riesgo en tres niveles (exploración, rutina, crítico) para revisar a fondo solo lo arriesgado. En Claude Code, los PRs fusionados se duplicaron entre junio y septiembre mientras las reversiones bajaron más de un 40%.</li><li>Crear un pequeño conjunto de pruebas con incidentes y bugs pasados, y nombrar responsables de cada área, seguridad incluida.</li></ul>
+<figure><img src="https://assets.claude.com/e1f48a39ea7300e27e9cc7cde17a246f550807f7.png" alt="Tres niveles de riesgo para el código de un equipo, de menor a mayor." style="max-width:100%"/><figcaption>Tres niveles de riesgo para el código de un equipo, de menor a mayor.</figcaption></figure>
+<h3>Paso 2: encontrar el cuello de botella</h3>
+<p>Medir los últimos uno a tres meses de cada fase y elegir la que más espera acumula, con un responsable que tenga tiempo. En el ejemplo del artículo, de 20 días de un cambio, 15 eran espera.</p>
+<figure><img src="https://assets.claude.com/6e87fe684a0d638014ae2a7f9205b4af408c9d37.png" alt="¿Qué fase arreglar primero? La que acumula más tiempo de espera." style="max-width:100%"/><figcaption>¿Qué fase arreglar primero? La que acumula más tiempo de espera.</figcaption></figure>
+<h3>Paso 3: arreglarlo con un equipo</h3>
+<ul><li>Probarlo en un cambio real con un grupo de 4 a 6 personas, por ejemplo en un taller presencial, con todo preparado de antemano.</li><li>Primero hacer cada paso a mano y luego automatizar lo que funciona. Los agentes nuevos empiezan en modo sombra: opinan pero no actúan, y se comparan con lo que decide el equipo.</li><li>Si se alcanza el objetivo de velocidad sin más reversiones, extenderlo a otros equipos con un estándar común.</li></ul>
+<p>Advierten de que al resolver un cuello de botella aparece otro; según su experiencia, el más duro suele ser el de tests e integración continua.</p>
+<p><a href="https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start">Leer el artículo completo en claude.com (en inglés)</a></p>]]></description>
 </item>
 
 <item>
-<title>[Claude] Habla en vez de escribir: dictado y traducción en más apps e idiomas</title>
+<title>[Claude] Habla en vez de escribir: dictado, redacción y traducción por voz</title>
 <link>https://claude.com/resources/articles/talk-instead-of-type</link>
 <guid isPermaLink="false">claude-talk-instead-of-type</guid>
 <pubDate>Thu, 17 Dec 2026 18:56:52 +0100</pubDate>
 <category>Claude</category>
-<description>La app de escritorio estrena en beta quick write, para dictar o hacer que Claude redacte y edite texto en casi cualquier programa de Mac, Windows o Linux, y llega la traducción en directo de conversaciones en iPhone y Android. El dictado pasa de 23 a 60 idiomas y el modo de voz de 15 a 50; quick write está en Free, Pro, Max y Ultra, pero aún no en Team ni Enterprise.</description>
+<description><![CDATA[<p><img src="https://claude.com/resources/articles/talk-instead-of-type/opengraph-image/og" alt="Portada" style="max-width:100%"/></p>
+<p>Anthropic lanza varias funciones de voz: quick write en la app de escritorio, traducción en directo en el móvil, más idiomas y la posibilidad de encargar tareas en el modo de voz.</p>
+<figure><img src="https://assets.claude.com/e5cf3765a7265a7d23dfe873635afcb1fa37ce21.gif" alt="Quick write: Claude redacta una respuesta de correo y luego se dicta un mensaje en otra app." style="max-width:100%"/><figcaption>Quick write: Claude redacta una respuesta de correo y luego se dicta un mensaje en otra app.</figcaption></figure>
+<h3>Quick write (beta)</h3>
+<ul><li>Funciona en casi cualquier app de Mac, Windows o Linux: haces clic donde quieres escribir, mantienes un atajo de teclado y hablas. El texto aparece ahí mismo y Claude lo limpia ("a las 3, no, mejor a las 4" se queda en "a las 4").</li><li>Con un segundo atajo le pides que redacte una respuesta, o seleccionas texto para que lo acorte o lo haga más amable.</li><li>Privacidad: solo escucha mientras pulsas el atajo y no hace capturas de pantalla. Para leer texto de la ventana te pide permiso. El audio no se guarda (el texto sí) y no se usa para entrenar, salvo revisión de seguridad.</li><li>Disponible en Free, Pro, Max y Ultra; todavía no en Team ni Enterprise. No funciona en terminales ni en campos de contraseña.</li></ul>
+<h3>Más idiomas y traducción en directo</h3>
+<ul><li>En todos los planes, el dictado pasa de 23 a 60 idiomas y el modo de voz de 15 a 50 (los que no son inglés, en beta).</li><li>La traducción en directo deja compartir un móvil con alguien que habla otro idioma, y Claude traduce en voz alta para los dos. En iPhone y Android, para Pro, Max y Ultra. Recomiendan avisar a la otra persona y comprobar lo importante.</li></ul>
+<figure><img src="https://assets.claude.com/e7322b92dc297a104c4812f4f24c6c367c4ccbf2.png" alt="Traducción en directo: arriba la conversación en francés y abajo en inglés." style="max-width:100%"/><figcaption>Traducción en directo: arriba la conversación en francés y abajo en inglés.</figcaption></figure>
+<h3>Encargar tareas por voz</h3>
+<p>El modo de voz ya no es solo para conversar: puedes pedirle una presentación, un documento o actualizar una hoja de cálculo y seguir hablando mientras trabaja. Por ejemplo, que busque tus notas de las últimas llamadas con un cliente y te prepare diapositivas. En Pro, Max, Ultra y Team.</p>
+<figure><img src="https://assets.claude.com/9b4f55aa936f44df2fae7c063e1fb591be6302ab.png" alt="Una petición por voz para buscar notas de llamadas y crear diapositivas." style="max-width:100%"/><figcaption>Una petición por voz para buscar notas de llamadas y crear diapositivas.</figcaption></figure>
+<p><a href="https://claude.com/resources/articles/talk-instead-of-type">Leer el artículo completo en claude.com (en inglés)</a></p>]]></description>
 </item>
 
 <item>
@@ -95,25 +178,54 @@
 <guid isPermaLink="false">claude-how-the-claude-code-team-uses-artifacts</guid>
 <pubDate>Wed, 16 Dec 2026 18:28:45 +0100</pubDate>
 <category>Claude</category>
-<description>El equipo distingue entre artefactos de usar y tirar, como una página para probar una idea o preparar una revisión, y otros que se mantienen vivos, como un panel con datos en directo o una cola de tareas que se actualiza sola. Cuenta también cómo guardan como skill un formato que funciona para reutilizarlo.</description>
+<description><![CDATA[<p><img src="https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts/opengraph-image/og" alt="Portada" style="max-width:100%"/></p>
+<p>El equipo de Claude Code explica cómo decide qué artefactos mantener y cuáles tirar. Antes de pedir uno se pregunta cuánto tiempo va a seguir siendo útil: los <b>efímeros</b> sirven para algo puntual y se olvidan; los <b>vivos</b> se consultan a menudo, necesitan un responsable y se mantienen al día, muchas veces con tareas programadas.</p>
+<figure><img src="https://assets.claude.com/e2fcc9186bdc2f2b2212997db50350b89891e7d3.png" alt="Un seguimiento de proyecto con objetivos, hitos, responsables y reglas: el ejemplo de artefacto vivo." style="max-width:100%"/><figcaption>Un seguimiento de proyecto con objetivos, hitos, responsables y reglas: el ejemplo de artefacto vivo.</figcaption></figure>
+<h3>Ejemplos de artefactos efímeros</h3>
+<ul><li>Una línea de tiempo para comprobar una hipótesis sobre en qué se va el tiempo de los lanzamientos (resultó ser falsa).</li><li>Un cajón de sastre para recoger los comentarios de usuarios en un evento, ordenados por temas al final de la noche; o la pizarra de una reunión con Claude Meetings.</li><li>Resúmenes para quien revisa un lote de cambios sin contexto, que se tiran al fusionarlos.</li><li>"Midputs", trabajo a medias entre la idea y el resultado: prototipos, o una página con todas las decisiones de diseño y la recomendación de Claude para cada una.</li></ul>
+<figure><img src="https://assets.claude.com/7db1f577a6345349ad038086c92e769f23858891.png" alt="Página de decisiones de diseño con la recomendación de Claude en cada una; luego se guardó como skill." style="max-width:100%"/><figcaption>Página de decisiones de diseño con la recomendación de Claude en cada una; luego se guardó como skill.</figcaption></figure>
+<h3>Ejemplos de artefactos vivos</h3>
+<ul><li>El seguimiento de proyecto, que se actualiza con tareas automáticas en Claude Tag y guarda historial de cambios.</li><li>Un panel de métricas de cada lanzamiento que toma datos en directo a través de conectores.</li><li>Una cola personal de revisiones con el antes y el después de cada cambio, mantenida al día con tareas programadas.</li></ul>
+<figure><img src="https://assets.claude.com/55ab6a2765a9e474685bcdbf444ab83bc56f6436.png" alt="Un panel que toma datos en directo de los conectores." style="max-width:100%"/><figcaption>Un panel que toma datos en directo de los conectores.</figcaption></figure>
+<h3>Cómo mantener uno vivo</h3>
+<p>Cada actualización publica una versión nueva en el mismo enlace. El artefacto puede consultar conectores cada vez que alguien lo abre, guardar datos entre visitas (hasta 100 MB por defecto) o actualizarse con una tarea programada en la nube. Y antes de tirar un efímero, conviene guardar el prompt o el formato que funcionó, por ejemplo como skill.</p>
+<p><a href="https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts">Leer el artículo completo en claude.com (en inglés)</a></p>]]></description>
 </item>
 
 <item>
-<title>[Claude] Claude para Outlook ya disponible y mejoras en Microsoft 365</title>
+<title>[Claude] Claude para Outlook ya está disponible, y mejoras en Word y PowerPoint</title>
 <link>https://claude.com/resources/articles/claude-for-microsoft-365-enterprise</link>
 <guid isPermaLink="false">claude-claude-for-microsoft-365-enterprise</guid>
 <pubDate>Wed, 16 Dec 2026 18:09:17 +0100</pubDate>
 <category>Claude</category>
-<description>Claude para Outlook sale en todos los planes de pago, junto a los complementos de Excel, PowerPoint y Word: resume el correo pendiente y redacta respuestas que imitan tu estilo. Word muestra una lista unificada de cambios y PowerPoint respeta mejor las plantillas; las empresas reciben más controles de seguridad.</description>
+<description><![CDATA[<p><img src="https://claude.com/resources/articles/claude-for-microsoft-365-enterprise/opengraph-image/og" alt="Portada" style="max-width:100%"/></p>
+<p>Claude para Outlook sale de beta y llega a todos los planes de pago, junto a los complementos que ya había para Excel, PowerPoint y Word.</p>
+<h3>Novedades</h3>
+<ul><li><b>Outlook:</b> te pone al día del correo sin leer y redacta respuestas. Si un borrador no suena a ti (demasiado formal, demasiado largo), se lo dices y lo recuerda para las siguientes. También gestiona reuniones periódicas.</li><li><b>Word:</b> los cambios que propone Claude aparecen en una sola lista para aceptarlos o rechazarlos, con un panel lateral junto al chat. Pensado sobre todo para equipos legales que revisan contratos.</li><li><b>PowerPoint:</b> respeta mejor las plantillas de la empresa, elige gráficos más adecuados y puede trabajar en varias diapositivas a la vez, usando la primera como guía de estilo.</li></ul>
+<figure><img src="https://assets.claude.com/5e911ef188dcd5372ad34a3fab6a625252e2e868.png" alt="En Word, todos los cambios propuestos aparecen en una lista, junto al chat." style="max-width:100%"/><figcaption>En Word, todos los cambios propuestos aparecen en una lista, junto al chat.</figcaption></figure>
+<figure><img src="https://assets.claude.com/64fc467f059229331bce9025e993c389d5c23b60.png" alt="Claude trabajando en una presentación de PowerPoint." style="max-width:100%"/><figcaption>Claude trabajando en una presentación de PowerPoint.</figcaption></figure>
+<p>Bain y PwC cuentan que han notado la mejora en PowerPoint: diapositivas más cerca de estar listas para el cliente, siempre con revisión humana.</p>
+<h3>Para empresas</h3>
+<p>En el plan Enterprise, el equipo de seguridad puede revisar las sesiones con la Compliance API, enviar la actividad a su propio sistema OpenTelemetry, cifrar con claves propias y bloquear documentos según etiquetas de Microsoft Purview. Los administradores instalan los complementos desde el centro de administración de Microsoft 365.</p>
+<p><a href="https://claude.com/resources/articles/claude-for-microsoft-365-enterprise">Leer el artículo completo en claude.com (en inglés)</a></p>]]></description>
 </item>
 
 <item>
-<title>[Claude] Iniciar sesión en plugins con tu cuenta de Claude</title>
+<title>[Claude] Entra en plugins con tu cuenta de Claude</title>
 <link>https://claude.com/resources/articles/connect-plugins-with-claude-account</link>
 <guid isPermaLink="false">claude-connect-plugins-with-claude-account</guid>
 <pubDate>Wed, 16 Dec 2026 17:44:43 +0100</pubDate>
 <category>Claude</category>
-<description>Ya se puede crear cuenta o entrar en algunos plugins usando la cuenta de Claude, en beta. Los desarrolladores pueden añadir este inicio de sesión a sus plugins y a sus propias webs; solo cubre el acceso, no el uso ni los créditos de Claude.</description>
+<description><![CDATA[<p><img src="https://claude.com/resources/articles/connect-plugins-with-claude-account/opengraph-image/og" alt="Portada" style="max-width:100%"/></p>
+<p>Ya se puede crear cuenta o iniciar sesión en algunos plugins usando la cuenta de Claude, en beta. Así, cuando Claude te sugiere un plugin en el chat y no tienes cuenta en ese servicio, no hace falta registrarse aparte.</p>
+<figure><img src="https://assets.claude.com/351e749e390db86636d0175755defecfe2260e55.gif" alt="Iniciar sesión en un plugin con la cuenta de Claude." style="max-width:100%"/><figcaption>Iniciar sesión en un plugin con la cuenta de Claude.</figcaption></figure>
+<h3>Para usuarios</h3>
+<p>Una contraseña menos que gestionar. Ya funciona con Airtable, Apollo, Clerk, Consensus, Descript, Evernote, Harvest, HyperFrames, Lucid, monday.com, Netlify, Runway, Sentry, Supabase, Supermetrics, Vercel, vidIQ, Webflow, Wix, WordPress.com, Zapier y Zoho; HubSpot y Plaud llegarán pronto.</p>
+<figure><img src="https://assets.claude.com/6ceee4355c1b4931cfa1f454cb6d7041ee9f2efc.png" alt="Plugins compatibles con el inicio de sesión de Claude." style="max-width:100%"/><figcaption>Plugins compatibles con el inicio de sesión de Claude.</figcaption></figure>
+<h3>Para desarrolladores</h3>
+<ul><li>Pueden añadir "entrar con Claude" desde el servidor MCP de su plugin, para perder menos usuarios en el registro y que los que ya tienen cuenta la conecten fácilmente.</li><li>También pueden ponerlo en la página de login de su propia app o web, y vincular la facturación de organizaciones que usen Claude Platform.</li><li>Convive con la conexión automática que permite a los administradores de Team y Enterprise activar plugins para toda la empresa.</li></ul>
+<p>Disponible en Free, Pro, Max, Ultra y Team. Solo sirve para crear cuenta e iniciar sesión: no incluye créditos ni uso del plan de Claude.</p>
+<p><a href="https://claude.com/resources/articles/connect-plugins-with-claude-account">Leer el artículo completo en claude.com (en inglés)</a></p>]]></description>
 </item>
 
 </channel>

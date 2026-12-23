@@ -5,6 +5,8 @@ Este archivo dice qué entra en cada feed. La tarea de cada mañana lo lee antes
 ## noticias.xml — Noticias
 
 - Blog oficial de Claude: los artículos de su RSS, https://claude.com/blog/rss.xml. Título traducido al español con prefijo "[Claude]". No se buscan noticias de IA en otras webs.
+- Formato de cada artículo: resumen completo en español (unas 200-400 palabras) que quite lo irrelevante (presentaciones, relleno, enlaces a otros posts, citas promocionales largas) pero deje lo importante: qué es, cómo funciona, datos y cifras, para quién está disponible y limitaciones. Organizado con subtítulos y listas cuando ayude.
+- Imágenes: la portada del post arriba y las imágenes y vídeos del artículo en su sitio (máximo 4), con un pie de foto en español. Sin logotipos ni iconos. Al final, enlace al artículo original.
 - HCP Arquitectos (estudio de arquitectura de Málaga, hcparquitectos.com): las noticias que publique el propio estudio. Fuente: su RSS en español, https://hcparquitectos.com/es/feed/. Título con prefijo "[HCP]". Como publican poco, sus noticias se quedan 30 días en vez de 7. Si un día no hay nada nuevo, no se añade nada.
 
 ## videos-claude.xml — Vídeos de Claude
@@ -19,7 +21,7 @@ Este archivo dice qué entra en cada feed. La tarea de cada mañana lo lee antes
 
 ## Reglas
 
-- Resúmenes en español, de 2-3 frases, escritos con palabras propias y con enlace a la fuente.
+- Resúmenes en español escritos con palabras propias y con enlace a la fuente (en noticias.xml, con el formato completo de arriba).
 - Mantener las noticias de los últimos 7 días; quitar las más antiguas (excepto las de HCP, que se quedan 30 días).
 - No repetir la misma noticia aunque la cuenten varios medios.
 - Marcar los rumores como rumores.
