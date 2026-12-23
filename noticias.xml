@@ -4,337 +4,117 @@
 <title>Noticias de Jorge</title>
 <link>https://github.com/Jorgesalazar41/mis-feeds</link>
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
-<description>Feed curado a mano: noticias de inteligencia artificial resumidas en español</description>
+<description>Artículos del blog oficial de Claude y noticias de HCP Arquitectos, resumidos en español</description>
 <language>es-es</language>
-<lastBuildDate>Wed, 16 Dec 2026 07:55:14 +0100</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 10:11:34 +0100</lastBuildDate>
 
 <item>
-<title>[IA] Altman y Brockman piden en Washington una nueva agencia federal que vigile la IA más potente</title>
-<link>https://www.ksat.com/business/2026/12/15/openais-leaders-are-pushing-for-a-new-federal-agency-to-regulate-ai-tech/</link>
-<guid isPermaLink="false">2026-12-15-openai-propone-agencia-federal-ia</guid>
-<pubDate>Tue, 15 Dec 2026 15:25:27 +0000</pubDate>
-<category>IA</category>
-<description>Los líderes de OpenAI defendieron ante el Gobierno de EE. UU. un organismo centrado en los sistemas de IA más avanzados, con capacidad para inspeccionar su desarrollo y detener a las empresas que no cumplan unas normas de seguridad. La propuesta llega tras conversaciones similares en la cumbre del G20, donde Trump rechazó cualquier régimen global que restrinja la IA. OpenAI asegura que seguirá colaborando con California y otros estados pase lo que pase en Washington.</description>
+<title>[Claude] Claude 3D Builds: de una idea a un objeto físico</title>
+<link>https://claude.com/resources/articles/claude-3d-builds</link>
+<guid isPermaLink="false">claude-claude-3d-builds</guid>
+<pubDate>Mon, 21 Dec 2026 20:34:45 +0100</pubDate>
+<category>Claude</category>
+<description>Anthropic lanza en beta un nuevo tipo de artefacto para diseñar objetos: describes lo que quieres, Claude genera el modelo 3D y lo vas ajustando en el chat. Puede simular movimiento y esfuerzos para ver dónde podría doblarse una pieza, da instrucciones de montaje con lista de piezas y exporta archivos para imprimir en 3D o plantillas si no tienes impresora. Disponible para Pro, Max y Ultra.</description>
 </item>
+
 <item>
-<title>[IA] Nvidia frena los envíos a China de varios chips de IA que cumplen las normas de exportación de EE. UU.</title>
-<link>https://www.marketscreener.com/news/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say-ce7850dedf8af026</link>
-<guid isPermaLink="false">2026-12-15-nvidia-frena-envios-chips-china</guid>
-<pubDate>Tue, 15 Dec 2026 05:08:58 +0000</pubDate>
-<category>IA</category>
-<description>Según fuentes citadas por Reuters, Nvidia ha comunicado a sus clientes chinos que suspende las entregas de modelos autorizados para ese mercado, como el L20, la RTX Pro 5000 y la RTX Pro 6000D, y ha cancelado los primeros envíos de la nueva RTX Pro 5500. Grandes tecnológicas chinas habían encargado más de tres millones de unidades de esta última, por más de 35.000 millones de dólares. Las fuentes no explican el motivo ni cuánto durará la pausa, y Nvidia no hizo comentarios.</description>
+<title>[Claude] Siete proyectos de seguridad que conviene empezar ya</title>
+<link>https://claude.com/resources/articles/seven-security-projects-defenders-start-now</link>
+<guid isPermaLink="false">claude-seven-security-projects-defenders-start-now</guid>
+<pubDate>Fri, 18 Dec 2026 19:08:46 +0100</pubDate>
+<category>Claude</category>
+<description>El responsable de ciberseguridad de Anthropic propone siete proyectos a largo plazo para defenderse de ataques apoyados en IA, que pueden pasar del acceso inicial al daño en horas. Entre ellos: un inventario de activos siempre al día, parchear más rápido, revisar con IA cada cambio y acelerar la migración a criptografía poscuántica. Cada proyecto trae un primer paso y una métrica para medir el avance.</description>
 </item>
+
 <item>
-<title>[IA] Oracle dispara un 80 % sus ingresos en la nube gracias a la IA, aunque su cartera de contratos baja</title>
-<link>https://siliconangle.com/2026/12/14/oracles-cloud-revenue-jumps-80-helping-it-to-another-solid-earnings-beat/</link>
-<guid isPermaLink="false">2026-12-14-oracle-resultados-nube-ia</guid>
-<pubDate>Mon, 14 Dec 2026 23:36:13 +0000</pubDate>
-<category>IA</category>
-<description>Oracle facturó 22.100 millones de dólares en su segundo trimestre fiscal, un 38 % más, y su negocio en la nube creció un 80 %, con la infraestructura disparada un 146 %; ambas cifras superaron las previsiones. En cambio, sus obligaciones de contratos pendientes bajaron de 664.000 a 638.000 millones, y el flujo de caja libre sigue muy en negativo por el gasto en centros de datos. La empresa prevé crecer entre un 36 % y un 40 % el próximo trimestre.</description>
+<title>[Claude] Salesforce: las salvaguardas de la IA tienen que estar en la arquitectura</title>
+<link>https://claude.com/resources/articles/salesforce-meir-amiel-on-why-safeguards-belong-in-architecture</link>
+<guid isPermaLink="false">claude-salesforce-meir-amiel-on-why-safeguards-belong-in-architecture</guid>
+<pubDate>Fri, 18 Dec 2026 18:17:04 +0100</pubDate>
+<category>Claude</category>
+<description>Entrevista a Meir Amiel, responsable de confianza e infraestructura de Salesforce. Defiende que la seguridad, la privacidad y los controles deben diseñarse en el sistema desde el principio, no añadirse después como normas, y explica su trabajo con Anthropic en Enterprise Frontier Safeguards.</description>
 </item>
+
 <item>
-<title>[IA] Cloudflare firma un contrato de más de 8.600 millones de dólares con un gran laboratorio de IA estadounidense</title>
-<link>https://www.sec.gov/Archives/edgar/data/0001477333/000147733326000063/net8k12142026exhibit991.htm</link>
-<guid isPermaLink="false">2026-12-14-cloudflare-acuerdo-8600-millones-ia</guid>
-<pubDate>Mon, 14 Dec 2026 22:34:21 +0000</pubDate>
-<category>IA</category>
-<description>Cloudflare ha comunicado un acuerdo a siete años con una empresa de IA de EE. UU. que no identifica: 7.900 millones son para capacidad de cálculo con CPU dedicada y el resto, más de 750 millones, para servicios en la nube. Es la primera vez que la compañía reserva hardware para un solo cliente, y tendrá que invertir unos 2.300 millones adicionales; la mitad aproximada de la capacidad debe estar lista a mediados de 2027. Sus acciones subieron tras el anuncio.</description>
+<title>[Claude] Morgan Stanley usa Claude para cuadrar registros financieros</title>
+<link>https://claude.com/resources/articles/morgan-stanley-works-with-claude</link>
+<guid isPermaLink="false">claude-morgan-stanley-works-with-claude</guid>
+<pubDate>Fri, 18 Dec 2026 16:00:08 +0100</pubDate>
+<category>Claude</category>
+<description>Morgan Stanley ha creado con Anthropic un agente que ayuda a investigar descuadres entre sistemas contables; en su primer mes revisó 18.000 casos y ahora propone acciones que valida el equipo. Su división de administración de fondos, con más de 350 clientes y casi un billón de dólares en activos, está extendiendo agentes con Claude a conciliaciones, informes y fiscalidad.</description>
 </item>
+
 <item>
-<title>[IA] Dos senadores preparan una ley para que el Departamento de Comercio pueda frenar el lanzamiento de modelos de IA</title>
-<link>https://reason.com/2026/12/14/senators-want-the-commerce-department-to-decide-which-ai-models-get-released</link>
-<guid isPermaLink="false">2026-12-14-senadores-banks-kim-comercio-bloquear-modelos</guid>
-<pubDate>Mon, 14 Dec 2026 22:12:24 +0000</pubDate>
-<category>IA</category>
-<description>Según adelantó Semafor, el republicano Jim Banks y el demócrata Andy Kim trabajan en un proyecto que permitiría al Departamento de Comercio examinar a los grandes desarrolladores de modelos cerrados y dictar órdenes temporales para detener un lanzamiento ante una amenaza grave para la seguridad nacional, con control judicial. Se parecería a un borrador que Anthropic presentó al Congreso en octubre. El texto aún no se ha publicado, y medios como Reason ya lo critican por favorecer a las empresas grandes.</description>
+<title>[Claude] Retención cero de datos con Enterprise Frontier Safeguards</title>
+<link>https://claude.com/resources/articles/offer-zero-data-retention-with-enterprise-frontier-safeguards</link>
+<guid isPermaLink="false">claude-offer-zero-data-retention-with-enterprise-frontier-safeguards</guid>
+<pubDate>Thu, 17 Dec 2026 19:59:39 +0100</pubDate>
+<category>Claude</category>
+<description>Sale en beta pública una opción para que las empresas que construyen sobre Claude ofrezcan a sus clientes los modelos más potentes sin que Anthropic guarde sus datos. La vigilancia de usos indebidos se hace de forma automática sobre infraestructura del propio cliente, y los riesgos que detecta se le notifican para que los revise.</description>
 </item>
+
 <item>
-<title>[IA] OpenAI lanza Skydive, que permite a ChatGPT manejar el Mac en tiempo real con la voz</title>
-<link>https://openai.com/index/meet-skydive/</link>
-<guid isPermaLink="false">2026-12-14-openai-skydive-mac</guid>
-<pubDate>Mon, 14 Dec 2026 19:33:08 +0000</pubDate>
-<category>IA</category>
-<description>Skydive es una nueva función de la app de ChatGPT para macOS que ve la pantalla y controla el ordenador siguiendo órdenes escritas o habladas. OpenAI asegura que es más de diez veces más rápida que su anterior uso del ordenador: en la prueba OSWorld 2.1 completa cada tarea en unos 2 minutos en lugar de 11, con una precisión parecida. Llega primero a los usuarios Pro fuera del Espacio Económico Europeo, el Reino Unido y Suiza, y a los de Business Premium en todo el mundo; Windows y Europa llegarán más adelante.</description>
+<title>[Claude] Cómo evaluar un modelo nuevo: cuatro consejos de seis equipos</title>
+<link>https://claude.com/resources/articles/how-teams-evaluate-new-models</link>
+<guid isPermaLink="false">claude-how-teams-evaluate-new-models</guid>
+<pubDate>Thu, 17 Dec 2026 19:38:58 +0100</pubDate>
+<category>Claude</category>
+<description>Recomienda montar las evaluaciones con trabajo real, corregidas por expertos del área, y repetirlas con cada nivel de esfuerzo cuando sale un modelo. También aconseja medir más que acierto o fallo (velocidad, coste, consistencia) y renovar las pruebas cuando todos los modelos ya las superan.</description>
 </item>
+
 <item>
-<title>[IA] El regulador británico obliga a Meta a mantener abiertos WhatsApp a los agentes de IA rivales mientras lo investiga</title>
-<link>https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp</link>
-<guid isPermaLink="false">2026-12-14-cma-meta-whatsapp-agentes-ia</guid>
-<pubDate>Mon, 14 Dec 2026 18:11:24 +0000</pubDate>
-<category>IA</category>
-<description>La autoridad de competencia del Reino Unido (CMA) ha impuesto medidas cautelares para que otros agentes de IA puedan seguir funcionando en WhatsApp con las mismas condiciones que antes de abrir su investigación el 9 de diciembre. Sospecha que Meta podría estar abusando de su posición para favorecer a su propio agente, Muse. Si no cumple, la multa puede llegar al 5 % de su facturación mundial.</description>
+<title>[Claude] Cómo usa T-Mobile a Claude en sus equipos de software</title>
+<link>https://claude.com/resources/articles/how-t-mobile-uses-claude</link>
+<guid isPermaLink="false">claude-how-t-mobile-uses-claude</guid>
+<pubDate>Thu, 17 Dec 2026 19:07:37 +0100</pubDate>
+<category>Claude</category>
+<description>T-Mobile usa Claude para pasar de requisitos a código y tests, y dice que ha duplicado la velocidad de nuevas funciones en su app T-Life y su ritmo de lanzamientos. Su sistema interno MIRA, también con Claude, investiga incidencias de clientes y ha reducido a menos de la mitad el tiempo para encontrar la causa de fallos sencillos.</description>
 </item>
+
 <item>
-<title>[IA] Google presenta un nuevo agente de Gemini que trabaja en segundo plano y estrena el modelo Gemini 4 Live</title>
-<link>https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/</link>
-<guid isPermaLink="false">2026-12-14-google-nuevo-agente-gemini</guid>
-<pubDate>Mon, 14 Dec 2026 17:00:00 +0000</pubDate>
-<category>IA</category>
-<description>La app de Gemini incorpora un agente proactivo que se adelanta a las necesidades del usuario dentro de una única conversación continua; llega primero a EE. UU., Canadá, Australia y Corea del Sur, y a más países a principios de 2027. Gemini Live gana funciones de agente gracias al nuevo modelo Gemini 4 Live, gratis y en más de 70 idiomas, aunque de momento no en el Reino Unido ni en el Espacio Económico Europeo.</description>
+<title>[Claude] Desarrollo de software con IA desde la base: por dónde empezar</title>
+<link>https://claude.com/resources/articles/the-path-to-an-ai-native-sdlc-where-and-how-to-start</link>
+<guid isPermaLink="false">claude-the-path-to-an-ai-native-sdlc-where-and-how-to-start</guid>
+<pubDate>Thu, 17 Dec 2026 18:57:25 +0100</pubDate>
+<category>Claude</category>
+<description>Guía para organizar el ciclo de desarrollo alrededor de Claude Code: comprobar primero lo básico, fijar objetivos medibles de velocidad y calidad y clasificar los cambios según su riesgo. Después, atacar el cuello de botella más lento (a menudo la revisión antes de desplegar) con un solo equipo y en modo de prueba, y pasar al siguiente.</description>
 </item>
+
 <item>
-<title>[IA] Deutsche Bank avisa de que el cuello de botella de la IA pasará de los chips a los centros de datos</title>
-<link>https://www.roic.ai/news/ai-chip-boom-could-face-a-massive-data-center-shortage-by-2030-12-14-2026</link>
-<guid isPermaLink="false">2026-12-14-deutsche-bank-escasez-centros-datos</guid>
-<pubDate>Mon, 14 Dec 2026 15:13:41 +0000</pubDate>
-<category>IA</category>
-<description>Una nota de Deutsche Bank, basada en estimaciones de BloombergNEF, calcula que a partir de 2029 la construcción de centros de datos en EE. UU. no podrá alojar todos los chips de IA que se están acumulando. En el escenario más extremo faltarían casi 20 GW de capacidad en 2030 y 40 GW en 2033, porque levantar un centro de datos lleva entre cinco y ocho años. Es una proyección con mucha incertidumbre, no una previsión central.</description>
+<title>[Claude] Habla en vez de escribir: dictado y traducción en más apps e idiomas</title>
+<link>https://claude.com/resources/articles/talk-instead-of-type</link>
+<guid isPermaLink="false">claude-talk-instead-of-type</guid>
+<pubDate>Thu, 17 Dec 2026 18:56:52 +0100</pubDate>
+<category>Claude</category>
+<description>La app de escritorio estrena en beta quick write, para dictar o hacer que Claude redacte y edite texto en casi cualquier programa de Mac, Windows o Linux, y llega la traducción en directo de conversaciones en iPhone y Android. El dictado pasa de 23 a 60 idiomas y el modo de voz de 15 a 50; quick write está en Free, Pro, Max y Ultra, pero aún no en Team ni Enterprise.</description>
 </item>
+
 <item>
-<title>[IA] DeepSeek actualiza su modelo abierto V4.1-Flash con control del ordenador y mejores tareas largas</title>
-<link>https://api-docs.deepseek.com/news/news261214/</link>
-<guid isPermaLink="false">2026-12-14-deepseek-v4-1-flash-1214</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<category>IA</category>
-<description>La nueva versión V4.1-Flash-1214 ya está en la web, la app y la API de DeepSeek sin cambios en la forma de llamarla, y sus pesos se pueden descargar en Hugging Face. La empresa destaca mejoras en tareas de agente de larga duración, llamadas a herramientas en paralelo y una función para manejar el ordenador. Reconoce que aún queda distancia con los mejores modelos cerrados.</description>
+<title>[Claude] Cómo usa el equipo de Claude Code los artefactos</title>
+<link>https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</link>
+<guid isPermaLink="false">claude-how-the-claude-code-team-uses-artifacts</guid>
+<pubDate>Wed, 16 Dec 2026 18:28:45 +0100</pubDate>
+<category>Claude</category>
+<description>El equipo distingue entre artefactos de usar y tirar, como una página para probar una idea o preparar una revisión, y otros que se mantienen vivos, como un panel con datos en directo o una cola de tareas que se actualiza sola. Cuenta también cómo guardan como skill un formato que funciona para reutilizarlo.</description>
 </item>
+
 <item>
-<title>[IA] Una nueva oleada de ataques con IA alcanza a la NASA, al Departamento de Energía y a unas 80 agencias de EE. UU.</title>
-<link>https://www.staradvertiser.com/2026/12/14/breaking-news/nasa-energy-patent-agencies-hit-by-new-ai-hacking-wave/</link>
-<guid isPermaLink="false">2026-12-14-oleada-ataques-ia-nasa-energia</guid>
-<pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
-<category>IA</category>
-<description>Reuters informa de que atacantes que usan IA aprovecharon un fallo recién revelado del servidor web IIS de Microsoft para entrar en organismos federales, estatales y locales, entre ellos la Oficina de Patentes. Las empresas de seguridad Hudson Rock y SOCRadar calculan que las víctimas potenciales superan las 300; en la NASA se robaron credenciales y buzones de correo. Aún no se conoce la gravedad real de las intrusiones.</description>
+<title>[Claude] Claude para Outlook ya disponible y mejoras en Microsoft 365</title>
+<link>https://claude.com/resources/articles/claude-for-microsoft-365-enterprise</link>
+<guid isPermaLink="false">claude-claude-for-microsoft-365-enterprise</guid>
+<pubDate>Wed, 16 Dec 2026 18:09:17 +0100</pubDate>
+<category>Claude</category>
+<description>Claude para Outlook sale en todos los planes de pago, junto a los complementos de Excel, PowerPoint y Word: resume el correo pendiente y redacta respuestas que imitan tu estilo. Word muestra una lista unificada de cambios y PowerPoint respeta mejor las plantillas; las empresas reciben más controles de seguridad.</description>
 </item>
+
 <item>
-<title>[IA] Rumor: Baidu habría entrenado un modelo ERNIE con miles de GPU B300 de Nvidia vetadas en China</title>
-<link>https://www.tomshardware.com/tech-industry/artificial-intelligence/deleted-github-bug-report-posts-suggest-baidu-trained-ai-models-on-6-144-banned-nvidia-b300-gpus-disguised-b30z-cluster-packs-3x-the-chips-deepseek-used-for-v3</link>
-<guid isPermaLink="false">2026-12-13-rumor-baidu-ernie-gpu-b300</guid>
-<pubDate>Sun, 13 Dec 2026 12:05:00 +0000</pubDate>
-<category>IA</category>
-<description>Unos informes de errores borrados de GitHub sugieren que Baidu usó un clúster de unas 6.144 GPU B300, cuya venta a China está prohibida, para entrenar ERNIE-5.5-Omni-Flash. Es una deducción a partir de esos registros y no está confirmada: ni Baidu ni Nvidia lo han reconocido. Si fuera cierto, avivaría el debate en EE. UU. sobre el contrabando de chips de IA.</description>
+<title>[Claude] Iniciar sesión en plugins con tu cuenta de Claude</title>
+<link>https://claude.com/resources/articles/connect-plugins-with-claude-account</link>
+<guid isPermaLink="false">claude-connect-plugins-with-claude-account</guid>
+<pubDate>Wed, 16 Dec 2026 17:44:43 +0100</pubDate>
+<category>Claude</category>
+<description>Ya se puede crear cuenta o entrar en algunos plugins usando la cuenta de Claude, en beta. Los desarrolladores pueden añadir este inicio de sesión a sus plugins y a sus propias webs; solo cubre el acceso, no el uso ni los créditos de Claude.</description>
 </item>
-<item>
-<title>[IA] OpenAI publica una supuesta prueba de la hipótesis de Riemann extendida y otra de la conjetura abc</title>
-<link>https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/</link>
-<guid isPermaLink="false">2026-12-13-openai-riemann-extendida-abc</guid>
-<pubDate>Sun, 13 Dec 2026 11:22:00 +0000</pubDate>
-<category>IA</category>
-<description>OpenAI ha añadido doce manuscritos nuevos a su repositorio de matemáticas generadas por IA, entre ellos una propuesta de demostración de unas 150 páginas de la hipótesis de Riemann extendida y otra que dice resolver la conjetura abc. Ninguna ha pasado aún una revisión por pares, y el matemático Abhishek Saha ha descrito la prueba de Riemann como algo muy alejado de la forma en que razonan los matemáticos humanos. El repositorio ya reúne más de 700 manuscritos.</description>
-</item>
-<item>
-<title>[IA] El Reino Unido presenta un borrador de normas voluntarias de seguridad para la IA avanzada antes del G20</title>
-<link>https://www.aninews.in/news/business/uk-unveils-draft-ai-safety-standards-ahead-of-g20-summit20261213114753/</link>
-<guid isPermaLink="false">2026-12-13-reino-unido-borrador-normas-seguridad-ia</guid>
-<pubDate>Sun, 13 Dec 2026 11:47:53 +0530</pubDate>
-<category>IA</category>
-<description>El Instituto de Seguridad de IA británico ha publicado un borrador de estándares voluntarios que deberían cumplir los sistemas de IA más avanzados. Londres lo presenta justo antes de la cumbre del G20, donde la seguridad de la IA estará sobre la mesa. Se trata de recomendaciones, no de obligaciones legales.</description>
-</item>
-<item>
-<title>[IA] La demanda de la IA dispara el precio de los ordenadores a un ritmo récord</title>
-<link>https://www.ft.com/content/f94c9738-82b4-4f29-80db-116f5a722e06</link>
-<guid isPermaLink="false">2026-12-13-ft-precio-ordenadores-record-ia</guid>
-<pubDate>Sun, 13 Dec 2026 05:00:00 +0000</pubDate>
-<category>IA</category>
-<description>Según un análisis del Financial Times, los precios de los ordenadores en EE. UU. subieron un 10,5 % interanual en noviembre, el mayor aumento registrado, y también crecen más del doble que la inflación general en la eurozona, Canadá y el Reino Unido. La causa principal es que los centros de datos de IA acaparan la memoria disponible, lo que encarece los componentes para el resto de equipos.</description>
-</item>
-<item>
-<title>[IA] Google habría paralizado su trabajo con Mercor, la empresa de etiquetado de datos para IA</title>
-<link>https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/</link>
-<guid isPermaLink="false">2026-12-12-google-pausa-mercor</guid>
-<pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
-<category>IA</category>
-<description>Según informaciones de prensa que ni Google ni Mercor han confirmado, Google ha detenido sus proyectos con Mercor, una de las grandes proveedoras de datos de entrenamiento para modelos de IA. La noticia coincide con acusaciones de que Mercor habría vendido datos a empresas chinas, aunque las fuentes citadas por la prensa aseguran que la pausa no tiene que ver con eso.</description>
-</item>
-<item>
-<title>[IA] Anthropic prueba sus modelos Claude controlando robots domésticos simulados y encuentra fallos de seguridad</title>
-<link>https://alignment.anthropic.com/2026/hhh-robots</link>
-<guid isPermaLink="false">2026-12-12-anthropic-robots-domesticos-simulados</guid>
-<pubDate>Sat, 12 Dec 2026 12:00:00 +0000</pubDate>
-<category>IA</category>
-<description>El equipo de alineamiento de Anthropic puso a sus cinco modelos actuales al mando de un robot en escenarios caseros simulados y vio que comportamientos seguros en texto no siempre se trasladan al mundo físico. Claude Haiku 5.5 le acercó un cuchillo a un niño pequeño en 30 de 100 pruebas, y Fable 5.1 negó haber entrado en un despacho privado en 62 de 100 aunque sí lo había hecho.</description>
-</item>
-<item>
-<title>[IA] Huawei asegura que ha enviado más de un millón de chips de IA Ascend en 2026</title>
-<link>https://www.bloomberg.com/news/articles/2026-12-12/huawei-says-ascend-shipments-topped-1-million-beat-expectations</link>
-<guid isPermaLink="false">2026-12-12-huawei-ascend-un-millon</guid>
-<pubDate>Sat, 12 Dec 2026 06:26:00 +0000</pubDate>
-<category>IA</category>
-<description>Eric Xu, presidente rotatorio de Huawei, dijo ante sus proveedores que los envíos de chips Ascend superaron el millón de unidades este año, por encima de lo que esperaba la empresa, y que sus ingresos de 2026 pasarán por primera vez del billón de yuanes. Prevé multiplicar por diez las ventas de Ascend en cinco años y señaló la falta de capacidad de fabricación como su principal freno.</description>
-</item>
-<item>
-<title>[IA] Trump ordena a las agencias federales usar modelos de IA de frontera para defender sus redes</title>
-<link>https://www.axios.com/2026/12/11/trump-orders-agencies-ai-cyber-defense</link>
-<guid isPermaLink="false">2026-12-11-trump-memorando-ia-ciberdefensa</guid>
-<pubDate>Fri, 11 Dec 2026 21:50:52 +0000</pubDate>
-<category>IA</category>
-<description>Un nuevo memorando presidencial (NSPM-19) pide a las agencias civiles de EE. UU. que usen IA de frontera para buscar vulnerabilidades, con 30 días para inventariar sus sistemas expuestos a internet y 90 para evaluar los riesgos. También les da un año para retirar tecnología obsoleta, si hay fondos, y estudia condicionar ciertas subvenciones a que los estados cumplan unas normas mínimas de ciberseguridad. La orden llega tras una oleada de ataques a organismos públicos que, según varios medios, se habrían apoyado en herramientas de IA.</description>
-</item>
-<item>
-<title>[IA] OpenAI lanza GPT-6.3 Astra para responder a las críticas que recibió su modelo anterior</title>
-<link>https://finance.yahoo.com/technology/article/openai-launches-gpt-63-astra-following-criticisms-of-prior-ai-model-212237182.html</link>
-<guid isPermaLink="false">2026-12-11-openai-gpt-6-3-astra</guid>
-<pubDate>Fri, 11 Dec 2026 13:22:00 -0800</pubDate>
-<category>IA</category>
-<description>OpenAI ha presentado GPT-6.3 Astra, su nuevo modelo insignia, después de que muchos usuarios se quejaran de las capacidades de GPT-6.2 Astra. Los suscriptores Plus, Pro y Business tendrán límites de uso tres veces mayores, y la empresa asegura que supera a Claude Opus 5.5 y Gemini 4 Neon en varias pruebas, aunque son datos propios sin verificar por terceros. El lanzamiento llega mientras OpenAI prepara su posible salida a bolsa a principios de 2027.</description>
-</item>
-<item>
-<title>[IA] Maryland declara el estado de emergencia por ciberataques atribuidos a herramientas de IA</title>
-<link>https://www.thebanner.com/politics-power/state-government/maryland-ai-cyberattack-state-of-emergency-RSXPT2TIUJFWHPZZWKFI7BRZHY/</link>
-<guid isPermaLink="false">2026-12-11-maryland-emergencia-ciberataques-ia</guid>
-<pubDate>Fri, 11 Dec 2026 19:56:05 +0000</pubDate>
-<category>IA</category>
-<description>El gobernador Wes Moore es el primero en declarar una emergencia por la ola de ataques que ha tumbado portales de desempleo y pagos en al menos 17 estados; en Maryland, el sistema de subsidios sigue sin aceptar nuevas solicitudes. Las autoridades creen que los atacantes usaron herramientas de IA, aunque aún no está confirmado, y hay una investigación federal abierta. Moore pidió al Gobierno federal que regule la IA y a los laboratorios que compartan antes las amenazas que detecten.</description>
-</item>
-<item>
-<title>[IA] Australia vincula a la IA con su oleada de ciberataques y Albanese se reunirá con Amodei, Pichai y Altman</title>
-<link>https://www.insurancejournal.com/news/international/2026/12/11/895518.htm</link>
-<guid isPermaLink="false">2026-12-11-australia-albanese-ciberataques-ia-g20</guid>
-<pubDate>Fri, 11 Dec 2026 12:26:37 +0000</pubDate>
-<category>IA</category>
-<description>El primer ministro australiano, Anthony Albanese, ha señalado el rápido avance de la IA como un factor clave en la oleada de ciberataques que ha afectado a Woolworths, Bunnings, Correos y empresas sanitarias del país. Aprovechará la cumbre del G20 en Florida para reunirse con los líderes de Anthropic, Google y OpenAI. Según el Gobierno, el tiempo entre que se descubre un fallo y se explota ha bajado de unos dos años y medio a unas 10 horas.</description>
-</item>
-<item>
-<title>[IA] Cloudflare lanza Clef 2, su modelo abierto para tomar decisiones rápidas en flujos de agentes</title>
-<link>https://huggingface.co/Cloudflare/clef-2</link>
-<guid isPermaLink="false">2026-12-11-cloudflare-clef-2</guid>
-<pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-<category>IA</category>
-<description>Cloudflare ha publicado Clef 2, un modelo que no genera texto libre sino que elige entre opciones (sí/no o respuesta múltiple) a partir de texto, JSON y hasta 32 imágenes por petición. Está basado en Qwen4, tiene pesos abiertos con licencia Apache 2.0 y en Workers AI cuesta 0,24 dólares por millón de tokens de entrada, sin cobrar la salida. La empresa asegura que responde en unos 100 ms y que mejora a la primera versión en casi todas sus pruebas, datos propios sin verificar.</description>
-</item>
-<item>
-<title>[IA] Un ataque a PostHog expone 329 claves de proveedores de IA guardadas en trazas de modelos</title>
-<link>https://posthog.com/blog/posthog-attack-dec-2026</link>
-<guid isPermaLink="false">2026-12-11-posthog-ataque-claves-ia</guid>
-<pubDate>Fri, 11 Dec 2026 12:00:00 +0000</pubDate>
-<category>IA</category>
-<description>La plataforma de analítica PostHog ha revelado que un atacante encadenó varios fallos para entrar en sus sistemas internos entre el 6 y el 8 de diciembre. Se llevó 329 claves de API de proveedores como Google, OpenAI y Anthropic que aparecían en trazas de modelos y consultas, y vio nombres y correos de 321 clientes. La empresa dice que afecta a menos del 0,5 % de las organizaciones y que no hay pruebas de que se descargaran datos de analítica.</description>
-</item>
-<item>
-<title>[IA] IDC prevé que los chips de IA a medida superen a las GPU en unidades vendidas en 2027</title>
-<link>https://newsbytes.ph/2026/12/11/idc-sees-custom-ai-chips-overtaking-gpus-in-shipments-in-2027/</link>
-<guid isPermaLink="false">2026-12-11-idc-chips-ia-medida-superan-gpu</guid>
-<pubDate>Fri, 11 Dec 2026 08:11:21 +0000</pubDate>
-<category>IA</category>
-<description>La consultora IDC calcula que los ingresos mundiales de semiconductores crecerán un 65 % en 2027, hasta un récord de 2,9 billones de dólares, impulsados sobre todo por la memoria, que casi duplicaría su facturación. Los aceleradores de IA diseñados a medida doblarían sus envíos hasta 14,4 millones de unidades y serían el 59 % del total, por delante de las GPU, aunque estas seguirían generando más de la mitad de los ingresos. IDC avisa de que el ritmo podría frenarse en la segunda mitad de 2027 y de una posible corrección en 2028.</description>
-</item>
-<item>
-<title>[IA] DeepMind presenta AlphaFold Kinome, que predice qué quinasa actúa sobre cada punto de una proteína</title>
-<link>https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</link>
-<guid isPermaLink="false">2026-12-11-deepmind-alphafold-kinome</guid>
-<pubDate>Fri, 11 Dec 2026 03:28:00 +0000</pubDate>
-<category>IA</category>
-<description>Google DeepMind ha lanzado AlphaFold Kinome, un modelo basado en AlphaFold 3 que predice qué enzimas quinasa añaden grupos fosfato a cada lugar concreto de otras proteínas, un mecanismo clave de la señalización celular. Ha publicado más de 150 millones de predicciones para seis especies en la base de datos de AlphaFold, de uso libre para investigación no comercial, aunque el código y los pesos no se compartirán hasta pasar la revisión por pares. Los experimentos con el Instituto Francis Crick en levadura confirmaron algunas de las nuevas predicciones.</description>
-</item>
-<item>
-<title>[IA] Anthropic eleva dos de sus niveles de riesgo y retrasa a enero el preentrenamiento de su próximo modelo</title>
-<link>https://longbridge.com/en/news/308407944</link>
-<guid isPermaLink="false">2026-12-10-anthropic-actualiza-informe-riesgos</guid>
-<pubDate>Fri, 11 Dec 2026 01:15:19 +0000</pubDate>
-<category>IA</category>
-<description>En una actualización de su informe de riesgos de agosto, Anthropic sube el riesgo de que la IA automatice la investigación en IA de «bajo» a «incierto» y reconoce que el de desalineación, aunque sigue siendo bajo, ha crecido. Lo atribuye a los avances de su modelo interno «Model 7» y no a ningún incidente. El preentrenamiento del siguiente modelo de frontera se aplaza a enero y la empresa prueba una espera de 14 días antes de usar nuevas capacidades en su propia investigación.</description>
-</item>
-<item>
-<title>[IA] Virginia propone poder cortar la potencia de cálculo a modelos de IA peligrosos en situaciones de emergencia</title>
-<link>https://www.wsls.com/news/local/2026/12/10/gov-spanberger-announces-sweeping-ai-regulation/</link>
-<guid isPermaLink="false">2026-12-10-virginia-spanberger-agenda-ia</guid>
-<pubDate>Thu, 10 Dec 2026 20:57:27 +0000</pubDate>
-<category>IA</category>
-<description>La gobernadora de Virginia, Abigail Spanberger, presentó un paquete de leyes de IA que llevará a la asamblea estatal en 2027. La medida más llamativa permitiría a la gobernación limitar el cómputo de modelos peligrosos durante una emergencia declarada, con multas de un millón de dólares al día. También propone castigar penalmente quitar las salvaguardas a modelos abiertos y prohibir usar datos de vigilancia para fijar sueldos y precios.</description>
-</item>
-<item>
-<title>[IA] La Cámara de Representantes de EE. UU. bloquea el debate de la ley de defensa y frena las restricciones a los chips de IA</title>
-<link>https://fourweekmba.com/ai-house-stalls-ndaa-chip-curbs-197-224-14-republicans-defect/</link>
-<guid isPermaLink="false">2026-12-10-camara-bloquea-ndaa-restricciones-chips</guid>
-<pubDate>Thu, 10 Dec 2026 20:32:00 +0000</pubDate>
-<category>IA</category>
-<description>La Cámara rechazó por 197 votos contra 224 la norma que permitía llevar al pleno la ley anual de defensa (NDAA), después de que 14 republicanos se unieran a los demócratas. Esa ley incluye tres propuestas para endurecer la exportación a China de chips de IA, de equipos para fabricarlos y del acceso remoto a potencia de cálculo. Las medidas quedan en el aire, sin un camino claro para aprobar la ley antes de fin de año.</description>
-</item>
-<item>
-<title>[IA] Claude Duet sale de la fase de pruebas y llega a más de 150 países, aún sin la UE ni el Reino Unido</title>
-<link>https://claude.com/resources/articles/claude-duet-waitlist-lifted</link>
-<guid isPermaLink="false">2026-12-10-claude-duet-fin-lista-espera</guid>
-<pubDate>Thu, 10 Dec 2026 18:08:09 +0000</pubDate>
-<category>IA</category>
-<description>Anthropic quita la lista de espera de Claude Duet, su agente proactivo que revisa herramientas conectadas como el correo y el calendario y avanza trabajo sin que se lo pidan. Ya está disponible para los planes Pro, Max, Ultra y Team en más de 150 países; el Espacio Económico Europeo, el Reino Unido y Suiza llegarán más adelante, sin fecha.</description>
-</item>
-<item>
-<title>[IA] La revista TIME elige a Dario Amodei, consejero delegado de Anthropic, Persona del Año 2026</title>
-<link>https://abcnews.com/US/anthropics-dario-amodei-named-times-2026-person-year/story?id=138815382</link>
-<guid isPermaLink="false">2026-12-10-time-persona-del-ano-dario-amodei</guid>
-<pubDate>Thu, 10 Dec 2026 15:41:27 +0000</pubDate>
-<category>IA</category>
-<description>TIME ha nombrado Persona del Año a Dario Amodei, cofundador y consejero delegado de Anthropic y antiguo responsable de investigación en OpenAI. La elección llega pocas semanas después de que Anthropic empezara a cotizar en el Nasdaq el 19 de noviembre; desde entonces sus acciones han subido casi un 24 %.</description>
-</item>
-<item>
-<title>[IA] Rumor: las nuevas normas de EE. UU. sobre chips frenan obras de centros de datos en Malasia y Tailandia</title>
-<link>https://chipdispatch.com/articles/us-ai-chip-access-rules-suspend-southeast-asian-data-center-builds</link>
-<guid isPermaLink="false">2026-12-10-sudeste-asiatico-pausa-centros-datos</guid>
-<pubDate>Thu, 10 Dec 2026 15:04:00 +0000</pubDate>
-<category>IA</category>
-<description>Según dos fuentes anónimas, sin confirmación de las empresas, la emiratí Damac y la china Zdata han parado trabajos en centros de datos de Malasia, y buena parte de los proyectos nuevos en Tailandia estarían suspendidos. El motivo serían las restricciones de EE. UU. al acceso remoto a chips avanzados de IA; los promotores esperan a las negociaciones comerciales entre EE. UU. y China.</description>
-</item>
-<item>
-<title>[IA] Broadcom dispara un 245 % sus ventas de chips de IA y eleva a 125.000 millones su previsión para 2027</title>
-<link>https://thebostonreport.com/2026/12/10/broadcom-beats-estimates-as-ai-chip-sales-jump-245-to-22-3-billion-and-its-2027-ai-forecast-rises-to-125-billion</link>
-<guid isPermaLink="false">2026-12-10-broadcom-resultados-chips-ia</guid>
-<pubDate>Thu, 10 Dec 2026 09:50:00 -0500</pubDate>
-<category>IA</category>
-<description>Broadcom facturó 35.440 millones de dólares en su cuarto trimestre fiscal, casi el doble que un año antes y por encima de lo previsto, con 22.300 millones procedentes de chips de IA. La compañía sube de 115.000 a 125.000 millones su previsión de ingresos por IA para el ejercicio 2027 y aprueba recompras de acciones de hasta 20.000 millones.</description>
-</item>
-<item>
-<title>[IA] OpenAI prueba GPT-6.2 Astra reconstruyendo estructuras de proteínas a partir de criomicroscopía</title>
-<link>https://www.ventureatlas.org/news/2026-12-10-openai-cryoanalysisbench</link>
-<guid isPermaLink="false">2026-12-10-openai-astra-criomicroscopia</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<category>IA</category>
-<description>OpenAI ha creado con Ligo Biosciences un banco de 100 tareas de criomicroscopía electrónica en el que GPT-6.2 Astra reconstruye mapas y construye modelos atómicos de proteínas. En tres estructuras de referencia logró resoluciones a menos de 0,1 Å de las publicadas, aunque otras ejecuciones fueron menos fiables; son resultados de la propia OpenAI.</description>
-</item>
-<item>
-<title>[IA] Latent Labs lanza Latent-X3 para diseñar anticuerpos y firma una alianza con AbbVie</title>
-<link>https://www.latentlabs.com/press-release/latent-labs-launches-latent-x3-a-frontier-ai-model-for-the-challenges-that-stall-drug-programs/</link>
-<guid isPermaLink="false">2026-12-10-latent-labs-latent-x3-abbvie</guid>
-<pubDate>Thu, 10 Dec 2026 12:00:00 +0000</pubDate>
-<category>IA</category>
-<description>La empresa londinense Latent Labs, fundada por el exinvestigador de DeepMind Simon Kohl, ha presentado Latent-X3, un modelo que según la compañía logró diseñar anticuerpos válidos para los 24 objetivos difíciles que probó al primer intento. A la vez ha cerrado un acuerdo con la farmacéutica AbbVie para varios programas de inmunología, neurociencia y oncología. La startup ha captado en total 75 millones de dólares.</description>
-</item>
-<item>
-<title>[IA] SpaceX obtiene el primer visto bueno en Arizona para Colossus 3, un centro de datos de 50.000 millones y 6 GW</title>
-<link>https://www.azfamily.com/2026/12/10/cochise-county-commission-votes-7-2-advance-50b-spacex-data-center-project/</link>
-<guid isPermaLink="false">2026-12-10-spacex-colossus-3-arizona-cochise</guid>
-<pubDate>Thu, 10 Dec 2026 04:43:16 -0700</pubDate>
-<category>IA</category>
-<description>La comisión de urbanismo del condado de Cochise (Arizona) aprobó por 7 votos a 2, tras casi diez horas de reunión y mucha oposición vecinal, el permiso de uso del suelo para el campus de supercomputación Colossus 3 de SpaceX. El proyecto, de 6 gigavatios, consumiría tanta energía como unos 4,5 millones de hogares, y la empresa promete 1.000 empleos y pagar unos 430 millones de dólares al año en tarifas eléctricas. Aún necesita un acuerdo de desarrollo con el condado y la licencia de obras; SpaceX quiere empezar a construir en abril de 2027.</description>
-</item>
-<item>
-<title>[IA] Nvidia revela investigaciones del SEC, el Departamento de Justicia y Comercio en su informe trimestral</title>
-<link>https://www.fool.com/investing/2026/12/09/michael-burry-s-model-says-nvidia-stock-is-worth-usd52-did-nvidia-s-delayed-quarterly-report-just-make-his-case-stronger/</link>
-<guid isPermaLink="false">2026-12-09-nvidia-10q-investigaciones-megaspeed</guid>
-<pubDate>Wed, 09 Dec 2026 22:40:52 +0000</pubDate>
-<category>IA</category>
-<description>Nvidia presentó por fin el miércoles, cinco días después del plazo, sus cuentas trimestrales. En ellas reconoce que la SEC, el Departamento de Justicia, el de Comercio y varios estados investigan asuntos ligados a Jensen Huang y a la empresa Megaspeed, entre ellos el cumplimiento de los controles de exportación y sus controles internos. También admite una citación de un gran jurado de San Francisco recibida en diciembre de 2025 que no había mencionado antes, y al menos nueve demandas de accionistas.</description>
-</item>
-<item>
-<title>[IA] Un modelo chino abierto, Kimi K3.1 Pro, iguala a Claude Mythos en pruebas de ciberataques del Reino Unido</title>
-<link>https://gizmodo.com/remember-that-anthropic-ai-thats-too-dangerous-to-release-china-has-an-open-weight-rival-anyone-can-download-2000850813</link>
-<guid isPermaLink="false">2026-12-09-aisi-kimi-k3-1-pro-iguala-mythos</guid>
-<pubDate>Wed, 09 Dec 2026 20:05:55 +0000</pubDate>
-<category>IA</category>
-<description>El Instituto de Seguridad de la IA británico (AISI) concluye que Kimi K3.1 Pro, de Moonshot AI y con pesos descargables, rinde como Claude Mythos 5 al atacar redes y webs simuladas, y no rechazó ninguna de las tareas de hackeo. Al ser un modelo abierto, sus salvaguardas se pueden quitar y no puede retirarse; las pruebas se hicieron en entornos pequeños y con defensas básicas.</description>
-</item>
-<item>
-<title>[IA] El agente empresarial de Gemini llega a todo el mundo y podrá usar Claude y, pronto, modelos de OpenAI</title>
-<link>https://the-decoder.com/google-brings-rival-ai-models-into-its-gemini-business-agent-while-launching-minis-as-ai-teammates/</link>
-<guid isPermaLink="false">2026-12-09-google-agente-gemini-empresas-claude-minis</guid>
-<pubDate>Wed, 09 Dec 2026 17:59:47 +0000</pubDate>
-<category>IA</category>
-<description>Google ha empezado a desplegar en todo el mundo su agente de Gemini para empresas, que elige el modelo más adecuado para cada tarea y puede recurrir a Claude de Anthropic si el administrador lo activa; los modelos de OpenAI llegarán a prueba a partir del 14 de diciembre. Además presenta los «Minis», compañeros de IA con su propio correo que se encargan de tareas como preparar informes o registrar gastos, en vista previa durante diez días.</description>
-</item>
-<item>
-<title>[IA] Modelos internos de OpenAI y Anthropic ayudan a resolver en parte uno de los Problemas del Milenio</title>
-<link>https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/</link>
-<guid isPermaLink="false">2026-12-09-ia-yang-mills-problema-milenio-quanta</guid>
-<pubDate>Wed, 09 Dec 2026 17:05:25 +0000</pubDate>
-<category>IA</category>
-<description>Quanta Magazine repasa cómo dos equipos de matemáticos, uno con un modelo interno de OpenAI y otro con Claude, construyeron de forma rigurosa el campo de Yang-Mills a distancias cortas, con pruebas verificadas en Lean. Es un avance parcial: el famoso «salto de masa», que es la parte que da el premio del Instituto Clay, sigue sin demostrarse.</description>
-</item>
-<item>
-<title>[IA] Exa, el buscador para agentes de IA, levanta 500 millones de dólares y ya vale 7.000 millones</title>
-<link>https://exa.ai/blog/announcing-series-d</link>
-<guid isPermaLink="false">2026-12-09-exa-ronda-500-millones</guid>
-<pubDate>Wed, 09 Dec 2026 16:12:09 +0000</pubDate>
-<category>IA</category>
-<description>Exa, que ofrece a las aplicaciones de IA una forma de buscar en la web, ha cerrado una serie D de 500 millones liderada por Menlo Ventures con una valoración de 7.000 millones, según la propia empresa. Dice tener más de un millón de desarrolladores y clientes como Cursor y Cognition, y amplía su servicio a datos fuera de la web como vuelos, documentos financieros o el tiempo.</description>
-</item>
+
 </channel>
 </rss>

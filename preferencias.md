@@ -4,7 +4,7 @@ Este archivo dice qué entra en cada feed. La tarea de cada mañana lo lee antes
 
 ## noticias.xml — Noticias
 
-- Inteligencia artificial: lanzamientos de modelos y productos, empresas del sector, investigación relevante, regulación, chips y centros de datos.
+- Blog oficial de Claude: los artículos de su RSS, https://claude.com/blog/rss.xml. Título traducido al español con prefijo "[Claude]". No se buscan noticias de IA en otras webs.
 - HCP Arquitectos (estudio de arquitectura de Málaga, hcparquitectos.com): las noticias que publique el propio estudio. Fuente: su RSS en español, https://hcparquitectos.com/es/feed/. Título con prefijo "[HCP]". Como publican poco, sus noticias se quedan 30 días en vez de 7. Si un día no hay nada nuevo, no se añade nada.
 
 ## videos-claude.xml — Vídeos de Claude
