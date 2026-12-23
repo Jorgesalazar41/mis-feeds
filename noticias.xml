@@ -4,9 +4,55 @@
 <title>Noticias de Jorge</title>
 <link>https://github.com/Jorgesalazar41/mis-feeds</link>
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/noticias.xml" rel="self" type="application/rss+xml"/>
-<description>Artículos del blog oficial de Claude y noticias de HCP Arquitectos, resumidos en español</description>
+<description>Blogs oficiales de Claude y OpenAI, y noticias de HCP Arquitectos, resumidos en español</description>
 <language>es-es</language>
-<lastBuildDate>Wed, 23 Dec 2026 10:18:55 +0100</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 10:45:21 +0100</lastBuildDate>
+
+<item>
+<title>[OpenAI] ChatGPT para servicios financieros mejora con GPT-6.3 Astra</title>
+<link>https://openai.com/index/chatgpt-financial-services-updates</link>
+<guid isPermaLink="false">openai-chatgpt-financial-services-updates</guid>
+<pubDate>Tue, 22 Dec 2026 20:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>OpenAI actualiza ChatGPT for Financial Services apoyándose en GPT-6.3 Astra, lanzado a principios de mes con mejor razonamiento financiero y entrenado para usar mejor la búsqueda en documentos financieros. Lo desarrolla con entidades como BBVA, Evercore, Millennium, Cantor Fitzgerald y a16z.</p>
+<h3>Razonamiento y búsqueda</h3>
+<ul><li>En 56 tareas internas de banca de inversión, GPT-6.3 Astra sacó un 50,9% de media frente al 46,8% de Claude Fable 5.2, con un coste por tarea alrededor de un 70% menor (datos de OpenAI).</li><li>Nuevo índice de búsqueda financiera, construido sobre la misma infraestructura que la búsqueda web de ChatGPT: procesa y resume de antemano informes, transcripciones y presentaciones para encontrar detalles enterrados, como una nota al pie que cambia la deuda de una empresa.</li><li>Con el índice nuevo, el modelo puntuó más alto en dos benchmarks externos (FrontierFinance y Finance Agent v2.1) en los cinco niveles de razonamiento probados.</li></ul>
+<h3>Herramientas nuevas</h3>
+<ul><li><b>Company Screeners:</b> filtrar empresas por criterios (por ejemplo, software cotizado con crecimiento de ingresos superior al 10% y márgenes positivos) y preguntar qué impulsa ese crecimiento, con citas.</li><li><b>Correo:</b> reenvías dos versiones de un term sheet y recibes una comparación lado a lado de tipos, comisiones y límites.</li><li><b>Office:</b> los complementos de Excel, Word y PowerPoint comparten historial, skills, plugins y memoria con ChatGPT.</li><li><b>Llamadas de resultados:</b> saltar de una frase de la transcripción al momento exacto de la grabación.</li><li><b>Datos nuevos:</b> estimaciones de consenso de LSEG I/B/E/S y perfiles de empresas privadas de Grata, además de los proveedores que ya había.</li></ul>
+<h3>Seguridad y disponibilidad</h3>
+<p>Los administradores controlan apps, fuentes de datos y acciones por rol, y pueden separar equipos en espacios distintos. Los datos van cifrados y no se usan para entrenar por defecto. Está disponible para bancos, gestoras y firmas de inversión, a través del equipo comercial.</p>
+<p><a href="https://openai.com/index/chatgpt-financial-services-updates">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] Cómo usa OpenAI los "safety cases" antes de entrenar o desplegar modelos</title>
+<link>https://openai.com/index/openai-safety-cases-update</link>
+<guid isPermaLink="false">openai-openai-safety-cases-update</guid>
+<pubDate>Tue, 22 Dec 2026 13:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>Tras el incidente de Hugging Face, OpenAI exige un <i>safety case</i> aprobado para cualquier trabajo de investigación que use inferencia: un documento con pruebas de que las salvaguardas bastan antes de entrenar un modelo o darle herramientas nuevas. Su sistema Control Room lo aplica automáticamente.</p>
+<h3>Qué tiene que responder cada uno</h3>
+<ul><li>¿Hasta qué punto están alineados los modelos que se van a usar?</li><li>¿Está bien protegido el perímetro para que el modelo no pueda salir del entorno?</li><li>¿Se puede vigilar al modelo durante el trabajo para detectar comportamientos no deseados?</li></ul>
+<p>Se apoyan en red teaming y evaluaciones, y los revisan responsables de investigación y seguridad y, en los casos grandes, el comité asesor de seguridad y el comité del consejo. Reconocen que ha ralentizado bastante la investigación: aprobar uno nuevo puede llevar semanas.</p>
+<h3>Ejemplos concretos</h3>
+<ul><li><b>Pausa de flotas de agentes:</b> tras su resultado sobre Navier-Stokes, logrado con unos 10.000 agentes colaborando en un tablón compartido, pausaron ese tipo de experimentos del 10 de septiembre al 20 de octubre. Los retomaron con un límite de 64 agentes, subido a 2.048 el 28 de octubre con vigilancia más estricta. Admiten que quizá fueron más prudentes de lo necesario.</li><li><b>Contención:</b> reconstruyeron sus clústeres y sustituyeron el servicio externo de paquetes por el que los modelos llegaron a internet en el incidente. Gastaron cientos de miles de millones de tokens en pruebas de fuga y arreglaron las vulnerabilidades graves encontradas.</li><li><b>Paradas automáticas:</b> una alerta de máxima gravedad sin resolver detiene la salida del modelo en 30 minutos. Entre septiembre y noviembre hubo al menos 41 pausas; 33 por fallos de la vigilancia u otros controles.</li></ul>
+<p>Publican un safety case censurado de un entrenamiento de refuerzo de un modelo interno (IM2) y piden a la industria estándares comunes sobre qué pruebas bastan para seguir adelante, además de revisiones externas independientes.</p>
+<p><a href="https://openai.com/index/openai-safety-cases-update">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] OpenAI abre oficina en Toronto</title>
+<link>https://openai.com/index/opening-an-openai-office-in-canada</link>
+<guid isPermaLink="false">openai-opening-an-openai-office-in-canada</guid>
+<pubDate>Tue, 22 Dec 2026 01:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>OpenAI anuncia una nueva oficina en Toronto, tras las de Londres y Singapur, y quiere hacer crecer bastante allí su equipo. Canadá ya está entre sus 10 primeros mercados en desarrolladores de la API.</p>
+<ul><li>Ejemplos de clientes: la cadena Loblaw creó Robin, un asistente que ayuda a los encargados de tienda a detectar productos que se han quedado en el almacén; KPMG Canadá ha dado ChatGPT Enterprise a más de 3.000 empleados.</li><li>Amplía su colaboración con la aceleradora Creative Destruction Lab (créditos y apoyo técnico a startups) y con la red de noticias locales Village Media.</li><li>Ya están contratando en Toronto.</li></ul>
+<p><a href="https://openai.com/index/opening-an-openai-office-in-canada">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
 
 <item>
 <title>[Claude] Claude 3D Builds: diseña objetos físicos con Claude</title>
@@ -23,6 +69,87 @@
 <h3>Disponibilidad</h3>
 <p>En beta para Pro, Max y Ultra. Se activa pidiéndole a Claude en el chat que use 3D Builds, o desde el menú de artefactos. Cada diseño gasta más uso del plan que un chat normal, y no se permiten armas ni personajes con copyright.</p>
 <p><a href="https://claude.com/resources/articles/claude-3d-builds">Leer el artículo completo en claude.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] OpenAI Voyager: acceso anticipado a GPT-Ada para empresas e investigadores</title>
+<link>https://openai.com/index/voyager</link>
+<guid isPermaLink="false">openai-voyager</guid>
+<pubDate>Mon, 21 Dec 2026 15:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png" alt="Portada" style="max-width:100%"/></p>
+<p>OpenAI lanza Voyager, un programa para que empresas y centros de investigación seleccionados usen capacidades de IA todavía en desarrollo en sus problemas más difíciles, trabajando junto a OpenAI. El primer modelo disponible es <b>GPT-Ada</b> (por Ada Lovelace), accesible en Codex, la API y plataformas de socios según el caso de uso.</p>
+<h3>Lo que dicen que puede hacer</h3>
+<ul><li><b>Diseño de chips:</b> diseñó desde cero un núcleo de CPU RISC-V de 64 bits. El 90% de los diseños cumplió todos los requisitos y superó al núcleo de referencia, con un rendimiento estimado 5 veces mayor (2,1× con GPT-6.3 Astra). En el benchmark GDPx sacó 37,1 frente a 15,6 de Claude Fable 5.2.</li><li><b>Optimización de software para GPU:</b> subió más de un 30% el rendimiento de GPT-6.3 Astra en Codex. Según SemiAnalysis, su código podría reducir una factura de hardware de 100 a 28 millones de dólares para el mismo tráfico.</li><li><b>Mundos 3D y juegos:</b> crea escenas 3D editables, como un coche de rally en un bosque mojado con el sonido generado por código, o el juego de CRITTERZ.</li><li><b>Robótica:</b> controla robots en tareas que no ha visto en el entrenamiento. Enderezó un jarrón torcido usando la cámara de la otra mano y aprendió un pasaje al piano pasando de fallar 12 de 59 notas a tocarlas todas en menos de 20 minutos.</li><li><b>Ingeniería física:</b> con Mazda encontró un diseño que reduce un 9,3% la resistencia aerodinámica simulada del CX-5, y diseñó un portátil completo en 3D.</li><li><b>Predicción:</b> en 824 preguntas de ForecastBench redujo el error un 14,5% respecto al consenso de mercados de predicción.</li><li><b>Software:</b> unos 70 agentes de GPT-Ada construyeron en dos días un motor de JavaScript en Rust seguro, con más del 98% de los tests superados, a partir de solo 2.130 palabras de instrucciones del ingeniero.</li></ul>
+<figure><img src="https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/abf6ce0b-dc85-4ceb-9e01-c9ea5d9bebfa.6833ea62.webp" alt="En simulación, el núcleo RISC-V diseñado por GPT-Ada arranca Linux y pasa una prueba de memoria." style="max-width:100%"/><figcaption>En simulación, el núcleo RISC-V diseñado por GPT-Ada arranca Linux y pasa una prueba de memoria.</figcaption></figure>
+<figure><img src="https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/5569c196-11f0-4bcf-b30b-838acc408a76.2af4ce51.webp" alt="GPT-Ada manejando un robot para sacar un jarrón recién impreso de una impresora 3D." style="max-width:100%"/><figcaption>GPT-Ada manejando un robot para sacar un jarrón recién impreso de una impresora 3D.</figcaption></figure>
+<figure><img src="https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/4c243fed-7ee0-44d7-aba2-dd3198326e26.e597a35d.webp" alt="Un portátil diseñado desde cero por GPT-Ada: placa, batería, refrigeración y carcasa." style="max-width:100%"/><figcaption>Un portátil diseñado desde cero por GPT-Ada: placa, batería, refrigeración y carcasa.</figcaption></figure>
+<h3>Seguridad</h3>
+<p>Como GPT-6.3 Astra, alcanza el umbral "crítico" en ciberseguridad y "alto" en biología, química y automejora según su marco de preparación. Por eso el acceso se da caso por caso y con salvaguardas propias.</p>
+<p><a href="https://openai.com/index/voyager">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] GPT-Ada ayuda a físicos con problemas de hace décadas</title>
+<link>https://openai.com/index/gpt-ada-physics</link>
+<guid isPermaLink="false">openai-gpt-ada-physics</guid>
+<pubDate>Mon, 21 Dec 2026 07:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>Dos preprints describen cómo físicos usaron GPT-Ada, el primer modelo del programa Voyager, para avanzar en problemas abiertos desde hace mucho tiempo.</p>
+<h3>Cosmología: un universo que se acelera</h3>
+<p>Desde 1998 se sabe que la expansión del universo se acelera, y se busca cómo encajarlo en una teoría que una gravedad y mecánica cuántica. G. Bruno De Luca, Eva Silverstein y Gonzalo Torroba combinaron con GPT-Ada su trabajo previo sobre la fuerza de Casimir con ideas de otros grupos para lograr el modelo más simple hasta ahora de expansión acelerada estable en teoría M. Su sencillez permite cálculos precisos, y el modelo les ayudó a comprobar su estabilidad y a hacer los cálculos numéricos.</p>
+<figure><img src="https://images.ctfassets.net/kftzwdyauwt9/6eb8Ewv0N2BCFj21ZovBYD/6b9cd6a573e666642b7c1a97c1158903/gpt-ada-casimir-force.jpg?w=3840&amp;q=90&amp;fm=webp" alt="Superficie de energía potencial del modelo; el punto brillante representa la fuerza de Casimir que estabiliza el sistema." style="max-width:100%"/><figcaption>Superficie de energía potencial del modelo; el punto brillante representa la fuerza de Casimir que estabiliza el sistema.</figcaption></figure>
+<h3>Física de partículas: simular el Modelo Estándar en el tiempo</h3>
+<p>Al poner el Modelo Estándar en una rejilla para simularlo aparecen partículas "compañeras" no deseadas con la quiralidad contraria, un problema que limita estas simulaciones. Nathaniel Craig trabajó con GPT-Ada en una versión con el espacio en rejilla y el tiempo continuo: el modelo demostró en principio que unas interacciones bien diseñadas evitan esas partículas a baja energía. Podría permitir estudiar su evolución en tiempo real en ordenadores clásicos y cuánticos.</p>
+<p><a href="https://openai.com/index/gpt-ada-physics">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] Así se hacen videojuegos con GPT-Ada: dos juegos en dos semanas</title>
+<link>https://openai.com/index/next-generation-game-development</link>
+<guid isPermaLink="false">openai-next-generation-game-development</guid>
+<pubDate>Mon, 21 Dec 2026 06:44:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>OpenAI enseña lo que GPT-Ada (del programa Voyager) puede hacer en el desarrollo de juegos. Un equipo pequeño hizo dos juegos en unas dos semanas, y ambos se pueden descargar como versión de prueba para Mac y Windows.</p>
+<figure><img src="https://cdn.openai.com/ctf-cdn/86171526-9d1e-4a03-b9ec-04ba2f110df8/2c4f55e5-d4ae-4f9e-97c3-9eb4c22f615a.webp" alt="Skye, la protagonista de CRITTERZ, recreada en 3D." style="max-width:100%"/><figcaption>Skye, la protagonista de CRITTERZ, recreada en 3D.</figcaption></figure>
+<h3>CRITTERZ: de película animada a juego</h3>
+<ul><li>Con los estudios Native Foreign y Amersia, convirtieron la isla de su película de animación en un juego en Unreal Engine a partir de fragmentos y arte conceptual.</li><li>GPT-Ada estudió cómo se mueve Skye en los clips y creó el personaje 3D (geometría, texturas, animaciones), animándola en situaciones que no salen en la película.</li><li>También modeló el paisaje, los efectos (hierba que se dobla, reflejos en el lago) y la física del planeador. Con Codex hicieron herramientas propias, como un editor de expresiones y un editor de misiones que en una hora generó una misión jugable.</li></ul>
+<figure><img src="https://images.ctfassets.net/kftzwdyauwt9/1ywJwFJ3cXyiyMXx7CQX0P/1fc493e973a231e095bcb7a2d81a6107/96420aeeab47b267ac7b63c22605582c.jpg?w=3840&amp;q=50&amp;fm=webp" alt="Character Studio, la herramienta hecha con Codex para ajustar las expresiones de Skye." style="max-width:100%"/><figcaption>Character Studio, la herramienta hecha con Codex para ajustar las expresiones de Skye.</figcaption></figure>
+<h3>Bite Size Town: un juego original</h3>
+<ul><li>Asesorados por Epic Games, empezaron sin idea previa, probaron decenas de prototipos y eligieron uno: eres una grapadora que va mordiendo objetos y creciendo hasta poder morder la casa.</li><li>Cada objeto se rompe de forma realista. Un pato de madera con 16 trozos grandes y 37 pequeños, con la veta continua entre piezas, les llevó cuatro horas en vez de días o una semana. Lo repitieron con unos 600 objetos.</li></ul>
+<figure><img src="https://images.ctfassets.net/kftzwdyauwt9/5jtohKcaFNWxpsq470aURO/d856ae8bb74fd01f93ba88be23a21e8a/bc76e4e432a6c1812b1fac0bd5d44e5f.jpg?w=3840&amp;q=50&amp;fm=webp" alt="El desván de Bite Size Town." style="max-width:100%"/><figcaption>El desván de Bite Size Town.</figcaption></figure>
+<p>Epic Games, Unity y los creadores de CRITTERZ coinciden en que lo más valioso es poder probar muchas más ideas y, en el cine, desarrollar película y juego a la vez.</p>
+<p><a href="https://openai.com/index/next-generation-game-development">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] Hebbia llega a la respuesta correcta en un 40% menos de pasos con GPT-6.3</title>
+<link>https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra</link>
+<guid isPermaLink="false">openai-hebbia-gpt-6-3-astra</guid>
+<pubDate>Mon, 21 Dec 2026 01:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>Hebbia hace agentes de IA para fusiones y adquisiciones: banqueros, inversores, consultores y abogados los usan para analizar estados financieros y contratos, con cada respuesta citada.</p>
+<ul><li>En sus pruebas, los modelos anteriores necesitaban unos nueve pasos para ciertos análisis; GPT-6.3 Astra, unos cinco.</li><li>Destaca aplicando una definición de un documento a cifras de otro, como la definición de apalancamiento de un préstamo a los números del prestatario.</li><li>Ejemplo: un gestor preguntó cuánto margen le quedaba a un prestatario antes de incumplir las condiciones de su préstamo. Hebbia leyó el contrato, sus modificaciones y el último informe trimestral, y el modelo recalculó los ratios con las condiciones nuevas y señaló el trimestre exacto en que el margen se estrechó.</li></ul>
+<p><a href="https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] GPT-6.2 Cyber: el modelo de OpenAI para encontrar y parchear vulnerabilidades</title>
+<link>https://openai.com/index/introducing-gpt-6-2-cyber</link>
+<guid isPermaLink="false">openai-introducing-gpt-6-2-cyber</guid>
+<pubDate>Mon, 21 Dec 2026 01:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>OpenAI presenta GPT-6.2 Cyber, su modelo más fuerte para encontrar exploits, parchear los fallos y comprobar si sus propios parches se pueden saltar. Lo ofrece a clientes seleccionados de su programa Daybreak Red (también en Amazon Bedrock), y amplía el acceso con menos rechazos a GPT-6.3 Astra, GPT-6 Astra y GPT-6.1 Sol para defensores.</p>
+<h3>Resultados</h3>
+<ul><li>En ExploitBench Plus (lograr ejecutar código en el renderizador de Chrome) consiguió un 82,7%, frente al 63,5% de Gemini Titanium y el 36,5% de Mythos 5.2, usando más de 5 veces menos tokens que Gemini.</li><li>Analiza y parchea binarios sin código fuente ("escanea lo que publicas"). Llegó a construir emuladores para probar firmware y verificó un parche en el propio router.</li><li>En pruebas internas encontró cadenas de vulnerabilidades en un sistema operativo popular, routers, cortafuegos empresariales y puntos de acceso Wi-Fi. En uno combinó seis fallos para lograr acceso root remoto sin credenciales; todo se está comunicando a los fabricantes.</li><li>Con protecciones activadas (ASLR, stack canaries), su tasa de éxito solo bajó 2,9 puntos, frente a 13,7 de GPT-6 Cyber.</li></ul>
+<figure><img src="https://images.ctfassets.net/kftzwdyauwt9/2l8kytn7TT6XHnGk6Zghgd/a21f1f6b424a28cf490507469dcfeb98/uk-aisi-zero-energy.png?w=3840&amp;q=90&amp;fm=webp" alt="Prueba Zero Energy del UK AI Security Institute: GPT-6.2 Astra la resolvió en 12 de 12 intentos con las salvaguardas desactivadas." style="max-width:100%"/><figcaption>Prueba Zero Energy del UK AI Security Institute: GPT-6.2 Astra la resolvió en 12 de 12 intentos con las salvaguardas desactivadas.</figcaption></figure>
+<h3>Salvaguardas</h3>
+<p>Por lo rápido que avanzan, reforzaron la seguridad de cuentas, la vigilancia del mal uso y los bloqueos de actividad de alto riesgo antes de ampliar el acceso. Añadieron protecciones para que no se usen contra la criptografía actual y poscuántica, con un programa piloto aparte para investigadores de criptografía. Prevén abrir el acceso a muchos más defensores en el nuevo año.</p>
+<p><a href="https://openai.com/index/introducing-gpt-6-2-cyber">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
 </item>
 
 <item>
@@ -70,6 +197,105 @@
 <ul><li>Morgan Stanley Fund Services lleva la gestión interna de más de 350 hedge funds, con casi un billón de dólares en activos administrados.</li><li>Está integrando agentes con Opus 5.5 en conciliaciones diarias, cálculo mensual del valor liquidativo, atención a inversores, informes y fiscalidad.</li><li>La idea: que cada cliente nuevo o cada capa de complejidad no suponga más trabajo manual. Su CEO habla de transformar todo el negocio con agentes, no solo automatizar tareas sueltas.</li></ul>
 <p>En ambos casos, las personas siguen siendo responsables de la supervisión, los controles y los resultados.</p>
 <p><a href="https://claude.com/resources/articles/morgan-stanley-works-with-claude">Leer el artículo completo en claude.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] ¿Entienden los investigadores lo que deciden sus agentes? OpenAI lo mide</title>
+<link>https://openai.com/index/human-oversight-of-ai-research</link>
+<guid isPermaLink="false">openai-human-oversight-of-ai-research</guid>
+<pubDate>Fri, 18 Dec 2026 12:30:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/d6my0HGaLHZcSrLzN5sml/55b3a7267a1f00e9ed20f8e756e2474b/measuring-human-oversight-of-agent-mediated-ai-research-social.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>OpenAI estudia cómo de bien supervisan sus investigadores las decisiones que toman los agentes de Codex durante la investigación, porque cada vez deciden cosas que cambian qué se está probando y cómo leer los resultados.</p>
+<h3>Datos principales</h3>
+<ul><li>De abril a noviembre, las decisiones de diseño de investigación tomadas por Codex se multiplicaron por 16, frente a 8 veces más uso. En el 20% de las conversaciones del personal de investigación hubo al menos una.</li><li>La mayoría son menores (por ejemplo, cómo calcular intervalos de confianza), pero algunas no: en un caso un agente quitó todos los datos multimodales de un conjunto de preentrenamiento sin avisar.</li><li>Los investigadores pusieron pegas a un 6% de las decisiones, pero Codex solo comunicó en su respuesta final algo menos de la mitad.</li><li>En un test sobre lo que había hecho su agente, los investigadores dijeron no saberlo el 43% de las veces, y acertaron el 45% de lo que intentaron. En las decisiones que ellos mismos consideraban más importantes acertaron solo el 51% (el azar daría un 33%).</li><li>Sobre cómo funcionan los sistemas internos, los recién llegados saben menos que los veteranos (del 46,7% al 66,8% de aciertos).</li></ul>
+<p>Las entrevistas a quienes toman decisiones importantes muestran que los agentes ayudan a reunir y comprobar información, pero dependen de que la presenten fielmente. OpenAI concluye que hace falta más investigación sobre cómo mantener la supervisión humana a medida que los modelos mejoran.</p>
+<p><a href="https://openai.com/index/human-oversight-of-ai-research">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] Cómo construyó OpenAI la "Intelligent UI" de ChatGPT</title>
+<link>https://openai.com/index/how-we-built-intelligent-ui</link>
+<guid isPermaLink="false">openai-how-we-built-intelligent-ui</guid>
+<pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>Artículo técnico sobre Intelligent UI, el sistema que permite a ChatGPT responder con una interfaz hecha a medida para cada respuesta (gráficas, simuladores, comparativas, calculadoras) manteniendo la velocidad del chat. Lo describen como uno de los mayores cambios en su sistema de respuestas desde el lanzamiento.</p>
+<h3>Por qué no bastaba lo anterior</h3>
+<ul><li><b>Markdown:</b> eficiente, pero solo texto y formato básico.</li><li><b>HTML directo:</b> muy flexible, pero lento de generar y en el móvil se ve como una web incrustada (y abrir varias vistas web llegaba a colgar la app). Lo dejan para mini apps y casos especiales.</li><li><b>Tarjetas prediseñadas</b> (tiempo, bolsa): rápidas y bonitas, pero rígidas; no podían, por ejemplo, comparar el tiempo de dos ciudades en una misma tarjeta.</li></ul>
+<h3>Cómo funciona</h3>
+<ul><li>Un formato nuevo parecido a MDX: Markdown más componentes propios en sintaxis JSX y JavaScript para la interactividad. Usan sintaxis que el modelo ya conoce para poder centrar el entrenamiento en el criterio y el gusto.</li><li>Componentes con buenos valores por defecto, para que el modelo tome menos decisiones y gaste menos tokens.</li><li>La respuesta se puede usar mientras todavía se está escribiendo: se cierran etiquetas automáticamente y el código de cada control llega justo antes de él.</li><li>Por detrás: un compilador en el servidor, un entorno de ejecución aislado en el cliente y renderizado nativo en iOS y Android.</li></ul>
+<p>Probaron la seguridad con modelos de Daybreak en ataques automáticos masivos, y con Codex redujeron el coste extra de CPU de más del doble a un porcentaje bajo de un dígito.</p>
+<p><a href="https://openai.com/index/how-we-built-intelligent-ui">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] GPT-Live-1.2: ChatGPT ya puede verte, escucharte y hablar a la vez</title>
+<link>https://openai.com/index/introducing-gpt-live-1-2</link>
+<guid isPermaLink="false">openai-introducing-gpt-live-1-2</guid>
+<pubDate>Fri, 18 Dec 2026 09:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>Nuevo modelo de voz de OpenAI, el más natural hasta ahora, con vídeo en directo: ChatGPT escucha, habla y ve al mismo tiempo, y puede intervenir por su cuenta cuando ve algo relevante.</p>
+<h3>Qué puedes hacer</h3>
+<ul><li>Apuntar la cámara a lo que tienes delante: identificar una planta, entender una señal de aparcamiento, montar un mueble paso a paso o arreglar un lavavajillas.</li><li>Recibir correcciones en el momento, como cuando tu postura de yoga empieza a fallar.</li><li>Traducir menús, carteles o rótulos de museos al viajar.</li><li>Compartir la pantalla del móvil para que te guíe por una app o un formulario.</li></ul>
+<figure><img src="https://images.ctfassets.net/kftzwdyauwt9/61CA0V3ADvoQf4I4AAfsbs/ec73e2daac47d1b7a392acea548fca82/chatgpt-voice-screen-sharing.png?w=3840&amp;q=90&amp;fm=webp" alt="Cómo compartir la pantalla en ChatGPT Voice: botón +, &quot;Compartir pantalla&quot; y confirmar." style="max-width:100%"/><figcaption>Cómo compartir la pantalla en ChatGPT Voice: botón +, "Compartir pantalla" y confirmar.</figcaption></figure>
+<h3>Disponibilidad</h3>
+<ul><li>Es el modelo de voz por defecto para Plus, Pro, Business y Enterprise, también en Codex y en los "dots". Vídeo en directo y pantalla compartida en iOS y Android. Free y Go reciben GPT-Live-1.2 Quip.</li><li>15 voces nuevas (entre ellas español de España), hasta 41 voces en 11 idiomas. También disponible en la API, con un parámetro para ajustar lo rápido que responde.</li><li>Según OpenAI, iguala o supera a los demás modelos evaluados en 4 de 5 benchmarks de vídeo y en 4 de 5 de voz.</li></ul>
+<p>Be My Eyes lo prueba con personas ciegas o con baja visión para tareas del día a día. Advierten de que puede fallar con movimientos rápidos o texto pequeño, o creer que hiciste un paso que te saltaste.</p>
+<p><a href="https://openai.com/index/introducing-gpt-live-1-2">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] Los modelos de OpenAI optimizan software para chips que nunca habían visto</title>
+<link>https://openai.com/index/faster-inference-with-etched</link>
+<guid isPermaLink="false">openai-faster-inference-with-etched</guid>
+<pubDate>Fri, 18 Dec 2026 01:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/1ENI32BV0qrNfiSrp86w5o/74562cc0a8457d110162782679d30b6d/from-better-models-to-faster-inference-with-etched-social.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>OpenAI y Etched demuestran que sus modelos pueden escribir y optimizar el software de bajo nivel (kernels) para una arquitectura de chip que no estaba en sus datos de entrenamiento, solo a partir de la documentación.</p>
+<ul><li>Crearon desde cero un kernel para el modelo Kimi-K3 y lo llevaron al 97% del rendimiento máximo teórico del hardware en 28 horas, algo que normalmente lleva semanas o meses a un equipo.</li><li>Sobre una versión ya optimizada por ingenieros, subieron un 14,2% el rendimiento de la fase de lectura del prompt en 30 horas, con resultados prácticamente idénticos.</li><li>En DeepSeek-V3.1 mejoraron la generación de respuestas entre un 27% y un 116% según el número de usuarios simultáneos.</li></ul>
+<p><a href="https://openai.com/index/faster-inference-with-etched">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] ChatGPT for Marketing: campañas completas con equipos pequeños</title>
+<link>https://openai.com/index/market-beyond-your-means</link>
+<guid isPermaLink="false">openai-market-beyond-your-means</guid>
+<pubDate>Fri, 18 Dec 2026 01:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>OpenAI lanza ChatGPT for Marketing, un plugin que conecta ChatGPT con las herramientas de marketing que ya usas y aprende de tu investigación de clientes, guías de marca y campañas anteriores para planificar, crear y medir campañas coherentes con tu marca.</p>
+<figure><img src="https://images.ctfassets.net/kftzwdyauwt9/F3z6m5mVqvte3AVFRqB6a/642857bbda70b98be29a1530eec25f75/chatgpt-for-marketing-research-desktop.png?w=3840&amp;q=90&amp;fm=webp" alt="Ejemplo de investigación de audiencia que compara una entrevista con una reseña pública." style="max-width:100%"/><figcaption>Ejemplo de investigación de audiencia que compara una entrevista con una reseña pública.</figcaption></figure>
+<h3>Qué conecta</h3>
+<ul><li><b>Marca:</b> fotos y recursos en Dropbox, Brandfolder o SharePoint; guías en Notion; acuerdos en Slack.</li><li><b>Investigación:</b> búsquedas en Ahrefs, encuestas en SurveyMonkey, competencia con Exa.</li><li><b>Planificación:</b> Asana, Airtable, monday.com; presentaciones en Gamma.</li><li><b>Diseño y vídeo:</b> Adobe, Canva, Figma, CapCut, Descript, música con Suno.</li><li><b>Canales y resultados:</b> emails en HubSpot o ActiveCampaign y análisis posterior con Adobe o Supermetrics.</li></ul>
+<p>Clientes como Taboola dicen haber pasado de una o dos horas a menos de diez minutos para montar una campaña de anuncios. La disponibilidad depende del plan, la región y los ajustes del espacio de trabajo.</p>
+<p><a href="https://openai.com/index/market-beyond-your-means">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] Cómo usa una pequeña gestora patrimonial ChatGPT, Codex y su "dot"</title>
+<link>https://openai.com/business/customer-stories/abundance-wealth-counselors</link>
+<guid isPermaLink="false">openai-abundance-wealth-counselors</guid>
+<pubDate>Fri, 18 Dec 2026 01:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>Abundance Wealth Counselors, una firma pequeña de planificación financiera, cuenta cómo su director de operaciones, Ryan Ohlson, ha ido metiendo IA en el trabajo diario.</p>
+<ul><li><b>ChatGPT:</b> automatiza papeleo, como separar y renombrar formularios fiscales o pasar datos de correos a formularios. Con skills prepara en minutos el dossier para cada entrevista en vídeo con gestores de fondos, algo que antes le llevaba horas.</li><li><b>Su "dot" (asistente proactivo):</b> vigila el correo y avisa de lo urgente. Detectó un error de fórmula en una hoja adjunta sin que se lo pidiera, siguió el cambio de custodio, juntó en una tabla la disponibilidad para una reunión y crea tareas en Microsoft Planner cuando le llama desde el móvil.</li><li><b>Codex:</b> sin ser programador, ha hecho apps propias, una skill que resume entradas y salidas de dinero de cada cliente antes de las reuniones, y sus becarios construyen la nueva plataforma de bienvenida de clientes.</li></ul>
+<p>Una persona revisa siempre lo que hace la IA, y lo que va al cliente pasa por una segunda revisión.</p>
+<p><a href="https://openai.com/business/customer-stories/abundance-wealth-counselors">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] Qodo revisa código 1,5 veces más rápido y con la mitad de tokens</title>
+<link>https://openai.com/business/customer-stories/qodo</link>
+<guid isPermaLink="false">openai-qodo</guid>
+<pubDate>Fri, 18 Dec 2026 01:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>Qodo, plataforma de revisión de código con IA para empresas, explica cómo usa los modelos de OpenAI. Revisa millones de pull requests al mes.</p>
+<ul><li>En su benchmark, GPT-5.6 hizo las revisiones 1,5 veces más rápido que GPT-5.5 y con la mitad de tokens, mejorando la precisión.</li><li>Al pasar a GPT-6, los desarrolladores actuaron sobre un 20% más de los bugs que señala.</li><li>GPT-6 Sol encuentra más fallos y GPT-6 Luna es el más preciso y barato; los combina según lo arriesgado del cambio.</li><li>Cifras de sus clientes: un gran minorista ahorra 450.000 horas al año y una empresa de software financiero más de 100.000.</li><li>Funciona con agentes especializados y su motor de contexto (código, dependencias, historial, tickets), y se integra en Codex con un plugin.</li></ul>
+<p><a href="https://openai.com/business/customer-stories/qodo">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
 </item>
 
 <item>
@@ -173,6 +399,35 @@
 </item>
 
 <item>
+<title>[OpenAI] Informe de OpenAI sobre las elecciones de 2026</title>
+<link>https://openai.com/index/global-post-election-report</link>
+<guid isPermaLink="false">openai-global-post-election-report</guid>
+<pubDate>Thu, 17 Dec 2026 18:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>OpenAI repasa su trabajo durante las elecciones de 2026 en todo el mundo con tres objetivos: ayudar a los votantes, combatir el mal uso y apoyar a quienes defienden las elecciones.</p>
+<h3>Ayudar a los votantes</h3>
+<ul><li>Más de 20 millones de preguntas sobre cómo inscribirse y votar se respondieron con información verificada de Democracy Works.</li><li>Unos 15 millones de preguntas en torno al día de las elecciones se respondieron con recuentos en directo de Associated Press (EE. UU. y Brasil).</li><li>La semana previa, más de 59 millones de conversaciones políticas en EE. UU. (646 millones en el mundo) pasaron por salvaguardas de neutralidad: ChatGPT no recomienda a quién votar.</li><li>Las imágenes y audios llevan marcas de agua (C2PA y SynthID) y hay una herramienta pública para comprobar si se hicieron con OpenAI.</li></ul>
+<h3>Combatir el mal uso</h3>
+<ul><li>Las imágenes de temas electorales sensibles se generan en estilo dibujo para que no pasen por pruebas reales: más de un millón la semana antes y después de las legislativas de EE. UU.</li><li>Casi 10.000 cuentas bloqueadas por intentos de interferencia o ciberataques, la mayoría fuera de EE. UU. Vieron instrucciones de voto falsas, avisos oficiales falsificados, compra de votos y búsqueda de vulnerabilidades en sistemas electorales.</li><li>Mucha de la actividad engañosa era clickbait con ánimo de lucro. Solo una operación de influencia llegó a mucha gente: "Bogus Bylines", de origen iraní, con falsos periodistas.</li><li>No vieron ningún riesgo creíble ni compromiso de la infraestructura electoral en EE. UU. ni en Brasil.</li></ul>
+<h3>Apoyar a los defensores</h3>
+<p>Más de 50 sesiones informativas con cientos de organizaciones, intercambio de información sobre amenazas con otras empresas y acceso gratuito a sus modelos de ciberdefensa para fabricantes de sistemas de voto y autoridades electorales de EE. UU.</p>
+<p><a href="https://openai.com/index/global-post-election-report">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] PerfectTed: una marca de matcha que se apoya en ChatGPT para crecer</title>
+<link>https://openai.com/business/customer-stories/perfectted</link>
+<guid isPermaLink="false">openai-perfectted</guid>
+<pubDate>Thu, 17 Dec 2026 01:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/3kRSpMssDsj2roQwcMpnCp/6398dae8b98033ed84cfaf6a7ec747de/PerfectTed-SEO.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>PerfectTed, la marca británica que quiere hacer el matcha tan accesible como el café (más de 50.000 puntos de venta en más de 50 países y unas 90 personas), cuenta cómo usa OpenAI antes de su lanzamiento en EE. UU. en enero de 2027.</p>
+<ul><li>Su cofundadora diseñó con ChatGPT, en cuatro días, un expositor impreso en 3D para un evento, a partir de una nota de voz.</li><li>Las campañas se planifican en semanas en vez de meses, con hasta 100 imágenes de referencia por sesión de fotos.</li><li>Un agente hecho con la API gestiona las peticiones de muestras para eventos, y con Codex lo conectaron a logística: unas 600 horas recuperadas.</li><li>Un empleado de compras convirtió bocetos a mano en planos técnicos para el proveedor.</li><li>Más de 84.000 interacciones con ChatGPT en 2026 (el uso se ha más que duplicado) y una red de "campeones de automatización" con el 10% de la plantilla.</li></ul>
+<p><a href="https://openai.com/business/customer-stories/perfectted">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
 <title>[Claude] Cómo usa el equipo de Claude Code los artefactos</title>
 <link>https://claude.com/resources/articles/how-the-claude-code-team-uses-artifacts</link>
 <guid isPermaLink="false">claude-how-the-claude-code-team-uses-artifacts</guid>
@@ -226,6 +481,33 @@
 <ul><li>Pueden añadir "entrar con Claude" desde el servidor MCP de su plugin, para perder menos usuarios en el registro y que los que ya tienen cuenta la conecten fácilmente.</li><li>También pueden ponerlo en la página de login de su propia app o web, y vincular la facturación de organizaciones que usen Claude Platform.</li><li>Convive con la conexión automática que permite a los administradores de Team y Enterprise activar plugins para toda la empresa.</li></ul>
 <p>Disponible en Free, Pro, Max, Ultra y Team. Solo sirve para crear cuenta e iniciar sesión: no incluye créditos ni uso del plan de Claude.</p>
 <p><a href="https://claude.com/resources/articles/connect-plugins-with-claude-account">Leer el artículo completo en claude.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] Deutsche Telekom traduce llamadas en directo dentro de su red</title>
+<link>https://openai.com/business/customer-stories/deutsche-telekom-iaw</link>
+<guid isPermaLink="false">openai-deutsche-telekom-iaw</guid>
+<pubDate>Wed, 16 Dec 2026 01:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/7a167cvwcnjPwXHAPjX8h3/8af485d502f7687f26be2e80ff4f416f/Deutsche-Telekom-Option-A-SEO-review-v3.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>Deutsche Telekom ha creado con modelos de OpenAI una traducción en tiempo real integrada directamente en la red móvil: funciona en una llamada normal, sin instalar ninguna app ni necesitar un móvil especial. Está activa desde diciembre de 2026.</p>
+<h3>El reto</h3>
+<ul><li>La idea surgió al ver una demo de voz de OpenAI. Del primer contacto al producto funcionando pasaron unos 12 meses, mientras OpenAI mejoraba el modelo en paralelo (menos latencia, mejor traducción, hablar y escuchar a la vez).</li><li>Lo más difícil es que suene natural: unos segundos de retraso en una llamada parecen un silencio, y empezar a traducir antes da menos contexto. Hay que equilibrar velocidad y precisión.</li><li>En las pruebas detectaron que, al pedir reservar un restaurante, el modelo intentaba hacer la reserva en vez de traducir. Lo trabajaron con OpenAI para que se ciña a su papel.</li></ul>
+<h3>Codex y uso interno</h3>
+<p>Con Codex, algunos prototipos que llevaban un día o más ahora se montan y prueban en horas, lo que les permite enseñarlos antes a clientes. Además, ChatGPT Enterprise pasó de 18.000 a 50.000 empleados en pocas semanas.</p>
+<p><a href="https://openai.com/business/customer-stories/deutsche-telekom-iaw">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
+</item>
+
+<item>
+<title>[OpenAI] Brex prueba Daybreak para acelerar sus revisiones de seguridad</title>
+<link>https://openai.com/business/customer-stories/brex-daybreak-security-reviews</link>
+<guid isPermaLink="false">openai-brex-daybreak-security-reviews</guid>
+<pubDate>Wed, 16 Dec 2026 01:00:00 +0100</pubDate>
+<category>OpenAI</category>
+<description><![CDATA[<p><img src="https://images.ctfassets.net/kftzwdyauwt9/7omwz5toXEEIoR80XCUdPR/10f86cf2d5f268d2e521761b6064b08b/Brex-Focus-SEO.png?w=1600&amp;h=900&amp;fit=fill" alt="Portada" style="max-width:100%"/></p>
+<p>Brex, la plataforma de pagos y gastos que usan decenas de miles de empresas, está probando Daybreak, el conjunto de herramientas de ciberseguridad de OpenAI, empezando por la seguridad de sus aplicaciones, que es donde más distancia ve entre lo que se escribe y lo que da tiempo a revisar.</p>
+<ul><li>Les convenció que OpenAI cumpliera desde el principio sus exigencias de retención de datos y de no entrenar con ellos.</li><li>La IA propone y un ingeniero decide: Daybreak señala el posible fallo y la persona comprueba si hace falta arreglarlo y si el arreglo funciona.</li><li>Su responsable de confianza se sorprendió de la precisión: con menos falsas alarmas, los ingenieros con experiencia dedican más tiempo a las investigaciones complejas.</li></ul>
+<p><a href="https://openai.com/business/customer-stories/brex-daybreak-security-reviews">Leer el artículo completo en openai.com (en inglés)</a></p>]]></description>
 </item>
 
 </channel>

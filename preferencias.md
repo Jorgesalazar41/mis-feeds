@@ -4,7 +4,8 @@ Este archivo dice qué entra en cada feed. La tarea de cada mañana lo lee antes
 
 ## noticias.xml — Noticias
 
-- Blog oficial de Claude: los artículos de su RSS, https://claude.com/blog/rss.xml. Título traducido al español con prefijo "[Claude]". No se buscan noticias de IA en otras webs.
+- Blog oficial de Claude: los artículos de su RSS, https://claude.com/blog/rss.xml. Título traducido al español con prefijo "[Claude]". No se buscan noticias de IA en otras webs: solo los blogs oficiales de esta lista.
+- Blog oficial de OpenAI: los artículos de su RSS, https://openai.com/news/rss.xml (incluye anuncios, investigación y casos de clientes). Título traducido al español con prefijo "[OpenAI]".
 - Formato de cada artículo: resumen completo en español (unas 200-400 palabras) que quite lo irrelevante (presentaciones, relleno, enlaces a otros posts, citas promocionales largas) pero deje lo importante: qué es, cómo funciona, datos y cifras, para quién está disponible y limitaciones. Organizado con subtítulos y listas cuando ayude.
 - Imágenes: la portada del post arriba y las imágenes y vídeos del artículo en su sitio (máximo 4), con un pie de foto en español. Sin logotipos ni iconos. Al final, enlace al artículo original.
 - HCP Arquitectos (estudio de arquitectura de Málaga, hcparquitectos.com): las noticias que publique el propio estudio. Fuente: su RSS en español, https://hcparquitectos.com/es/feed/. Título con prefijo "[HCP]". Como publican poco, sus noticias se quedan 30 días en vez de 7. Si un día no hay nada nuevo, no se añade nada.
