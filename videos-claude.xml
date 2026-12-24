@@ -6,8 +6,48 @@
 <atom:link href="https://raw.githubusercontent.com/Jorgesalazar41/mis-feeds/main/videos-claude.xml" rel="self" type="application/rss+xml"/>
 <description>Vídeos recientes de menos de 15 minutos del canal de YouTube de Claude (sin Shorts), con resumen en español</description>
 <language>es-es</language>
-<lastBuildDate>Wed, 16 Dec 2026 07:55:14 +0100</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 07:57:08 +0100</lastBuildDate>
 
+<item>
+<title>Why is AI moving so fast? (4:03)</title>
+<link>https://www.youtube.com/watch?v=a3H2yuIFMCg</link>
+<guid isPermaLink="false">yt-a3H2yuIFMCg</guid>
+<pubDate>Tue, 22 Dec 2026 19:43:46 +0100</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/a3H2yuIFMCg" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=a3H2yuIFMCg"><img src="https://i.ytimg.com/vi/a3H2yuIFMCg/hqdefault.jpg" alt="Miniatura"/></a></p><p>Hilary, de Anthropic, explica por qué el avance de la IA parece tan repentino: casi cualquier tarea útil es una cadena de pasos, así que una pequeña mejora de fiabilidad desbloquea trabajos enteros; el límite de lo que Claude podía hacer pasó de tareas de unos cuatro minutos a principios de 2024 a casi cinco horas a finales de 2025.</p><p>Duración: 4:03 · <a href="https://www.youtube.com/watch?v=a3H2yuIFMCg">Ver en YouTube</a></p>]]></description>
+</item>
+<item>
+<title>Two 20-year-olds are building robots to replant forests (2:51)</title>
+<link>https://www.youtube.com/watch?v=Z3VhrZJ2M3Q</link>
+<guid isPermaLink="false">yt-Z3VhrZJ2M3Q</guid>
+<pubDate>Sun, 20 Dec 2026 16:00:32 +0100</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Z3VhrZJ2M3Q" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=Z3VhrZJ2M3Q"><img src="https://i.ytimg.com/vi/Z3VhrZJ2M3Q/hqdefault.jpg" alt="Miniatura"/></a></p><p>En Portugal, Marta y Sebastião construyen con ayuda de Claude Trovador, un robot capaz de subir por terreno difícil para plantar árboles en zonas quemadas por incendios.</p><p>Duración: 2:51 · <a href="https://www.youtube.com/watch?v=Z3VhrZJ2M3Q">Ver en YouTube</a></p>]]></description>
+</item>
+<item>
+<title>Everything new in Claude this month (3:58)</title>
+<link>https://www.youtube.com/watch?v=KM40iaIkzPY</link>
+<guid isPermaLink="false">yt-KM40iaIkzPY</guid>
+<pubDate>Sat, 19 Dec 2026 22:06:58 +0100</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/KM40iaIkzPY" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=KM40iaIkzPY"><img src="https://i.ytimg.com/vi/KM40iaIkzPY/hqdefault.jpg" alt="Miniatura"/></a></p><p>Repaso de las novedades de Claude del último mes: widgets propios para la pantalla de inicio, convertir un artefacto en app de escritorio y un nuevo aspecto para Claude Code, entre otras.</p><p>Duración: 3:58 · <a href="https://www.youtube.com/watch?v=KM40iaIkzPY">Ver en YouTube</a></p>]]></description>
+</item>
+<item>
+<title>Running agents across Uber (11:47)</title>
+<link>https://www.youtube.com/watch?v=H7RaHot-U7s</link>
+<guid isPermaLink="false">yt-H7RaHot-U7s</guid>
+<pubDate>Fri, 18 Dec 2026 19:00:26 +0100</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/H7RaHot-U7s" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=H7RaHot-U7s"><img src="https://i.ytimg.com/vi/H7RaHot-U7s/hqdefault.jpg" alt="Miniatura"/></a></p><p>El CTO de Uber cuenta a Boris Cherny cómo llegaron a que un revisor de IA vea el 90% de sus 65.000 cambios de código semanales: pequeños experimentos, sus mejores ingenieros enseñando al resto, presupuestos de tokens por niveles y el modelo de Claude adecuado para cada tarea.</p><p>Duración: 11:47 · <a href="https://www.youtube.com/watch?v=H7RaHot-U7s">Ver en YouTube</a></p>]]></description>
+</item>
+<item>
+<title>Migrating the Messages API from Python to Rust (14:00)</title>
+<link>https://www.youtube.com/watch?v=fTWF6Z_CdyA</link>
+<guid isPermaLink="false">yt-fTWF6Z_CdyA</guid>
+<pubDate>Wed, 16 Dec 2026 20:32:27 +0100</pubDate>
+<category>Claude</category>
+<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/fTWF6Z_CdyA" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=fTWF6Z_CdyA"><img src="https://i.ytimg.com/vi/fTWF6Z_CdyA/hqdefault.jpg" alt="Miniatura"/></a></p><p>Dos ingenieros de Anthropic explican cómo dirigieron a Claude para reescribir de Python a Rust el servicio que atiende cada petición a la Messages API: el debate sobre el alcance, qué ha cambiado en las migraciones y qué ganaron con ello.</p><p>Duración: 14:00 · <a href="https://www.youtube.com/watch?v=fTWF6Z_CdyA">Ver en YouTube</a></p>]]></description>
+</item>
 <item>
 <title>Hill climbing with Claude Code (5:58)</title>
 <link>https://www.youtube.com/watch?v=rjI-Xieb9v8</link>
@@ -127,46 +167,6 @@
 <pubDate>Wed, 18 Nov 2026 19:39:00 +0100</pubDate>
 <category>Claude</category>
 <description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/t2Zo3YAJdj4" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=t2Zo3YAJdj4"><img src="https://i.ytimg.com/vi/t2Zo3YAJdj4/hqdefault.jpg" alt="Miniatura"/></a></p><p>Repaso a la familia de herramientas de Claude para el trabajo: Claude Meetings en las llamadas, Whiteboards, Sheets y Data para pizarras, hojas y paneles, y los conectores interactivos para usar tus apps sin salir de Claude.</p><p>Duración: 4:03 · <a href="https://www.youtube.com/watch?v=t2Zo3YAJdj4">Ver en YouTube</a></p>]]></description>
-</item>
-<item>
-<title>A season on the farm with AI (3:12)</title>
-<link>https://www.youtube.com/watch?v=RRj07Hc3ikU</link>
-<guid isPermaLink="false">yt-RRj07Hc3ikU</guid>
-<pubDate>Tue, 17 Nov 2026 19:43:00 +0100</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/RRj07Hc3ikU" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=RRj07Hc3ikU"><img src="https://i.ytimg.com/vi/RRj07Hc3ikU/hqdefault.jpg" alt="Miniatura"/></a></p><p>Martina Wanis, bióloga vienesa que cultiva boniatos en Eslovenia, cuenta cómo se apoyó en Claude durante toda una temporada en el campo.</p><p>Duración: 3:12 · <a href="https://www.youtube.com/watch?v=RRj07Hc3ikU">Ver en YouTube</a></p>]]></description>
-</item>
-<item>
-<title>Introducing Claude Meetings (1:03)</title>
-<link>https://www.youtube.com/watch?v=YUYeHMsqbmY</link>
-<guid isPermaLink="false">yt-YUYeHMsqbmY</guid>
-<pubDate>Thu, 12 Nov 2026 21:15:00 +0100</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/YUYeHMsqbmY" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=YUYeHMsqbmY"><img src="https://i.ytimg.com/vi/YUYeHMsqbmY/hqdefault.jpg" alt="Miniatura"/></a></p><p>Presentación de Claude Meetings: Claude entra en la videollamada del equipo y va creando documentos, pizarras y otros artefactos mientras se habla. Empieza en beta para los planes Team y Enterprise, de momento con Google Meet.</p><p>Duración: 1:03 · <a href="https://www.youtube.com/watch?v=YUYeHMsqbmY">Ver en YouTube</a></p>]]></description>
-</item>
-<item>
-<title>Mariko Mori's world of radiant light (1:59)</title>
-<link>https://www.youtube.com/watch?v=2_z9c-6AOSc</link>
-<guid isPermaLink="false">yt-2_z9c-6AOSc</guid>
-<pubDate>Thu, 12 Nov 2026 01:05:00 +0100</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/2_z9c-6AOSc" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=2_z9c-6AOSc"><img src="https://i.ytimg.com/vi/2_z9c-6AOSc/hqdefault.jpg" alt="Miniatura"/></a></p><p>Retrato de la artista japonesa Mariko Mori, que para su retrospectiva «All That Shines» usó Claude para programar una animación generada por ordenador convertida en nueva videoinstalación.</p><p>Duración: 1:59 · <a href="https://www.youtube.com/watch?v=2_z9c-6AOSc">Ver en YouTube</a></p>]]></description>
-</item>
-<item>
-<title>Fable 5.2 or Opus? When to use each model in Claude Code (3:28)</title>
-<link>https://www.youtube.com/watch?v=C33hJGt-ySg</link>
-<guid isPermaLink="false">yt-C33hJGt-ySg</guid>
-<pubDate>Wed, 11 Nov 2026 18:00:00 +0100</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/C33hJGt-ySg" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=C33hJGt-ySg"><img src="https://i.ytimg.com/vi/C33hJGt-ySg/hqdefault.jpg" alt="Miniatura"/></a></p><p>Guía para elegir modelo en Claude Code: cuándo empezar con Opus 5.5, cuándo subir a Fable 5.2 para trabajos técnicos ambiciosos y cuándo bajar a Sonnet o Haiku para tareas acotadas y más baratas. También explica cómo repartir un mismo trabajo entre varios modelos.</p><p>Duración: 3:28 · <a href="https://www.youtube.com/watch?v=C33hJGt-ySg">Ver en YouTube</a></p>]]></description>
-</item>
-<item>
-<title>Introducing Claude Whiteboards, Sheets, and Data (0:58)</title>
-<link>https://www.youtube.com/watch?v=YewAJPawE7I</link>
-<guid isPermaLink="false">yt-YewAJPawE7I</guid>
-<pubDate>Tue, 10 Nov 2026 18:01:00 +0100</pubDate>
-<category>Claude</category>
-<description><![CDATA[<p><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/YewAJPawE7I" frameborder="0" allowfullscreen></iframe></p><p><a href="https://www.youtube.com/watch?v=YewAJPawE7I"><img src="https://i.ytimg.com/vi/YewAJPawE7I/hqdefault.jpg" alt="Miniatura"/></a></p><p>Presentación de las pizarras y las hojas de cálculo de Claude, ambas en beta, y de Claude Data, la nueva versión de Dashboards ya disponible para todos. Muestra cómo convertir un plan hablado en un tablero con fechas y cómo pedir a Claude un presupuesto con fórmulas para trabajarlo en equipo.</p><p>Duración: 0:58 · <a href="https://www.youtube.com/watch?v=YewAJPawE7I">Ver en YouTube</a></p>]]></description>
 </item>
 </channel>
 </rss>
